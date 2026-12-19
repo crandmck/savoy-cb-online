@@ -1,0 +1,266 @@
+(function () {
+  "use strict";
+  const { normalize, ingredientTerms, validateCollection, buildIndex, search } = window.SavoySearch;
+  const $ = id => document.getElementById(id);
+  const pageSize = 24;
+  let collection = null;
+  let index = [];
+  let matches = [];
+  let shown = pageSize;
+  let loadVersion = 0;
+  let lastOpener = null;
+  let selectedLetter = "";
+
+  function element(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+  function strings(value) {
+    return Array.isArray(value) ? value.filter(item => typeof item === "string" && item.trim()) : [];
+  }
+  function safeLink(value, label) {
+    try {
+      const url = new URL(value);
+      if (!["http:", "https:"].includes(url.protocol)) return null;
+      const link = element("a", "", label);
+      link.href = url.href;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      return link;
+    } catch {
+      return null; // Invalid source URLs are explicitly reported by the caller.
+    }
+  }
+  function list(parent, values, ordered = false) {
+    const node = element(ordered ? "ol" : "ul");
+    values.forEach(text => node.append(element("li", "", text)));
+    parent.append(node);
+  }
+  function filters() {
+    return { name: $("name-search").value, ingredients: $("ingredient-search").value,
+      letter: selectedLetter, type: $("recipe-type").value, reviewOnly: $("review-only").checked, sort: $("sort-order").value };
+  }
+  function reset() {
+    $("search-form").reset();
+    $("sort-order").value = "az";
+    selectedLetter = "";
+    update();
+  }
+  function update() {
+    if (!collection) return;
+    matches = search(index, filters());
+    shown = pageSize;
+    const terms = ingredientTerms($("ingredient-search").value);
+    document.querySelectorAll("[data-ingredient]").forEach(button => {
+      const active = terms.includes(normalize(button.dataset.ingredient));
+      button.setAttribute("aria-pressed", String(active));
+      button.querySelector("span").textContent = active ? "\u2212" : "+";
+    });
+    const tags = [];
+    if (selectedLetter) tags.push(`Starts with: ${selectedLetter}`);
+    document.querySelectorAll("[data-letter]").forEach(link => {
+      if (link.dataset.letter === selectedLetter) link.setAttribute("aria-current", "true");
+      else link.removeAttribute("aria-current");
+    });
+    $("results-heading").textContent = selectedLetter ? `Names starting with ${selectedLetter}` : "The recipe cabinet";
+    if ($("name-search").value.trim()) tags.push(`Name: ${$("name-search").value.trim()}`);
+    terms.forEach(term => tags.push(`Ingredient: ${term}`));
+    if ($("recipe-type").value !== "all") tags.push($("recipe-type").selectedOptions[0].textContent);
+    if ($("review-only").checked) tags.push("With review notes");
+    $("active-filters").replaceChildren(...tags.map(tag => element("span", "", tag)));
+    $("active-filters").hidden = !tags.length;
+    $("result-count").textContent = `${matches.length.toLocaleString()} of ${index.length.toLocaleString()} recipes & preparations${tags.length ? " match your search" : " to explore"}`;
+    renderCards();
+  }
+  function renderCards() {
+    const grid = $("recipe-grid");
+    const start = grid.children.length;
+    const fragment = document.createDocumentFragment();
+    // A changed result set starts fresh; "show more" preserves existing buttons and focus.
+    if (shown === pageSize) grid.replaceChildren();
+    const offset = shown === pageSize ? 0 : start;
+    matches.slice(offset, shown).forEach(recipe => {
+      const card = element("article", "recipe-card");
+      card.append(element("div", "card-cap"));
+      const body = element("div", "card-body");
+      const meta = element("div", "card-meta");
+
+      const heading = element("h3");
+      const open = element("button", "open-recipe", recipe.name);
+      open.type = "button";
+      open.addEventListener("click", () => openRecipe(recipe, open));
+      heading.append(open);
+      const ingredientNames = recipe.ingredients.map(item => item.ingredient || item.original_text || item.raw);
+      const preview = ingredientNames.slice(0, 4).join(" \u00b7 ") + (ingredientNames.length > 4 ? " \u00b7 \u2026" : "");
+      body.append(meta, heading, element("p", "card-ingredients", preview));
+      if (strings(recipe.review_notes).length) body.append(element("p", "card-review", "Source review notes"));
+      const bottom = element("div", "card-bottom");
+      bottom.append(element("span", "", `${recipe.ingredients.length} ingredient ${recipe.ingredients.length === 1 ? "entry" : "entries"}`),
+        element("span", "view-recipe", "View recipe \u2197"));
+      body.append(bottom);
+      card.append(body);
+      fragment.append(card);
+    });
+    grid.append(fragment);
+    $("empty-state").hidden = matches.length > 0;
+    $("show-more").hidden = matches.length <= shown;
+    $("shown-count").textContent = matches.length ? `Showing ${Math.min(shown, matches.length)} of ${matches.length.toLocaleString()}` : "";
+  }
+  function openRecipe(recipe, opener) {
+    lastOpener = opener;
+    const content = $("recipe-detail");
+    content.replaceChildren();
+    const title = element("h2", "", recipe.name);
+    title.id = "recipe-title";
+    const meta = [recipe.recipe_type === "ingredient_preparation" ? "Ingredient preparation" : "Drink recipe"];
+    if (recipe.yield_text) meta.push(String(recipe.yield_text));
+    content.append(title, element("p", "detail-meta", meta.join(" \u00b7 ")));
+    const warnings = strings(recipe.review_notes);
+    if (warnings.length) {
+      const box = element("section", "warning-box");
+      box.setAttribute("aria-label", "Source review notes");
+      box.append(element("strong", "", "Read before mixing"));
+      list(box, warnings);
+      content.append(box);
+    }
+    content.append(element("h3", "", "Ingredients"));
+    const ingredients = element("ul", "ingredient-list");
+    recipe.ingredients.forEach(item => {
+      const row = element("li");
+      row.append(element("span", "ingredient-original", item.original_text || item.raw || item.ingredient));
+      const annotations = strings(item.annotations);
+      // Add annotations if they exist
+      if (annotations.length) row.append(element("span", "annotation", `${annotations.join("; ")}`));
+      if (item.origin === "author_parenthetical_addition") row.append(element("span", "annotation", "Source author's addition (not part of the printed formula)."));
+      ingredients.append(row);
+    });
+    content.append(ingredients);
+    content.append(element("p", "measure-note", "Fractions without a unit are proportions, not ounces. Parenthetical measures can change the recipe's scale or ratio; they are not conversions."));
+    content.append(element("h3", "", "Preparation"));
+    const steps = strings(recipe.preparation);
+    if (steps.length) list(content, steps, true);
+    else content.append(element("p", "", "No preparation summary is available. The recipe is incomplete; consult the original source."));
+    const alternatives = strings(recipe.preparation_alternatives);
+    if (alternatives.length) {
+      content.append(element("h3", "", "Source author's alternatives"));
+      list(content, alternatives);
+    }
+    const directions = strings(recipe.preparation_source_text);
+    if (directions.length) {
+      const procedure = element("section", "procedure");
+      procedure.append(element("h3", "", "Procedure:"));
+      directions.forEach(text => procedure.append(element("p", "", text)));
+      content.append(procedure);
+    }
+    const urls = [...new Set([...strings(recipe.source_urls), ...(typeof recipe.source_url === "string" ? [recipe.source_url] : [])])];
+    const links = element("div", "source-links");
+    let validLinks = 0;
+    urls.forEach((url, i) => {
+      const link = safeLink(url, urls.length > 1 ? `Original source ${i + 1} \u2197` : "Read the original Savoy Stomp post \u2197");
+      if (link) { links.append(link); validLinks++; }
+      else links.append(element("span", "source-info", "A source URL is invalid or uses an unsupported protocol."));
+    });
+    if (!urls.length) links.append(element("span", "source-info", "No source URL supplied."));
+    content.append(links);
+    content.append(element("p", "source-info", `Record: ${recipe.id}`));
+    $("recipe-dialog").showModal();
+  }
+  function populateAbout() {
+    const content = $("about-content");
+    content.replaceChildren();
+    if (!collection) {
+      content.append(element("p", "", "Choose savoy-recipes.json to read its coverage and extraction notes. No data leaves your browser."));
+      return;
+    }
+    content.append(element("p", "", "Recipes from the Savoy Cocktail Book."));
+    const facts = element("div", "about-facts");
+    const coverage = collection.coverage || {};
+    for (const [value, label] of [[collection.recipes.length, "recipe & formula records"], [coverage.index_linked_posts, "index-linked posts"], [coverage.unresolved_posts, "unresolved source pages"], [coverage.recipes_with_review_notes, "records with review notes"]]) {
+      if (typeof value !== "number") continue;
+      const fact = element("p", "", label);
+      fact.prepend(element("strong", "", value.toLocaleString()));
+      facts.append(fact);
+    }
+    content.append(facts);
+    if (coverage.complete_recipe_extraction_claimed === false) content.append(element("p", "historical-note", "The collection does not claim exhaustive recipe extraction. Unavailable or unresolved source pages are accounted for in the JSON's sources array."));
+    list(content, strings(collection.notes));
+    content.append(element("p", "measure-note", "Searches and local file loading happen entirely in this browser. No accounts, tracking, remote scripts or build system are used."));
+  }
+  function status(title, message, retry = false) {
+    $("load-status").hidden = false;
+    $("load-title").textContent = title;
+    $("load-message").textContent = message;
+    $("retry-button").hidden = !retry;
+  }
+  function accept(data) {
+    validateCollection(data);
+    const nextIndex = buildIndex(data.recipes);
+    collection = data;
+    index = nextIndex;
+    $("load-status").hidden = true;
+    $("explorer").hidden = false;
+    $("alphabet-nav").hidden = false;
+    populateAbout();
+    reset();
+  }
+  async function loadAdjacent() {
+    const version = ++loadVersion;
+    if (location.protocol === "file:") {
+      status("One small step to open the cabinet.", "Browsers restrict fetching adjacent JSON files when opening HTML directly. Choose the savoy-recipes.json file in this folder below. Everything stays on your device.");
+      return;
+    }
+    status("Opening the cabinet\u2026", "Loading the adjacent savoy-recipes.json collection.");
+    try {
+      const response = await fetch("./savoy-recipes.json");
+      if (!response.ok) throw new Error(`HTTP ${response.status}: could not fetch savoy-recipes.json.`);
+      const data = await response.json();
+      if (version === loadVersion) accept(data);
+    } catch (error) {
+      if (version === loadVersion) status("The collection could not be opened.", `${error.message} Keep savoy-recipes.json next to index.html, serve this folder with a static web server, or choose the JSON file below.`, true);
+    }
+  }
+  $("search-form").addEventListener("submit", event => event.preventDefault());
+  ["name-search", "ingredient-search"].forEach(id => $(id).addEventListener("input", update));
+  ["recipe-type", "review-only", "sort-order"].forEach(id => $(id).addEventListener("change", update));
+  ["reset-button", "empty-reset"].forEach(id => $(id).addEventListener("click", reset));
+  document.querySelectorAll("[data-letter]").forEach(link => link.addEventListener("click", () => {
+    selectedLetter = link.dataset.letter;
+    update();
+    $("results-heading").focus();
+  }));
+  document.querySelectorAll("[data-ingredient]").forEach(button => button.addEventListener("click", () => {
+    const ingredient = normalize(button.dataset.ingredient);
+    const terms = ingredientTerms($("ingredient-search").value);
+    $("ingredient-search").value = (terms.includes(ingredient) ? terms.filter(term => term !== ingredient) : [...terms, ingredient]).join(", ");
+    update();
+  }));
+  $("show-more").addEventListener("click", () => { shown += pageSize; renderCards(); });
+  $("about-button").addEventListener("click", () => { populateAbout(); $("about-dialog").showModal(); });
+  $("close-recipe").addEventListener("click", () => $("recipe-dialog").close());
+  $("close-about").addEventListener("click", () => $("about-dialog").close());
+  $("recipe-dialog").addEventListener("close", () => lastOpener?.focus());
+  ["recipe-dialog", "about-dialog"].forEach(id => $(id).addEventListener("click", event => {
+    if (event.target !== $(id)) return;
+    const bounds = $(id).getBoundingClientRect();
+    if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) $(id).close();
+  }));
+  $("replace-button").addEventListener("click", () => $("file-input").click());
+  $("retry-button").addEventListener("click", loadAdjacent);
+  $("file-input").addEventListener("change", async event => {
+    const file = event.target.files[0];
+    if (!file) return;
+    const version = ++loadVersion;
+    status("Reading your collection\u2026", `Opening ${file.name} locally.`);
+    try {
+      const text = await file.text();
+      if (version === loadVersion) accept(JSON.parse(text));
+    } catch (error) {
+      if (version === loadVersion) status("That JSON could not be loaded.", `${error.message} Choose a valid Savoy collection JSON.${collection ? " Your previous collection remains available below." : ""}`);
+    } finally {
+      event.target.value = "";
+    }
+  });
+  loadAdjacent();
+})();

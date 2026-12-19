@@ -1,0 +1,90 @@
+const assert = require("node:assert/strict");
+const { test } = require("node:test");
+const { readFileSync } = require("node:fs");
+const { join } = require("node:path");
+const { normalize, ingredientTerms, validateCollection, buildIndex, search } = require("./search.js");
+const data = JSON.parse(readFileSync(join(__dirname, "savoy-recipes.json"), "utf8"));
+const index = buildIndex(validateCollection(data).recipes);
+
+test("all supplied records remain available, including preparations and review notes", () => {
+  const all = search(index);
+  assert.equal(all.length, data.recipes.length);
+  assert.ok(all.some(recipe => recipe.recipe_type === "ingredient_preparation"));
+  assert.ok(all.some(recipe => recipe.review_notes.length));
+});
+test("names match case-insensitively with every word, including numbered variants", () => {
+  assert.ok(search(index, { name: "hAnKy pAnKy" }).some(recipe => recipe.name.includes("Hanky Panky")));
+  const alexanders = search(index, { name: "Alexander Cocktail" });
+  assert.ok(alexanders.some(recipe => recipe.name.includes("No. 1")));
+  assert.ok(alexanders.some(recipe => recipe.name.includes("No. 2")));
+  assert.ok(search(index, { name: "abbey" }).some(recipe => recipe.name === "Abbey Cocktail"));
+});
+test("comma-separated ingredients require ALL terms and combine with name filtering", () => {
+  const result = search(index, { ingredients: "gin, lemon, bitters" });
+  assert.ok(result.length > 0);
+  assert.ok(result.length < search(index, { ingredients: "gin" }).length);
+  for (const recipe of result) {
+    const entry = index.find(item => item.recipe.id === recipe.id);
+    for (const term of ["gin", "lemon", "bitters"]) assert.ok(entry.ingredients.includes(term));
+  }
+  const combined = search(index, { name: "alabama", ingredients: "gin, lemon" });
+  assert.equal(combined.length, 1);
+  assert.equal(combined[0].name, "Alabama Fizz");
+  assert.deepEqual(search(index, { name: "alabama", ingredients: "gin, chocolate" }), []);
+});
+test("accents, whitespace, duplicate terms and source-author substitutions are searchable", () => {
+  assert.equal(normalize("  CRÈME   de CACAO "), "creme de cacao");
+  assert.deepEqual(ingredientTerms("gin,\n lemon, GIN, "), ["gin", "lemon"]);
+  const plain = search(index, { ingredients: "creme de cacao" }).map(recipe => recipe.id);
+  assert.ok(plain.length > 0);
+  assert.deepEqual(search(index, { ingredients: "CRÈME DE CACAO" }).map(recipe => recipe.id), plain);
+  assert.ok(search(index, { ingredients: "beefeater" }).some(recipe => recipe.name === "Abbey Cocktail"));
+});
+test("filters reset, sort reverses by name, and no-results is an empty array", () => {
+  search(index, { name: "missing cocktail xyz" });
+  assert.equal(search(index, { name: "", ingredients: "", type: "all", reviewOnly: false }).length, index.length);
+  const az = search(index).map(recipe => recipe.name);
+  const za = search(index, { sort: "za" }).map(recipe => recipe.name);
+  assert.deepEqual(za, [...az].reverse());
+  assert.deepEqual(search(index, { ingredients: "nonexistentingredientxyz" }), []);
+});
+test("type and review filters do not misclassify other records", () => {
+  const preparations = search(index, { type: "ingredient_preparation" });
+  assert.equal(preparations.length, data.recipes.filter(recipe => recipe.recipe_type === "ingredient_preparation").length);
+  assert.ok(preparations.every(recipe => recipe.recipe_type === "ingredient_preparation"));
+  const review = search(index, { reviewOnly: true });
+  assert.equal(review.length, data.recipes.filter(recipe => recipe.review_notes.length).length);
+  assert.ok(review.every(recipe => recipe.review_notes.length));
+});
+test("malformed collections fail explicitly instead of dropping incomplete records", () => {
+  assert.throws(() => validateCollection({}), /recipes array/);
+  assert.throws(() => validateCollection({ recipes: [{ name: "Invalid" }] }), /Recipe 1/);
+  assert.throws(() => validateCollection({ recipes: [data.recipes[0], data.recipes[0]] }), /Recipe 2/);
+  assert.throws(() => validateCollection({ recipes: [{ ...data.recipes[0], review_notes: "unsafe" }] }), /review_notes/);
+  assert.equal(validateCollection(data), data);
+});
+test("alphabet filters match only actual name initials, not contained text or aliases", () => {
+  const fixtures = buildIndex([
+    { ...data.recipes[0], id: "initial-a", name: "Apricot Cocktail", index_names: [] },
+    { ...data.recipes[0], id: "contains-a", name: "The Apricot Cocktail", index_names: [] },
+    { ...data.recipes[0], id: "alias-a", name: "Berry Cocktail", index_names: ["Apricot alias"] },
+    { ...data.recipes[0], id: "accent-e", name: "  \u00c9clair Cocktail", index_names: [] },
+  ]);
+  assert.deepEqual(search(fixtures, { letter: "A" }).map(recipe => recipe.id), ["initial-a"]);
+  assert.deepEqual(search(fixtures, { letter: "e" }).map(recipe => recipe.id), ["accent-e"]);
+  assert.deepEqual(search(fixtures, { letter: "B" }).map(recipe => recipe.id), ["alias-a"]);
+  assert.deepEqual(search(fixtures, { letter: "Z" }), []);
+  assert.equal(search(fixtures, { letter: "" }).length, fixtures.length);
+});
+test("alphabet filters combine with existing criteria and can be switched or cleared", () => {
+  const a = search(index, { letter: "A" });
+  assert.ok(a.length > 24);
+  assert.ok(a.every(recipe => normalize(recipe.name).startsWith("a")));
+  const combined = search(index, { letter: "A", name: "alabama", ingredients: "gin, lemon" });
+  assert.deepEqual(combined.map(recipe => recipe.name), ["Alabama Fizz"]);
+  assert.deepEqual(search(index, { letter: "B", name: "alabama" }), []);
+  const b = search(index, { letter: "B" });
+  assert.ok(b.length > 0);
+  assert.ok(b.every(recipe => normalize(recipe.name).startsWith("b")));
+  assert.equal(search(index, { letter: "", name: "", ingredients: "", type: "all", reviewOnly: false }).length, index.length);
+});

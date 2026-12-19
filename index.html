@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c32">
+  <meta name="description" content="Explore the Savoy Stomp collection. Find cocktail recipes by name or the ingredients you have on hand.">
+  <title>The Savoy Cocktails | Recipe explorer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23183c32'/%3E%3Cpath d='M15 17h34L32 36zm17 19v13m-10 0h20' fill='none' stroke='%23f5eede' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="search.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#results-heading">Skip to recipes</a>
+  <header class="masthead">
+    <a class="brand" href="./" aria-label="The Savoy Cabinet home">
+      <svg viewBox="0 0 48 48" width="38" height="38" aria-hidden="true"><path d="M7 9h34L24 28zM24 28v13M14 41h20M12 14h24" /></svg>
+      <span>THE SAVOY COCKTAIL BOOK<small>RECIPE EXPLORER</small></span>
+    </a>
+
+  </header>
+
+  <main>
+
+    <section id="load-status" class="load-panel" aria-live="polite">
+      <h2 id="load-title">Opening the cabinet&hellip;</h2>
+      <p id="load-message">Loading the adjacent savoy-recipes.json collection.</p>
+      <div class="load-actions">
+        <button id="retry-button" class="secondary-button" type="button" hidden>Try again</button>
+        <label class="primary-button file-button">Choose recipe JSON<input id="file-input" type="file" accept=".json,application/json"></label>
+      </div>
+    </section>
+
+    <nav id="alphabet-nav" class="alphabet-nav" aria-label="Browse recipes by first letter" hidden>
+      <p class="small-label">BROWSE BY FIRST LETTER</p>
+      <div class="alphabet-links">
+        <a href="#results-heading" data-letter="" aria-current="true">All names</a>
+        <a href="#results-heading" data-letter="A">A</a>
+        <a href="#results-heading" data-letter="B">B</a>
+        <a href="#results-heading" data-letter="C">C</a>
+        <a href="#results-heading" data-letter="D">D</a>
+        <a href="#results-heading" data-letter="E">E</a>
+        <a href="#results-heading" data-letter="F">F</a>
+        <a href="#results-heading" data-letter="G">G</a>
+        <a href="#results-heading" data-letter="H">H</a>
+        <a href="#results-heading" data-letter="I">I</a>
+        <a href="#results-heading" data-letter="J">J</a>
+        <a href="#results-heading" data-letter="K">K</a>
+        <a href="#results-heading" data-letter="L">L</a>
+        <a href="#results-heading" data-letter="M">M</a>
+        <a href="#results-heading" data-letter="N">N</a>
+        <a href="#results-heading" data-letter="O">O</a>
+        <a href="#results-heading" data-letter="P">P</a>
+        <a href="#results-heading" data-letter="Q">Q</a>
+        <a href="#results-heading" data-letter="R">R</a>
+        <a href="#results-heading" data-letter="S">S</a>
+        <a href="#results-heading" data-letter="T">T</a>
+        <a href="#results-heading" data-letter="U">U</a>
+        <a href="#results-heading" data-letter="V">V</a>
+        <a href="#results-heading" data-letter="W">W</a>
+        <a href="#results-heading" data-letter="X">X</a>
+        <a href="#results-heading" data-letter="Y">Y</a>
+        <a href="#results-heading" data-letter="Z">Z</a>
+      </div>
+    </nav>
+
+    <div id="explorer" class="explorer" hidden>
+      <aside class="filters" aria-labelledby="filter-heading">
+        <div class="section-top"><h2 id="filter-heading">Find your recipe</h2><button id="reset-button" class="text-button" type="button">Reset all</button></div>
+        <form id="search-form" role="search">
+          <label for="name-search">BY NAME</label>
+          <div class="input-wrap"><span aria-hidden="true">&#8981;</span><input id="name-search" type="search" placeholder="Try &ldquo;Hanky Panky&rdquo;" autocomplete="off"></div>
+          <label for="ingredient-search">BY INGREDIENTS</label>
+          <textarea id="ingredient-search" rows="3" placeholder="gin, lemon, bitters" aria-describedby="ingredient-help" spellcheck="false"></textarea>
+          <p id="ingredient-help" class="field-help">Separate ingredients with commas. Every ingredient must match; extra recipe ingredients are allowed.</p>
+          <p class="small-label">A FEW PLACES TO START</p>
+          <div class="ingredient-chips" aria-label="Quick ingredient filters">
+            <button type="button" data-ingredient="gin" aria-pressed="false">Gin <span aria-hidden="true">+</span></button>
+            <button type="button" data-ingredient="whisky" aria-pressed="false">Whisky <span aria-hidden="true">+</span></button>
+            <button type="button" data-ingredient="rum" aria-pressed="false">Rum <span aria-hidden="true">+</span></button>
+            <button type="button" data-ingredient="lemon" aria-pressed="false">Lemon <span aria-hidden="true">+</span></button>
+            <button type="button" data-ingredient="vermouth" aria-pressed="false">Vermouth <span aria-hidden="true">+</span></button>
+            <button type="button" data-ingredient="bitters" aria-pressed="false">Bitters <span aria-hidden="true">+</span></button>
+          </div>
+          <label for="recipe-type">INCLUDE</label>
+          <select id="recipe-type"><option value="all">All recipes &amp; preparations</option><option value="drink">Drinks only</option><option value="ingredient_preparation">Ingredient preparations only</option></select>
+          <label class="checkbox-label" for="review-only"><input id="review-only" type="checkbox"> Only recipes with review notes</label>
+        </form>
+
+        <button id="about-button" class="text-button" type="button">Collection notes</button>
+      </aside>
+
+      <section class="recipe-section" aria-labelledby="results-heading">
+        <div class="results-toolbar">
+          <div><p class="eyebrow">EXPLORE THE COLLECTION</p><h2 id="results-heading" tabindex="-1">The recipe cabinet</h2><p id="result-count" class="result-count" role="status" aria-live="polite" aria-atomic="true"></p></div>
+          <label class="sort-label" for="sort-order">Sort by<select id="sort-order"><option value="az">Name A&ndash;Z</option><option value="za">Name Z&ndash;A</option></select></label>
+        </div>
+        <div id="active-filters" class="active-filters" aria-label="Current search" hidden></div>
+        <div id="recipe-grid" class="recipe-grid"></div>
+        <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">&#9671;</span><h3>No recipes on this shelf.</h3><p>Try another starting letter, fewer ingredients, or a shorter name. Starting letter, name and ingredient filters apply together.</p><button id="empty-reset" type="button" class="primary-button">Clear all filters</button></div>
+        <div class="more-row"><button id="show-more" class="secondary-button" type="button" hidden>Show more recipes</button><span id="shown-count"></span></div>
+      </section>
+    </div>
+  </main>
+  <footer><span>THE SAVOY COCKTAILS</span><p>Recipes &amp; provenance from <a href="http://savoystomp.flannestad.com/" target="_blank" rel="noopener noreferrer">Savoy Stomp</a>. A research collection. Please drink responsibly.</p><button id="replace-button" class="text-button" type="button">Open another JSON</button></footer>
+
+  <dialog id="recipe-dialog" aria-labelledby="recipe-title"><div class="dialog-top"><span class="eyebrow">FROM THE CABINET</span><button id="close-recipe" class="close-button" type="button" aria-label="Close recipe">&#10005;</button></div><div id="recipe-detail"></div></dialog>
+  <dialog id="about-dialog" aria-labelledby="about-title"><div class="dialog-top"><span class="eyebrow">READ BEFORE MIXING</span><button id="close-about" class="close-button" type="button" aria-label="Close collection notes">&#10005;</button></div><h2 id="about-title">About the collection</h2><div id="about-content"></div></dialog>
+  <noscript><p class="load-panel">Enable JavaScript to load and search this entirely client-side recipe collection.</p></noscript>
+</body>
+</html>
