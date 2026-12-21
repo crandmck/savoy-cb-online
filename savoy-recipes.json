@@ -5,7 +5,7 @@
   "coverage": {
     "index_linked_posts": 909,
     "unresolved_posts": 41,
-    "recipes_with_review_notes": 115,
+    "recipes_with_review_notes": 107,
     "complete_recipe_extraction_claimed": false
   },
   "recipes": [
@@ -14,7 +14,8 @@
       "name": "Abbey Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2007/05/27/the-abbey-cocktail/index.html",
       "index_names": [
-        "Abbey Cocktail"
+        "Abbey Cocktail",
+        "Savoy Cocktail Volume"
       ],
       "ingredients": [
         {
@@ -64,7 +65,8 @@
       "yield_text": null,
       "review_notes": [],
       "source_urls": [
-        "http://savoystomp.flannestad.com/2007/05/27/the-abbey-cocktail/index.html"
+        "http://savoystomp.flannestad.com/2007/05/27/the-abbey-cocktail/index.html",
+        "http://savoystomp.flannestad.com/2008/07/21/savoy-cocktail-volume/index.html"
       ],
       "recipe_type": "drink"
     },
@@ -221,7 +223,7 @@
         "Chill before serving."
       ],
       "preparation_source_text": [
-        "Dissolve 1 lump of sugar, (leave this out if you are using a sweetened Absinthe-a-like,) using the French drip spoon, and fill glass with cold water."
+        "Dissolve 1 lump of sugar, (leave this out if you are using a sweetened  absinthe) using the French drip spoon, and fill glass with cold water."
       ],
       "preparation_alternatives": [],
       "yield_text": null,
@@ -1567,7 +1569,8 @@
       "name": "Homemade Grenadine",
       "source_url": "http://savoystomp.flannestad.com/2007/12/14/american-beauty/index.html",
       "index_names": [
-        "American Beauty"
+        "American Beauty",
+        "Apple Jack (Special) Cocktail"
       ],
       "ingredients": [
         {
@@ -1612,7 +1615,8 @@
       "yield_text": null,
       "review_notes": [],
       "source_urls": [
-        "http://savoystomp.flannestad.com/2007/12/14/american-beauty/index.html"
+        "http://savoystomp.flannestad.com/2007/12/14/american-beauty/index.html",
+        "http://savoystomp.flannestad.com/2008/01/30/apple-jack-special-cocktail/index.html"
       ],
       "recipe_type": "ingredient_preparation"
     },
@@ -2204,60 +2208,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "apple-jack-special-cocktail-aa9efa5003",
-      "name": "Apple Jack (Special) Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2008/01/30/apple-jack-special-cocktail/index.html",
-      "index_names": [
-        "Apple Jack (Special) Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "*1 Cup Pomegranate Juice (Knudsen Just Pomegranate)",
-          "original_text": "1 Cup Pomegranate Juice",
-          "ingredient": "Pomegranate Juice",
-          "annotations": [
-            "Knudsen Just Pomegranate"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Cup Sugar",
-          "original_text": "1 Cup Sugar",
-          "ingredient": "Sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 Cup Pomegranate Concentrate",
-          "original_text": "1/4 Cup Pomegranate Concentrate",
-          "ingredient": "Pomegranate Concentrate",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 Cup Vodka",
-          "original_text": "1/4 Cup Vodka",
-          "ingredient": "Vodka",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": [
-        "Mix the specified ingredients.",
-        "Shake the ingredients."
-      ],
-      "preparation_source_text": [
-        "Combine sugar with juice and shake until dissolved. Add Pomegranate Concentrate and Vodka."
-      ],
-      "preparation_alternatives": [],
-      "yield_text": null,
-      "review_notes": [],
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2008/01/30/apple-jack-special-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "apple-jack-cocktail-87eb406575",
       "name": "Apple Jack Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2008/01/29/apple-jack-cocktail/index.html",
@@ -2309,7 +2259,7 @@
     },
     {
       "id": "the-apple-jack-rabbit-cocktail-ece4f2f8f8",
-      "name": "The Apple Jack Rabbit Cocktail",
+      "name": "Apple Jack Rabbit Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2008/02/04/apple-jack-rabbit-cocktail/index.html",
       "index_names": [
         "Apple Jack Rabbit Cocktail"
@@ -2363,63 +2313,6 @@
       "preparation_alternatives": [],
       "yield_text": null,
       "review_notes": [],
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2008/02/04/apple-jack-rabbit-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "apple-jack-rabbit-cocktail-714d8854be",
-      "name": "Apple Jack Rabbit Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2008/02/04/apple-jack-rabbit-cocktail/index.html",
-      "index_names": [
-        "Apple Jack Rabbit Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "6 part Apple Jack (1 1/2 oz)",
-          "original_text": "6 part Apple Jack",
-          "ingredient": "Apple Jack",
-          "annotations": [
-            "1 1/2 oz"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 part Lemon Juice (1/4 oz)",
-          "original_text": "1 part Lemon Juice",
-          "ingredient": "Lemon Juice",
-          "annotations": [
-            "1/4 oz"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 part Orange Juice (1/4 oz)",
-          "original_text": "1 part Orange Juice",
-          "ingredient": "Orange Juice",
-          "annotations": [
-            "1/4 oz"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 part Maple Syrup (1/4 oz)",
-          "original_text": "1 part Maple Syrup",
-          "ingredient": "Maple Syrup",
-          "annotations": [
-            "1/4 oz"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": [],
-      "preparation_source_text": [],
-      "preparation_alternatives": [],
-      "yield_text": null,
-      "review_notes": [
-        "No discrete preparation block extracted; consult the source."
-      ],
       "source_urls": [
         "http://savoystomp.flannestad.com/2008/02/04/apple-jack-rabbit-cocktail/index.html"
       ],
@@ -3922,7 +3815,7 @@
     },
     {
       "id": "the-barbary-coast-cocktail-a6fef81427",
-      "name": "The Barbary Coast Cocktail",
+      "name": "Barbary Coast Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2008/02/29/barbary-coast-cocktail/index.html",
       "index_names": [
         "Barbary Coast Cocktail"
@@ -6147,152 +6040,6 @@
       ],
       "source_urls": [
         "http://savoystomp.flannestad.com/2011/05/03/botw-ale-flip/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "bourbon-cocktail-for-bottling-6e6a78d07b",
-      "name": "Bourbon Cocktail for Bottling",
-      "source_url": "http://savoystomp.flannestad.com/2011/03/22/bourbon-cocktail-for-bottling/index.html",
-      "index_names": [
-        "Bourbon Cocktail for Bottling"
-      ],
-      "ingredients": [
-        {
-          "raw": "5 Gallons Bourbon Rye Whisky.",
-          "original_text": "5 Gallons Bourbon Rye Whisky",
-          "ingredient": "Bourbon Rye Whisky",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 Gallons Water.",
-          "original_text": "2 Gallons Water",
-          "ingredient": "Water",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Quart Gomme Syrup.",
-          "original_text": "1 Quart Gomme Syrup",
-          "ingredient": "Gomme Syrup",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 Ounces Tincture of Orange Peel.",
-          "original_text": "2 Ounces Tincture of Orange Peel",
-          "ingredient": "Tincture of Orange Peel",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Ounce Tincture of Lemon Peel.",
-          "original_text": "1 Ounce Tincture of Lemon Peel",
-          "ingredient": "Tincture of Lemon Peel",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Ounce Tincture Gentian.",
-          "original_text": "1 Ounce Tincture Gentian",
-          "ingredient": "Tincture Gentian",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 Ounce Tincture of Cardamoms.",
-          "original_text": "1/2 Ounce Tincture of Cardamoms",
-          "ingredient": "Tincture of Cardamoms",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": [
-        "Mix the specified ingredients."
-      ],
-      "preparation_source_text": [],
-      "preparation_alternatives": [],
-      "yield_text": null,
-      "review_notes": [
-        "Historical preparation involves open flame or obsolete colouring; hazardous directions are not reproduced. Specialist safety review is required."
-      ],
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/03/22/bourbon-cocktail-for-bottling/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "bourbon-cocktail-for-bottling-6c3dd285bc",
-      "name": "Bourbon Cocktail for Bottling",
-      "source_url": "http://savoystomp.flannestad.com/2011/03/22/bourbon-cocktail-for-bottling/index.html",
-      "index_names": [
-        "Bourbon Cocktail for Bottling"
-      ],
-      "ingredients": [
-        {
-          "raw": "Take 5 gallons of Bourbon.",
-          "original_text": "5 gallons of Bourbon",
-          "ingredient": "Bourbon",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 gallons of water.",
-          "original_text": "2 gallons of water",
-          "ingredient": "water",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 quart of gum syrup.",
-          "original_text": "1 quart of gum syrup",
-          "ingredient": "gum syrup",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 ounces of tincture of orange peel.",
-          "original_text": "2 ounces of tincture of orange peel",
-          "ingredient": "tincture of orange peel",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 ounce of tincture of lemon peel.",
-          "original_text": "1 ounce of tincture of lemon peel",
-          "ingredient": "tincture of lemon peel",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 ounce of tincture of gentian.",
-          "original_text": "1 ounce of tincture of gentian",
-          "ingredient": "tincture of gentian",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "½ ounce of tincture of cardamoms.",
-          "original_text": "½ ounce of tincture of cardamoms",
-          "ingredient": "tincture of cardamoms",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": [
-        "Mix the specified ingredients."
-      ],
-      "preparation_source_text": [
-        "Mix these ingredients thoroughly, and color with"
-      ],
-      "preparation_alternatives": [],
-      "yield_text": null,
-      "review_notes": [
-        "Historical preparation involves open flame or obsolete colouring; hazardous directions are not reproduced. Specialist safety review is required."
-      ],
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/03/22/bourbon-cocktail-for-bottling/index.html"
       ],
       "recipe_type": "drink"
     },
@@ -11393,7 +11140,7 @@
     },
     {
       "id": "the-corn-popper-6b3334143f",
-      "name": "The Corn Popper",
+      "name": "Corn Popper, The",
       "source_url": "http://savoystomp.flannestad.com/2008/07/23/corn-popper-cocktail/index.html",
       "index_names": [
         "Corn Popper Cocktail"
@@ -11446,7 +11193,7 @@
     },
     {
       "id": "the-corn-popper-659d1bf37f",
-      "name": "The Corn Popper",
+      "name": "Corn Popper, The",
       "source_url": "http://savoystomp.flannestad.com/2008/07/23/corn-popper-cocktail/index.html",
       "index_names": [
         "Corn Popper Cocktail"
@@ -11501,7 +11248,7 @@
     },
     {
       "id": "the-cornell-special-cocktail-38b9e0883f",
-      "name": "The Cornell Special Cocktail",
+      "name": "Cornell Special Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2008/07/24/cornell-special-cocktail/index.html",
       "index_names": [
         "Cornell Special Cocktail"
@@ -11982,7 +11729,7 @@
     },
     {
       "id": "the-cowboy-cocktail-c1fea07d83",
-      "name": "The Cowboy Cocktail",
+      "name": "Cowboy Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2008/07/31/cowboy-cocktail/index.html",
       "index_names": [
         "Cowboy Cocktail"
@@ -12210,7 +11957,7 @@
     },
     {
       "id": "the-crow-cocktail-7fbdf29ac1",
-      "name": "The Crow Cocktail",
+      "name": "Crow Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2008/08/02/crow-cocktail/index.html",
       "index_names": [
         "Crow Cocktail"
@@ -12262,7 +12009,7 @@
     },
     {
       "id": "the-crow-e722bc68e5",
-      "name": "The Crow",
+      "name": "Crow, The",
       "source_url": "http://savoystomp.flannestad.com/2008/08/02/crow-cocktail/index.html",
       "index_names": [
         "Crow Cocktail"
@@ -12294,7 +12041,9 @@
           "origin": "source_formula"
         }
       ],
-      "preparation": [],
+      "preparation": [
+        "Shake well and strain into cocktail glass."
+      ],
       "preparation_source_text": [],
       "preparation_alternatives": [],
       "yield_text": null,
@@ -12468,7 +12217,7 @@
     },
     {
       "id": "the-cubano-cocktail-9efaecbb19",
-      "name": "The Cubano Cocktail",
+      "name": "Cubano Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2008/08/06/cubano-cocktail/index.html",
       "index_names": [
         "Cubano Cocktail"
@@ -12540,7 +12289,7 @@
     },
     {
       "id": "the-culross-cocktail-cd53e78dcf",
-      "name": "The Culross Cocktail",
+      "name": "Culross Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2008/08/07/culross-cocktail/index.html",
       "index_names": [
         "Culross Cocktail"
@@ -13272,7 +13021,8 @@
       "name": "Jewel Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2009/01/11/daniel-shoemaker-part-one/index.html",
       "index_names": [
-        "Daniel Shoemaker--Part One"
+        "Daniel Shoemaker--Part One",
+        "Savoy Cocktail Volume"
       ],
       "ingredients": [
         {
@@ -13324,7 +13074,8 @@
       "yield_text": "(6 People)",
       "review_notes": [],
       "source_urls": [
-        "http://savoystomp.flannestad.com/2009/01/11/daniel-shoemaker-part-one/index.html"
+        "http://savoystomp.flannestad.com/2009/01/11/daniel-shoemaker-part-one/index.html",
+        "http://savoystomp.flannestad.com/2008/07/21/savoy-cocktail-volume/index.html"
       ],
       "recipe_type": "drink"
     },
@@ -13488,7 +13239,7 @@
     },
     {
       "id": "the-judge-jr-cocktail-3ee5fa6bbf",
-      "name": "The Judge Jr. Cocktail",
+      "name": "Judge Jr. Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2009/01/16/daniel-shoemaker-part-3/index.html",
       "index_names": [
         "Daniel Shoemaker--Part Three"
@@ -13536,7 +13287,7 @@
     },
     {
       "id": "the-judgette-cocktail-e6e876f643",
-      "name": "The Judgette Cocktail",
+      "name": "Judgette Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2009/01/16/daniel-shoemaker-part-3/index.html",
       "index_names": [
         "Daniel Shoemaker--Part Three"
@@ -15355,7 +15106,7 @@
     },
     {
       "id": "the-dodge-special-cocktail-b4caad1fba",
-      "name": "The Dodge Special Cocktail",
+      "name": "Dodge Special Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2008/09/05/dodge-special-cocktail/index.html",
       "index_names": [
         "Dodge Special Cocktail"
@@ -16177,151 +15928,6 @@
       ],
       "preparation_source_text": [
         "Shake well and strain into cocktail glass."
-      ],
-      "preparation_alternatives": [],
-      "yield_text": null,
-      "review_notes": [],
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2008/09/25/elk-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "elk-cocktail-bf5df5f4a6",
-      "name": "Elk Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2008/09/25/elk-cocktail/index.html",
-      "index_names": [
-        "Elk Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 1/2 oz Lindesfarne Sloe Gin",
-          "original_text": "1 1/2 oz Lindesfarne Sloe Gin",
-          "ingredient": "Lindesfarne Sloe Gin",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3/4 oz Stillwater Vodka",
-          "original_text": "3/4 oz Stillwater Vodka",
-          "ingredient": "Stillwater Vodka",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 teaspoon French Vermouth",
-          "original_text": "1 teaspoon French Vermouth",
-          "ingredient": "French Vermouth",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": [
-        "Stir the ingredients.",
-        "Strain before serving.",
-        "Serve in a cocktail glass."
-      ],
-      "preparation_source_text": [
-        "Stir and strain into a cocktail glass."
-      ],
-      "preparation_alternatives": [],
-      "yield_text": null,
-      "review_notes": [],
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2008/09/25/elk-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "elk-cocktail-6aef7f9b47",
-      "name": "Elk Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2008/09/25/elk-cocktail/index.html",
-      "index_names": [
-        "Elk Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 1/2 oz Stillwater Vodka",
-          "original_text": "1 1/2 oz Stillwater Vodka",
-          "ingredient": "Stillwater Vodka",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3/4 oz Lindesfarne Sloe Gin",
-          "original_text": "3/4 oz Lindesfarne Sloe Gin",
-          "ingredient": "Lindesfarne Sloe Gin",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 teaspoon French Vermouth",
-          "original_text": "1 teaspoon French Vermouth",
-          "ingredient": "French Vermouth",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": [
-        "Stir the ingredients.",
-        "Strain before serving.",
-        "Serve in a cocktail glass."
-      ],
-      "preparation_source_text": [
-        "Stir and strain into a cocktail glass."
-      ],
-      "preparation_alternatives": [],
-      "yield_text": null,
-      "review_notes": [],
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2008/09/25/elk-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "elk-cocktail-bb7edb6848",
-      "name": "Elk Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2008/09/25/elk-cocktail/index.html",
-      "index_names": [
-        "Elk Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "3/4 oz Beefeater Gin",
-          "original_text": "3/4 oz Beefeater Gin",
-          "ingredient": "Beefeater Gin",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3/4 oz Stillwater Vodka",
-          "original_text": "3/4 oz Stillwater Vodka",
-          "ingredient": "Stillwater Vodka",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3/4 oz Lindesfarne Sloe Gin",
-          "original_text": "3/4 oz Lindesfarne Sloe Gin",
-          "ingredient": "Lindesfarne Sloe Gin",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 teaspoon French Vermouth",
-          "original_text": "1 teaspoon French Vermouth",
-          "ingredient": "French Vermouth",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": [
-        "Stir the ingredients.",
-        "Strain before serving.",
-        "Serve in a cocktail glass."
-      ],
-      "preparation_source_text": [
-        "Stir and strain into a cocktail glass."
       ],
       "preparation_alternatives": [],
       "yield_text": null,
@@ -18061,7 +17667,7 @@
     },
     {
       "id": "the-frankenjack-cocktail-178317e1c3",
-      "name": "The Frankenjack Cocktail",
+      "name": "Frankenjack Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2008/10/21/frankenjack-cocktail/index.html",
       "index_names": [
         "Frankenjack Cocktail"
@@ -19895,7 +19501,7 @@
     },
     {
       "id": "the-golden-gate-cocktail-893a7d1c73",
-      "name": "The Golden Gate Cocktail",
+      "name": "Golden Gate Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2008/11/11/golden-gate-cocktail/index.html",
       "index_names": [
         "Golden Gate Cocktail"
@@ -20429,7 +20035,7 @@
     },
     {
       "id": "the-grape-vine-cocktail-a343bd3ac8",
-      "name": "The Grape Vine Cocktail",
+      "name": "Grape Vine Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2008/11/17/grape-vine-cocktail/index.html",
       "index_names": [
         "Grape Vine Cocktail"
@@ -23434,7 +23040,7 @@
     },
     {
       "id": "the-hurricane-cocktail-38fcb5dfdd",
-      "name": "The Hurricane Cocktail",
+      "name": "Hurricane Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2009/01/02/hurricane-cocktail/index.html",
       "index_names": [
         "Hurricane Cocktail"
@@ -23487,7 +23093,7 @@
     },
     {
       "id": "the-hurricane-cocktail-0639ff1083",
-      "name": "The Hurricane Cocktail",
+      "name": "Hurricane Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2009/01/02/hurricane-cocktail/index.html",
       "index_names": [
         "Hurricane Cocktail"
@@ -27149,7 +26755,7 @@
     },
     {
       "id": "the-los-angeles-cocktail-4d89b45dd7",
-      "name": "The Los Angeles Cocktail",
+      "name": "Los Angeles Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2009/02/18/los-angeles-cocktail/index.html",
       "index_names": [
         "Los Angeles Cocktail"
@@ -27457,7 +27063,7 @@
     },
     {
       "id": "the-magnolia-blossom-cocktail-31077d2bc9",
-      "name": "The Magnolia Blossom Cocktail",
+      "name": "Magnolia Blossom Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2009/02/26/magnolia-blossom-cocktail/index.html",
       "index_names": [
         "Magnolia Blossom Cocktail"
@@ -27806,7 +27412,7 @@
     },
     {
       "id": "the-mamie-taylor-cocktail-247bceb310",
-      "name": "The Mamie Taylor Cocktail",
+      "name": "Mamie Taylor Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2009/03/04/mamie-taylor-cocktail/index.html",
       "index_names": [
         "Mamie Taylor Cocktail"
@@ -29012,7 +28618,7 @@
     },
     {
       "id": "the-earthquake-cocktail-5ea2cf4656",
-      "name": "The Earthquake Cocktail",
+      "name": "Earthquake Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2008/09/22/martin-cate/index.html",
       "index_names": [
         "Martin Cate"
@@ -29321,7 +28927,7 @@
     },
     {
       "id": "the-dead-reckoning-2c9c0b4510",
-      "name": "The Dead Reckoning",
+      "name": "Dead Reckoning, The",
       "source_url": "http://savoystomp.flannestad.com/2008/09/22/martin-cate/index.html",
       "index_names": [
         "Martin Cate"
@@ -29770,7 +29376,7 @@
     },
     {
       "id": "the-marvel-cocktail-b9086d7544",
-      "name": "The Marvel Cocktail",
+      "name": "Marvel Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2009/03/19/marvel-cocktail/index.html",
       "index_names": [
         "Marvel Cocktail"
@@ -31663,7 +31269,7 @@
     },
     {
       "id": "the-mules-hind-leg-08acb92e6f",
-      "name": "The Mule’s Hind Leg",
+      "name": "Mule’s Hind Leg, The",
       "source_url": "http://savoystomp.flannestad.com/2009/04/07/mules-hind-leg-cocktail/index.html",
       "index_names": [
         "Mule's Hind Leg Cocktail"
@@ -31913,7 +31519,7 @@
     },
     {
       "id": "the-nevada-cocktail-7d0d91cf32",
-      "name": "The Nevada Cocktail",
+      "name": "Nevada Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2009/04/09/nevada-cocktail/index.html",
       "index_names": [
         "Nevada Cocktail"
@@ -33458,67 +33064,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "nineteen-twenty-pick-me-up-cocktail-7e81ba7cdb",
-      "name": "Nineteen-Twenty Pick-Me-Up Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2009/04/29/nine-pick-cocktail/index.html",
-      "index_names": [
-        "Nine-Pick Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "2/3 Pernod Absinthe.",
-          "original_text": "2/3 Pernod Absinthe",
-          "ingredient": "Pernod Absinthe",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/3 Gin.",
-          "original_text": "1/3 Gin",
-          "ingredient": "Gin",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura Bitters.",
-          "original_text": "1 Dash Angostura Bitters",
-          "ingredient": "Angostura Bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Orange Bitters.",
-          "original_text": "1 Dash Orange Bitters",
-          "ingredient": "Orange Bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Gomme Syrup.",
-          "original_text": "1 Dash Gomme Syrup",
-          "ingredient": "Gomme Syrup",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": [
-        "Shake the ingredients.",
-        "Strain before serving.",
-        "Add soda water as directed.",
-        "Serve in a wine glass."
-      ],
-      "preparation_source_text": [
-        "Shake well, strain into medium size wine-glass, and fill balance with soda water."
-      ],
-      "preparation_alternatives": [],
-      "yield_text": null,
-      "review_notes": [],
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/04/29/nine-pick-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "nineteen-cocktail-d3538158dd",
       "name": "Nineteen Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2009/05/01/nineteen-cocktail/index.html",
@@ -33665,7 +33210,8 @@
       "name": "Nineteen-Twenty Pick-Me-Up Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2009/05/05/nineteen-twenty-pick-me-up-cocktail/index.html",
       "index_names": [
-        "Nineteen-Twenty Pick-Me-Up Cocktail"
+        "Nineteen-Twenty Pick-Me-Up Cocktail",
+        "Nine-Pick Cocktail"
       ],
       "ingredients": [
         {
@@ -33725,7 +33271,8 @@
       "yield_text": null,
       "review_notes": [],
       "source_urls": [
-        "http://savoystomp.flannestad.com/2009/05/05/nineteen-twenty-pick-me-up-cocktail/index.html"
+        "http://savoystomp.flannestad.com/2009/05/05/nineteen-twenty-pick-me-up-cocktail/index.html",
+        "http://savoystomp.flannestad.com/2009/04/29/nine-pick-cocktail/index.html"
       ],
       "recipe_type": "drink"
     },
@@ -42640,119 +42187,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "the-abbey-cocktail-5923047b76",
-      "name": "The Abbey Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2008/07/21/savoy-cocktail-volume/index.html",
-      "index_names": [
-        "Savoy Cocktail Volume"
-      ],
-      "ingredients": [
-        {
-          "raw": "1/2 Dry Gin.",
-          "original_text": "1/2 Dry Gin",
-          "ingredient": "Dry Gin",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 Kina Lillet.",
-          "original_text": "1/4 Kina Lillet",
-          "ingredient": "Kina Lillet",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 Orange Juice.",
-          "original_text": "1/4 Orange Juice",
-          "ingredient": "Orange Juice",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura Bitters.",
-          "original_text": "1 Dash Angostura Bitters",
-          "ingredient": "Angostura Bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": [
-        "Shake the ingredients.",
-        "Strain before serving.",
-        "Serve in a cocktail glass."
-      ],
-      "preparation_source_text": [
-        "Shake well and strain into cocktail glass."
-      ],
-      "preparation_alternatives": [],
-      "yield_text": null,
-      "review_notes": [],
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2008/07/21/savoy-cocktail-volume/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "jewel-cocktail-9842b33958",
-      "name": "Jewel Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2008/07/21/savoy-cocktail-volume/index.html",
-      "index_names": [
-        "Savoy Cocktail Volume"
-      ],
-      "ingredients": [
-        {
-          "raw": "2 Glasses Green Chartreuse.",
-          "original_text": "2 Glasses Green Chartreuse",
-          "ingredient": "Green Chartreuse",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 Glasses Italian Vermouth.",
-          "original_text": "2 Glasses Italian Vermouth",
-          "ingredient": "Italian Vermouth",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 Glasses Gin.",
-          "original_text": "2 Glasses Gin",
-          "ingredient": "Gin",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 Dessertspoonful Orange Bitters.",
-          "original_text": "1/2 Dessertspoonful Orange Bitters",
-          "ingredient": "Orange Bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "6 glasses of 2 oz each makes 12 oz of liquor before dilution. That makes an individual cocktail portion 2 oz per person.",
-          "original_text": "6 glasses of 2 oz each makes 12 oz of liquor before dilution. That makes an individual cocktail portion 2 oz per person",
-          "ingredient": "2 oz each makes 12 oz of liquor before dilution. That makes an individual cocktail portion 2 oz per person",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": [
-        "Shake the ingredients.",
-        "Use the specified citrus-peel garnish.",
-        "Add the specified cherry garnish."
-      ],
-      "preparation_source_text": [
-        "Shake thoroughly and serve with a cherry, squeezing lemon peel on top."
-      ],
-      "preparation_alternatives": [],
-      "yield_text": "(6 People)",
-      "review_notes": [],
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2008/07/21/savoy-cocktail-volume/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "jeyplak-cocktail-ef2abe3d0c",
       "name": "Jeyplak Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2008/07/21/savoy-cocktail-volume/index.html",
@@ -42799,69 +42233,6 @@
       "preparation_alternatives": [],
       "yield_text": null,
       "review_notes": [],
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2008/07/21/savoy-cocktail-volume/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "jeyplak-cocktail-75fc509368",
-      "name": "Jeyplak Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2008/07/21/savoy-cocktail-volume/index.html",
-      "index_names": [
-        "Savoy Cocktail Volume"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 glass or Wineglass is 2 oz",
-          "original_text": "1 glass or Wineglass is 2 oz",
-          "ingredient": "or Wineglass is 2 oz",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2/3 is 1 1/2 oz",
-          "original_text": "2/3 is 1 1/2 oz",
-          "ingredient": "is 1 1/2 oz",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 is a generous 1 oz",
-          "original_text": "1/2 is a generous 1 oz",
-          "ingredient": "is a generous 1 oz",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/3 is 3/4 oz",
-          "original_text": "1/3 is 3/4 oz",
-          "ingredient": "is 3/4 oz",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 is a generous 1/2 oz",
-          "original_text": "1/4 is a generous 1/2 oz",
-          "ingredient": "is a generous 1/2 oz",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/8 is a generous 1/4 oz",
-          "original_text": "1/8 is a generous 1/4 oz",
-          "ingredient": "is a generous 1/4 oz",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": [],
-      "preparation_source_text": [],
-      "preparation_alternatives": [],
-      "yield_text": null,
-      "review_notes": [
-        "No discrete preparation block extracted; consult the source."
-      ],
       "source_urls": [
         "http://savoystomp.flannestad.com/2008/07/21/savoy-cocktail-volume/index.html"
       ],
@@ -49970,137 +49341,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "the-paramaribo-park-club-gin-sling-from-the-dutch-guiana-capital-city-of-suriname-c1b5dfa3d9",
-      "name": "The Paramaribo Park Club Gin Sling from the Dutch Guiana Capital City of Suriname",
-      "source_url": "http://savoystomp.flannestad.com/2011/05/29/straits-sling/index.html",
-      "index_names": [
-        "Straits Sling"
-      ],
-      "ingredients": [
-        {
-          "raw": "2 oz Best Dry Gin",
-          "original_text": "2 oz Best Dry Gin",
-          "ingredient": "Best Dry Gin",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Pony Cherry Brandy (1 oz Cherry Heering)",
-          "original_text": "1 Pony Cherry Brandy",
-          "ingredient": "Cherry Brandy",
-          "annotations": [
-            "1 oz Cherry Heering"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tsp each Cognac & Benedictine",
-          "original_text": "1 tsp each Cognac & Benedictine",
-          "ingredient": "each Cognac & Benedictine",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": [
-        "Shake the ingredients.",
-        "Strain before serving.",
-        "Add soda water as directed.",
-        "Add the specified cherry garnish.",
-        "Chill before serving.",
-        "Serve in a highball glass."
-      ],
-      "preparation_source_text": [
-        "Juice & Hulls 2 small limes (1 oz Lime Juice)",
-        "Shake with fine ice till quite cold, strain into short highball glass, letting some of the ice go in also."
-      ],
-      "preparation_alternatives": [],
-      "yield_text": null,
-      "review_notes": [],
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/05/29/straits-sling/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "the-paramaribo-park-club-gin-sling-from-the-dutch-guiana-capital-city-of-suriname-9b8ec165fb",
-      "name": "The Paramaribo Park Club Gin Sling from the Dutch Guiana Capital City of Suriname",
-      "source_url": "http://savoystomp.flannestad.com/2011/05/29/straits-sling/index.html",
-      "index_names": [
-        "Straits Sling"
-      ],
-      "ingredients": [
-        {
-          "raw": ".75 oz fresh lemon juice",
-          "original_text": ".75 oz fresh lemon juice",
-          "ingredient": "fresh lemon juice",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": ".25 oz simple syrup (or to taste)",
-          "original_text": ".25 oz simple syrup",
-          "ingredient": "simple syrup",
-          "annotations": [
-            "or to taste"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": ".25 oz Benedictine",
-          "original_text": ".25 oz Benedictine",
-          "ingredient": "Benedictine",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": ".5 oz Heering",
-          "original_text": ".5 oz Heering",
-          "ingredient": "Heering",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1.5 oz Plymouth",
-          "original_text": "1.5 oz Plymouth",
-          "ingredient": "Plymouth",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "dash orange bitters",
-          "original_text": "dash orange bitters",
-          "ingredient": "dash orange bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "dash Angostura bitters",
-          "original_text": "dash Angostura bitters",
-          "ingredient": "dash Angostura bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 oz seltzer.",
-          "original_text": "2 oz seltzer",
-          "ingredient": "seltzer",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": [],
-      "preparation_source_text": [],
-      "preparation_alternatives": [],
-      "yield_text": null,
-      "review_notes": [
-        "No discrete preparation block extracted; consult the source."
-      ],
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/05/29/straits-sling/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "strawberry-cocktail-d31d97cc97",
       "name": "Strawberry Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2010/06/23/strawberry-cocktail/index.html",
@@ -51286,7 +50526,7 @@
     },
     {
       "id": "the-tantris-sidecar-adce8c2383",
-      "name": "The Tantris Sidecar",
+      "name": "Tantris Sidecar, The",
       "source_url": "http://savoystomp.flannestad.com/2010/08/05/tantalus-cocktail/index.html",
       "index_names": [
         "Tantalus Cocktail"
@@ -52739,7 +51979,7 @@
     },
     {
       "id": "the-laphroaig-project-6dd402a824",
-      "name": "The Laphroaig Project:",
+      "name": "Laphroaig Project:, The",
       "source_url": "http://savoystomp.flannestad.com/2010/09/02/tipperary-cocktail-no-1/index.html",
       "index_names": [
         "Tipperary Cocktail (No. 1)"
@@ -53087,59 +52327,6 @@
       "preparation_source_text": [
         "Use small bar glass.",
         "Shake well and strain into a large bar glass (12 oz Schumann Glass, over a single large cube of ice). Fill up the glass with plain soda water and imbibe while it is lively."
-      ],
-      "preparation_alternatives": [],
-      "yield_text": null,
-      "review_notes": [],
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/05/19/tom-collins-whisky/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "tom-collins-whiskey-4092fea03e",
-      "name": "Tom Collins Whiskey",
-      "source_url": "http://savoystomp.flannestad.com/2011/05/19/tom-collins-whisky/index.html",
-      "index_names": [
-        "Tom Collins Whisky"
-      ],
-      "ingredients": [
-        {
-          "raw": "Take 5 or 6 dashes of gum syrup.",
-          "original_text": "5 or 6 dashes of gum syrup",
-          "ingredient": "or 6 dashes of gum syrup",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "Juice of a small lemon.",
-          "original_text": "Juice of a small lemon",
-          "ingredient": "Juice of a small lemon",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 large wine-glass of whiskey.",
-          "original_text": "1 large wine-glass of whiskey",
-          "ingredient": "large wine-glass of whiskey",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 or 3 lumps of ice.",
-          "original_text": "2 or 3 lumps of ice",
-          "ingredient": "or 3 lumps of ice",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": [
-        "Shake the ingredients.",
-        "Strain before serving.",
-        "Add soda water as directed."
-      ],
-      "preparation_source_text": [
-        "Shake up well and strain into a large bar-glass. Fill up the glass with plain soda water and imbibe while it is lively."
       ],
       "preparation_alternatives": [],
       "yield_text": null,
@@ -55081,51 +54268,6 @@
       ],
       "preparation_source_text": [
         "Shake well and strain into cocktail glass."
-      ],
-      "preparation_alternatives": [],
-      "yield_text": null,
-      "review_notes": [],
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/11/15/virgin-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "white-lady-35cecc7e9f",
-      "name": "White Lady",
-      "source_url": "http://savoystomp.flannestad.com/2010/11/15/virgin-cocktail/index.html",
-      "index_names": [
-        "Virgin Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1/6 Brandy",
-          "original_text": "1/6 Brandy",
-          "ingredient": "Brandy",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/6 Creme de Menthe",
-          "original_text": "1/6 Creme de Menthe",
-          "ingredient": "Creme de Menthe",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2/3 Cointreau",
-          "original_text": "2/3 Cointreau",
-          "ingredient": "Cointreau",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": [
-        "Shake the ingredients.",
-        "Strain before serving."
-      ],
-      "preparation_source_text": [
-        "Shake well and strain."
       ],
       "preparation_alternatives": [],
       "yield_text": null,
@@ -57447,7 +56589,8 @@
       "name": "White Lady",
       "source_url": "http://savoystomp.flannestad.com/2011/01/14/white-lady-cocktail/index.html",
       "index_names": [
-        "White Lady Cocktail"
+        "White Lady Cocktail",
+        "Virgin Cocktail"
       ],
       "ingredients": [
         {
@@ -57484,7 +56627,8 @@
       "yield_text": null,
       "review_notes": [],
       "source_urls": [
-        "http://savoystomp.flannestad.com/2011/01/14/white-lady-cocktail/index.html"
+        "http://savoystomp.flannestad.com/2011/01/14/white-lady-cocktail/index.html",
+        "http://savoystomp.flannestad.com/2010/11/15/virgin-cocktail/index.html"
       ],
       "recipe_type": "drink"
     },

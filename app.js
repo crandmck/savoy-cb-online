@@ -118,13 +118,7 @@
     if (recipe.yield_text) meta.push(String(recipe.yield_text));
     content.append(title, element("p", "detail-meta", meta.join(" \u00b7 ")));
     const warnings = strings(recipe.review_notes);
-    if (warnings.length) {
-      const box = element("section", "warning-box");
-      box.setAttribute("aria-label", "Source review notes");
-      box.append(element("strong", "", "Read before mixing"));
-      list(box, warnings);
-      content.append(box);
-    }
+
     content.append(element("h3", "", "Ingredients"));
     const ingredients = element("ul", "ingredient-list");
     recipe.ingredients.forEach(item => {
