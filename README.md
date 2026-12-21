@@ -1,18 +1,22 @@
 # The Savoy Cabinet
 
 A client-only HTML, CSS and JavaScript recipe explorer using the adjacent
-`savoy-recipes.json`. No build, framework, package installation, API, or backend.
+`savoy-recipes.json` and `ingredients.json`. No build, framework, package
+installation, API, or backend.
 
 ## Open it
 
 **Double-click `index.html`**, then use **Choose recipe JSON** to select the
 `savoy-recipes.json` in this folder. Browsers block automatic adjacent-file
 fetching on `file://`; the picker reads your file locally without uploading it.
+Then use **Choose ingredients JSON** in the filters to select `ingredients.json`
+for categorized ingredient buttons. These files are selected separately; name
+and letter searches work even without the ingredient-button file.
 
 For automatic loading, serve this directory with any static web server:
 
 ```sh
-cd /Users/randmckinney/Desktop/misc/savoy-cocktails
+cd /Users/randmckinney/work/open-source/crandmck/savoy-cb-online
 python3 -m http.server 8765 --bind 127.0.0.1
 ```
 
@@ -28,27 +32,44 @@ You can also deploy the folder unchanged to any static website host.
   the letter, while **Reset all** clears every filter. All 26 letters remain
   available even when no recipes match. Names beginning with numbers or
   punctuation are available under **All names**.
-- Search by name, ingredients, or both. Names match every space-separated word.
-- Separate ingredients with commas or newlines: `gin, lemon, bitters` requires
-  all three, even when they appear in different ingredient entries.
+- Search by name, select ingredient buttons, or combine both. Names match every
+  space-separated word. Selecting Gin, Lemon and Bitters requires all three,
+  even when they appear in different ingredient entries.
 - Matches are case- and accent-insensitive substrings; `creme` matches `crème`.
   Ingredient search includes raw text and source-author measures/substitutions.
   It does not infer ingredient synonyms or claim a drink is makeable from only
   your list. Garnishes mentioned only in instructions are not ingredient matches.
-- Quick ingredient buttons toggle filters. **Reset all** clears all filters and
-  sorting. All recipe types and review states are visible by default.
-- Open a recipe for original measures, author annotations, preparation, review
-  notes, and source links. **Escape** closes the dialog.
+- Ingredient buttons toggle filters; selected buttons show a minus sign and
+  active ingredient tags appear above the results. **Reset all** clears all filters and
+  sorting. All recipe types are visible by default.
+- Quick buttons load from adjacent `ingredients.json`, grouped in its top-level
+  property order. Each property contains an array of `{"value":"gin","label":"Gin"}`
+  entries: `value` is the ingredient search term; `label` is the displayed text.
+  Category names turn underscores/hyphens into spaces. Empty arrays display
+  "No ingredients listed." Search values must be nonempty and unique across
+  groups (ignoring accents/case/whitespace); labels must be nonempty strings.
+  Loading or validation errors appear beside **Retry ingredients** and the local
+  picker without blocking recipe search. Invalid replacements preserve the
+  previously loaded groups.
+- Open a recipe for original measures, author annotations, preparation and
+  source links. **Escape** closes the dialog.
 - **Show more recipes** loads another 24 records without another network request.
 
 ## Read before mixing
 
 The supplied collection includes adaptations and ingredient preparations, not
 only verified original Savoy Cocktail Book recipes. It does not claim exhaustive
-extraction. The app preserves its source caveats and displays review warnings
-before instructions; it does not invent missing instructions or convert measures.
+extraction. The app preserves the remaining source content; it does not invent
+missing instructions or convert measures.
 Fractions without units are proportions, not ounces. Parenthetical measures
 may describe a different serving size or ingredient ratio.
+
+Each recipe has one `preparation` text string, displayed in a single
+**Preparation** section with its paragraph breaks preserved. It combines the
+earlier summary and source directions without repeating covered steps.
+Distinct methods and source/summary conflicts are identified within the text.
+An empty string means no directions are available; the app displays an explicit
+incomplete-recipe message rather than inventing instructions.
 
 Historical recipes are not modern safety-vetted instructions. Some involve raw
 eggs, unusual botanicals or obsolete methods. Review the original sources and
@@ -63,12 +84,13 @@ analytics or image requests. Only original-source links leave the app.
 With Node.js 18+:
 
 ```sh
-node --test search.test.cjs
+node --test search.test.cjs ingredients.test.cjs
 ```
 
 Tests use the actual adjacent dataset and check name/ingredient combinations,
 multiple ingredients, accents, numbered variants, sorting, reset semantics,
-alphabet initials, review/type filtering, and malformed input. No test
-dependencies are required.
+alphabet initials, type filtering, preparation-string validation, and malformed input. No test
+dependencies are required. Ingredient checks cover dynamic category order/labels,
+empty groups, invalid configuration and duplicate search values.
 
-`savoy-recipes.json` is the user's original data file and is not modified.
+The app reads the JSON files without modifying them.

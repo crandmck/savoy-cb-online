@@ -6,11 +6,15 @@ const { normalize, ingredientTerms, validateCollection, buildIndex, search } = r
 const data = JSON.parse(readFileSync(join(__dirname, "savoy-recipes.json"), "utf8"));
 const index = buildIndex(validateCollection(data).recipes);
 
-test("all supplied records remain available, including preparations and review notes", () => {
+test("all supplied records remain available, including preparations", () => {
   const all = search(index);
   assert.equal(all.length, data.recipes.length);
   assert.ok(all.some(recipe => recipe.recipe_type === "ingredient_preparation"));
-  assert.ok(all.some(recipe => recipe.review_notes.length));
+  assert.ok(all.every(recipe => !Object.hasOwn(recipe, "review_notes")));
+  assert.ok(all.every(recipe => !Object.hasOwn(recipe, "preparation_alternatives")));
+  assert.ok(all.every(recipe => typeof recipe.preparation === "string"));
+  assert.ok(all.every(recipe => !Object.hasOwn(recipe, "preparation_source_text")));
+  assert.ok(!Object.hasOwn(data.coverage, "recipes_with_review_notes"));
 });
 test("names match case-insensitively with every word, including numbered variants", () => {
   assert.ok(search(index, { name: "hAnKy pAnKy" }).some(recipe => recipe.name.includes("Hanky Panky")));
@@ -42,26 +46,32 @@ test("accents, whitespace, duplicate terms and source-author substitutions are s
 });
 test("filters reset, sort reverses by name, and no-results is an empty array", () => {
   search(index, { name: "missing cocktail xyz" });
-  assert.equal(search(index, { name: "", ingredients: "", type: "all", reviewOnly: false }).length, index.length);
+  assert.equal(search(index, { name: "", ingredients: "", type: "all" }).length, index.length);
   const az = search(index).map(recipe => recipe.name);
   const za = search(index, { sort: "za" }).map(recipe => recipe.name);
   assert.deepEqual(za, [...az].reverse());
   assert.deepEqual(search(index, { ingredients: "nonexistentingredientxyz" }), []);
 });
-test("type and review filters do not misclassify other records", () => {
+test("type filters do not misclassify other records", () => {
   const preparations = search(index, { type: "ingredient_preparation" });
   assert.equal(preparations.length, data.recipes.filter(recipe => recipe.recipe_type === "ingredient_preparation").length);
   assert.ok(preparations.every(recipe => recipe.recipe_type === "ingredient_preparation"));
-  const review = search(index, { reviewOnly: true });
-  assert.equal(review.length, data.recipes.filter(recipe => recipe.review_notes.length).length);
-  assert.ok(review.every(recipe => recipe.review_notes.length));
 });
 test("malformed collections fail explicitly instead of dropping incomplete records", () => {
   assert.throws(() => validateCollection({}), /recipes array/);
   assert.throws(() => validateCollection({ recipes: [{ name: "Invalid" }] }), /Recipe 1/);
   assert.throws(() => validateCollection({ recipes: [data.recipes[0], data.recipes[0]] }), /Recipe 2/);
-  assert.throws(() => validateCollection({ recipes: [{ ...data.recipes[0], review_notes: "unsafe" }] }), /review_notes/);
   assert.equal(validateCollection(data), data);
+});
+test("preparation requires one text string and allows explicitly missing directions", () => {
+  for (const preparation of [undefined, null, [], ["Shake well."], 42, {}]) {
+    assert.throws(() => validateCollection({ recipes: [{ ...data.recipes[0], preparation }] }),
+      /preparation as a text string/);
+  }
+  for (const preparation of ["", "Shake well.\n\nStrain and serve."]) {
+    const collection = { recipes: [{ ...data.recipes[0], preparation }] };
+    assert.equal(validateCollection(collection), collection);
+  }
 });
 test("alphabet filters match only actual name initials, not contained text or aliases", () => {
   const fixtures = buildIndex([
@@ -86,5 +96,5 @@ test("alphabet filters combine with existing criteria and can be switched or cle
   const b = search(index, { letter: "B" });
   assert.ok(b.length > 0);
   assert.ok(b.every(recipe => normalize(recipe.name).startsWith("b")));
-  assert.equal(search(index, { letter: "", name: "", ingredients: "", type: "all", reviewOnly: false }).length, index.length);
+  assert.equal(search(index, { letter: "", name: "", ingredients: "", type: "all" }).length, index.length);
 });

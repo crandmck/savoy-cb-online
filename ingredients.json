@@ -1,0 +1,55 @@
+{
+  "base_spirits": [
+    { "value": "gin", "label": "Gin" },
+    { "value": "whisky", "label": "Whisky" },
+    { "value": "bourbon", "label": "Bourbon" },
+    { "value": "vodka", "label": "Vodka" },
+    { "value": "brandy", "label": "Brandy" },
+    { "value": "cognac", "label": "Cognac" },
+    { "value": "armagnac", "label": "Armagnac" },
+    { "value": "calvados", "label": "Calvados (Apple Brandy)" },
+    { "value": "rum", "label": "Rum" },
+    { "value": "rye_whisky", "label": "Canadian Club Whisky" }
+  ],
+  "citrus": [
+    { "value": "lemon", "label": "Lemon" },
+    { "value": "orange", "label": "Orange juice" },
+    { "value": "lime", "label": "Lime" },
+    { "value": "grapefruit", "label": "Grapefruit" }
+  ],
+  "liqueurs": [
+    { "value": "triple_sec", "label": "Triple Sec" },
+    { "value": "campari", "label": "Campari" },
+    { "value": "aperol", "label": "Aperol" },
+    { "value": "amaro", "label": "Amaro" },
+    { "value": "chartreuse", "label": "Chartreuse" },
+    { "value": "cointreau", "label": "Cointreau" },
+    { "value": "grand_marnier", "label": "Grand Marnier" },
+    { "value": "limoncello", "label": "Limoncello" },
+    { "value": "creme_de_cacao", "label": "Crème de Cacao" },
+    { "value": "creme_de_violette", "label": "Crème de Violette" },
+    { "value": "creme_de_mint", "label": "Crème de Menthe" },
+    { "value": "absinthe", "label": "Absinthe" },
+    { "value": "swedish_punch", "label": "Swedish Punch" },
+    { "value": "cherry_brandy", "label": "Cherry Brandy" }
+  ],
+  "mixers": [
+    { "value": "soda", "label": "Soda" },
+    { "value": "tonic", "label": "Tonic Water" },
+    { "value": "ginger_beer", "label": "Ginger Beer" },
+    { "value": "cola", "label": "Cola" }
+
+  ],
+  "other": [
+    { "value": "vermouth_italian", "label": "Italian Vermouth" },
+    { "value": "vermouth_french", "label": "French Vermouth" },
+    { "value": "lillet", "label": "Kina Lillet" },
+    { "value": "sherry", "label": "Sherry" },
+    { "value": "port", "label": "Port" },
+    { "value": "dubonnet", "label": "Dubonnet" },
+    { "value": "grenadine", "label": "Grenadine" },
+    { "value": "bitters", "label": "Angostura bitters" },
+    { "value": "orange_bitters", "label": "Orange bitters" },
+    { "value": "kirsch", "label": "Kirsch" }
+  ]
+}

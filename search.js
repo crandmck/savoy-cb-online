@@ -19,11 +19,8 @@
           || !Array.isArray(recipe.ingredients) || !recipe.ingredients.length) {
         throw new Error(`Recipe ${index + 1} needs a unique id, a name, and a nonempty ingredients array.`);
       }
-      for (const field of ["preparation", "preparation_source_text", "preparation_alternatives", "review_notes"]) {
-        if (recipe[field] !== undefined && (!Array.isArray(recipe[field])
-            || recipe[field].some(value => typeof value !== "string"))) {
-          throw new Error(`Recipe ${index + 1} has an invalid ${field} list.`);
-        }
+      if (typeof recipe.preparation !== "string") {
+        throw new Error(`Recipe ${index + 1} needs preparation as a text string; use an empty string when unavailable.`);
       }
       for (const ingredient of recipe.ingredients) {
         if (!ingredient || !["raw", "original_text", "ingredient"].some(key =>
@@ -55,7 +52,6 @@
       && names.every(term => entry.name.includes(term))
       && ingredients.every(term => entry.ingredients.includes(term))
       && (!filters.type || filters.type === "all" || entry.recipe.recipe_type === filters.type)
-      && (!filters.reviewOnly || (entry.recipe.review_notes || []).length > 0)
     ).map(entry => entry.recipe);
     const direction = filters.sort === "za" ? -1 : 1;
     return result.sort((a, b) => direction * (

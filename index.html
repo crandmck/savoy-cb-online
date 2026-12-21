@@ -9,6 +9,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23183c32'/%3E%3Cpath d='M15 17h34L32 36zm17 19v13m-10 0h20' fill='none' stroke='%23f5eede' stroke-width='3'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
   <script defer src="search.js"></script>
+  <script defer src="ingredients.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -71,21 +72,18 @@
         <form id="search-form" role="search">
           <label for="name-search">BY NAME</label>
           <div class="input-wrap"><span aria-hidden="true">&#8981;</span><input id="name-search" type="search" placeholder="Try &ldquo;Hanky Panky&rdquo;" autocomplete="off"></div>
-          <label for="ingredient-search">BY INGREDIENTS</label>
-          <textarea id="ingredient-search" rows="3" placeholder="gin, lemon, bitters" aria-describedby="ingredient-help" spellcheck="false"></textarea>
-          <p id="ingredient-help" class="field-help">Separate ingredients with commas. Every ingredient must match; extra recipe ingredients are allowed.</p>
-          <p class="small-label">A FEW PLACES TO START</p>
-          <div class="ingredient-chips" aria-label="Quick ingredient filters">
-            <button type="button" data-ingredient="gin" aria-pressed="false">Gin <span aria-hidden="true">+</span></button>
-            <button type="button" data-ingredient="whisky" aria-pressed="false">Whisky <span aria-hidden="true">+</span></button>
-            <button type="button" data-ingredient="rum" aria-pressed="false">Rum <span aria-hidden="true">+</span></button>
-            <button type="button" data-ingredient="lemon" aria-pressed="false">Lemon <span aria-hidden="true">+</span></button>
-            <button type="button" data-ingredient="vermouth" aria-pressed="false">Vermouth <span aria-hidden="true">+</span></button>
-            <button type="button" data-ingredient="bitters" aria-pressed="false">Bitters <span aria-hidden="true">+</span></button>
+
+          <p class="small-label">INGREDIENTS</p>
+          <div class="ingredient-picker">
+            <p id="ingredient-status" class="ingredient-status" role="status">Loading ingredient filters...</p>
+            <div id="ingredient-chips" class="ingredient-chips" role="group" aria-label="Quick ingredient filters" aria-busy="true"></div>
+            <div class="ingredient-actions">
+              <button id="ingredient-retry" class="text-button" type="button" hidden>Retry ingredients</button>
+              <label class="text-button file-button">Choose ingredients JSON<input id="ingredient-file-input" type="file" accept=".json,application/json"></label>
+            </div>
           </div>
           <label for="recipe-type">INCLUDE</label>
           <select id="recipe-type"><option value="all">All recipes &amp; preparations</option><option value="drink">Drinks only</option><option value="ingredient_preparation">Ingredient preparations only</option></select>
-          <label class="checkbox-label" for="review-only"><input id="review-only" type="checkbox"> Only recipes with review notes</label>
         </form>
 
         <button id="about-button" class="text-button" type="button">Collection notes</button>
@@ -93,7 +91,7 @@
 
       <section class="recipe-section" aria-labelledby="results-heading">
         <div class="results-toolbar">
-          <div><p class="eyebrow">EXPLORE THE COLLECTION</p><h2 id="results-heading" tabindex="-1">The recipe cabinet</h2><p id="result-count" class="result-count" role="status" aria-live="polite" aria-atomic="true"></p></div>
+          <div><h2 id="results-heading" tabindex="-1">All Recipes</h2><p id="result-count" class="result-count" role="status" aria-live="polite" aria-atomic="true"></p></div>
           <label class="sort-label" for="sort-order">Sort by<select id="sort-order"><option value="az">Name A&ndash;Z</option><option value="za">Name Z&ndash;A</option></select></label>
         </div>
         <div id="active-filters" class="active-filters" aria-label="Current search" hidden></div>
