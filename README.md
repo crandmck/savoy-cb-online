@@ -1,4 +1,4 @@
-# The Savoy Cabinet
+# The Savoy Cocktail Book Online
 
 A client-only HTML, CSS and JavaScript recipe explorer using the adjacent
 `savoy-recipes.json` and `ingredients.json`. No build, framework, package
