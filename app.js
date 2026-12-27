@@ -3,7 +3,7 @@
   const { normalize, ingredientTerms, validateCollection, buildIndex, search } = window.SavoySearch;
   const { ingredientGroups } = window.SavoyIngredients;
   const $ = id => document.getElementById(id);
-  const pageSize = 24;
+  const pageSize = 100;
   let collection = null;
   let index = [];
   let matches = [];
@@ -124,7 +124,7 @@
     const meta = [recipe.recipe_type === "ingredient_preparation" ? "Ingredient preparation" : "Drink recipe"];
     if (recipe.yield_text) meta.push(String(recipe.yield_text));
     content.append(title, element("p", "detail-meta", meta.join(" \u00b7 ")));
-    content.append(element("h3", "", "Ingredients"));
+    //content.append(element("h3", "", "Ingredients"));
     const ingredients = element("ul", "ingredient-list");
     recipe.ingredients.forEach(item => {
       const row = element("li");
@@ -132,14 +132,14 @@
       const annotations = strings(item.annotations);
       // Add annotations if they exist
       if (annotations.length) row.append(element("span", "annotation", `${annotations.join("; ")}`));
-      if (item.origin === "author_parenthetical_addition") row.append(element("span", "annotation", "Source author's addition (not part of the printed formula)."));
+      if (item.origin === "author_parenthetical_addition") row.append(element("span", "annotation", "Not part of the original Savoy formula."));
       ingredients.append(row);
     });
     content.append(ingredients);
     //content.append(element("p", "measure-note", "Fractions without a unit are proportions, not ounces. Parenthetical measures can change the recipe's scale or ratio; they are not conversions."));
     content.append(element("h3", "", "Preparation"));
     content.append(element("p", "preparation-text", recipe.preparation.trim() ? recipe.preparation
-      : "No preparation summary is available. The recipe is incomplete; consult the original source."));
+      : ""));
     const urls = [...new Set([...strings(recipe.source_urls), ...(typeof recipe.source_url === "string" ? [recipe.source_url] : [])])];
     const links = element("div", "source-links");
     let validLinks = 0;
@@ -157,7 +157,7 @@
     const content = $("about-content");
     content.replaceChildren();
     if (!collection) {
-      content.append(element("p", "", "Choose savoy-recipes.json to read its coverage and extraction notes. No data leaves your browser."));
+      content.append(element("p", "", "Choose recipes.json to read its coverage and extraction notes. No data leaves your browser."));
       return;
     }
     content.append(element("p", "", "Recipes from the Savoy Cocktail Book."));
@@ -194,17 +194,17 @@
   async function loadAdjacent() {
     const version = ++loadVersion;
     if (location.protocol === "file:") {
-      status("One small step to open the cabinet.", "Browsers restrict fetching adjacent JSON files when opening HTML directly. Choose the savoy-recipes.json file in this folder below. Everything stays on your device.");
+      status("One small step to open the cabinet.", "Browsers restrict fetching adjacent JSON files when opening HTML directly. Choose the recipes.json file in this folder below. Everything stays on your device.");
       return;
     }
-    status("Opening the cabinet\u2026", "Loading the adjacent savoy-recipes.json collection.");
+    status("Opening the cabinet\u2026", "Loading the adjacent recipes.json collection.");
     try {
-      const response = await fetch("./savoy-recipes.json");
-      if (!response.ok) throw new Error(`HTTP ${response.status}: could not fetch savoy-recipes.json.`);
+      const response = await fetch("./recipes.json");
+      if (!response.ok) throw new Error(`HTTP ${response.status}: could not fetch recipes.json.`);
       const data = await response.json();
       if (version === loadVersion) accept(data);
     } catch (error) {
-      if (version === loadVersion) status("The collection could not be opened.", `${error.message} Keep savoy-recipes.json next to index.html, serve this folder with a static web server, or choose the JSON file below.`, true);
+      if (version === loadVersion) status("The collection could not be opened.", `${error.message} Keep recipes.json next to index.html, serve this folder with a static web server, or choose the JSON file below.`, true);
     }
   }
   function ingredientStatus(message, retry = false, busy = false) {
@@ -299,7 +299,7 @@
     const bounds = $(id).getBoundingClientRect();
     if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) $(id).close();
   }));
-  $("replace-button").addEventListener("click", () => $("file-input").click());
+  //$("replace-button").addEventListener("click", () => $("file-input").click());
   $("retry-button").addEventListener("click", loadAdjacent);
   $("file-input").addEventListener("change", async event => {
     const file = event.target.files[0];

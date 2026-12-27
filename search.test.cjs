@@ -3,7 +3,7 @@ const { test } = require("node:test");
 const { readFileSync } = require("node:fs");
 const { join } = require("node:path");
 const { normalize, ingredientTerms, validateCollection, buildIndex, search } = require("./search.js");
-const data = JSON.parse(readFileSync(join(__dirname, "savoy-recipes.json"), "utf8"));
+const data = JSON.parse(readFileSync(join(__dirname, "recipes.json"), "utf8"));
 const index = buildIndex(validateCollection(data).recipes);
 
 test("all supplied records remain available, including preparations", () => {

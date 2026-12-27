@@ -1,13 +1,17 @@
 # The Savoy Cocktail Book Online
 
 A client-only HTML, CSS and JavaScript recipe explorer using the adjacent
-`savoy-recipes.json` and `ingredients.json`. No build, framework, package
+`recipes.json` and `ingredients.json`. No build, framework, package
 installation, API, or backend.
+
+References:
+
+- [Facimile ed. online](https://euvs-vintage-cocktail-books.cld.bz/1930-The-Savoy-Cocktail-Book)
 
 ## Open it
 
 **Double-click `index.html`**, then use **Choose recipe JSON** to select the
-`savoy-recipes.json` in this folder. Browsers block automatic adjacent-file
+`recipes.json` in this folder. Browsers block automatic adjacent-file
 fetching on `file://`; the picker reads your file locally without uploading it.
 Then use **Choose ingredients JSON** in the filters to select `ingredients.json`
 for categorized ingredient buttons. These files are selected separately; name
@@ -94,3 +98,8 @@ dependencies are required. Ingredient checks cover dynamic category order/labels
 empty groups, invalid configuration and duplicate search values.
 
 The app reads the JSON files without modifying them.
+
+## Missing recipes
+
+- Ethel Cocktail https://savoycocktaildatabase.com/cocktails/ethel-cocktail/
+- Gun Cotton https://savoycocktaildatabase.com/cocktails/gun-cotton/
