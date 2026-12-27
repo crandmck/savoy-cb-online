@@ -1,12 +1,13 @@
 # The Savoy Cocktail Book Online
 
-A client-only HTML, CSS and JavaScript recipe explorer using the adjacent
-`recipes.json` and `ingredients.json`. No build, framework, package
-installation, API, or backend.
+This site was inspired by the defunct [Savoy Stomp](http://savoystomp.flannestad.com/index.html) blog by Erik Ellestad, in which he attempted to create and drink all the recipes in the seminal Savoy Cocktail Book.
+
+It's intended to be a more user-friendly version than the book, and is implemented as a  client-only HTML, CSS and JavaScript recipe explorer using `recipes.json` and `ingredients.json` data files. It does not require any build, framework, package installation, API, or backend.
 
 References:
 
-- [Facimile ed. online](https://euvs-vintage-cocktail-books.cld.bz/1930-The-Savoy-Cocktail-Book)
+- [The Savoy Cocktail Book facimile edition online](https://euvs-vintage-cocktail-books.cld.bz/1930-The-Savoy-Cocktail-Book)
+- [The 1930 Savoy Cocktail Book Database](https://savoycocktaildatabase.com/) - A similar project
 
 ## Open it
 
