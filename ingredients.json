@@ -9,11 +9,11 @@
     { "value": "armagnac", "label": "Armagnac" },
     { "value": "calvados", "label": "Calvados (Apple Brandy)" },
     { "value": "rum", "label": "Rum" },
-    { "value": "rye_whisky", "label": "Canadian Club Whisky" }
+    { "value": "rye_whisky", "label": "Rye Whisky" }
   ],
   "citrus": [
     { "value": "lemon", "label": "Lemon" },
-    { "value": "orange", "label": "Orange juice" },
+    { "value": "orange juice", "label": "Orange juice" },
     { "value": "lime", "label": "Lime" },
     { "value": "grapefruit", "label": "Grapefruit" }
   ],
@@ -27,8 +27,8 @@
     { "value": "grand_marnier", "label": "Grand Marnier" },
     { "value": "limoncello", "label": "Limoncello" },
     { "value": "creme_de_cacao", "label": "Crème de Cacao" },
-    { "value": "creme_de_violette", "label": "Crème de Violette" },
-    { "value": "creme_de_mint", "label": "Crème de Menthe" },
+    { "value": "creme_de_violette", "label": "Creme de Violette" },
+    { "value": "creme_de_menthe", "label": "Creme de Menthe" },
     { "value": "absinthe", "label": "Absinthe" },
     { "value": "swedish_punch", "label": "Swedish Punch" },
     { "value": "cherry_brandy", "label": "Cherry Brandy" }

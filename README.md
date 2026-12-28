@@ -29,6 +29,16 @@ Open <http://127.0.0.1:8765>. This command only serves static files; the applica
 logic runs entirely in your browser. Stop the server with Ctrl+C.
 You can also deploy the folder unchanged to any static website host.
 
+## Information pages
+
+The About, Unusual Ingredients, and Measurements pages are authored in
+`pages/*.md`; their generated HTML files are kept beside `index.html` for
+ordinary static hosting. To regenerate them after editing the Markdown, run this command (requires Pandoc):
+
+```
+python3 pages/build.py
+```
+
 ## Search
 
 - Use the **A-Z index** above the explorer to show names starting with a letter

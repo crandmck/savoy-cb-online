@@ -3,7 +3,7 @@
   "use strict";
   function normalize(value) {
     return String(value ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-      .toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/\s+/g, " ").trim();
+      .toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/_+/g, " ").replace(/\s+/g, " ").trim();
   }
   function ingredientTerms(value) {
     return [...new Set(String(value).split(/[,\n]+/).map(normalize).filter(Boolean))];

@@ -5,6 +5,8 @@
   const $ = id => document.getElementById(id);
   const pageSize = 100;
   let collection = null;
+  let drinkCollection = null;
+  let preparationCollection = null;
   let index = [];
   let matches = [];
   let shown = pageSize;
@@ -12,6 +14,7 @@
   let lastOpener = null;
   let selectedLetter = "";
   let selectedIngredients = [];
+  let selectedType = "drink";
   let ingredientLoadVersion = 0;
   let ingredientConfigLoaded = false;
 
@@ -44,13 +47,14 @@
   }
   function filters() {
     return { name: $("name-search").value, ingredients: selectedIngredients.join(", "),
-      letter: selectedLetter, type: $("recipe-type").value, sort: $("sort-order").value };
+      letter: selectedLetter, type: selectedType, sort: $("sort-order").value };
   }
   function reset() {
     $("search-form").reset();
     $("sort-order").value = "az";
     selectedLetter = "";
     selectedIngredients = [];
+    selectedType = "drink";
     update();
   }
   function syncIngredientChips() {
@@ -73,10 +77,15 @@
       if (link.dataset.letter === selectedLetter) link.setAttribute("aria-current", "true");
       else link.removeAttribute("aria-current");
     });
-    $("results-heading").textContent = selectedLetter ? `Names starting with ${selectedLetter}` : "All Recipes";
+    document.querySelectorAll("[data-recipe-type]").forEach(link => {
+      if (link.dataset.recipeType === selectedType) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+    });
+    const typeLabel = selectedType === "ingredient_preparation" ? "Ingredient preparations" : "Recipes";
+    $("results-heading").textContent = selectedLetter ? `Names starting with ${selectedLetter}` : typeLabel;
     if ($("name-search").value.trim()) tags.push(`Name: ${$("name-search").value.trim()}`);
     terms.forEach(term => tags.push(`Ingredient: ${term}`));
-    if ($("recipe-type").value !== "all") tags.push($("recipe-type").selectedOptions[0].textContent);
+    tags.push(typeLabel);
     $("active-filters").replaceChildren(...tags.map(tag => element("span", "", tag)));
     $("active-filters").hidden = !tags.length;
     $("result-count").textContent = `${matches.length.toLocaleString()} of ${index.length.toLocaleString()} recipes & preparations${tags.length ? " match your search" : " to explore"}`;
@@ -144,7 +153,7 @@
     const links = element("div", "source-links");
     let validLinks = 0;
     urls.forEach((url, i) => {
-      const link = safeLink(url, urls.length > 1 ? `Original source ${i + 1} \u2197` : "Read the original Savoy Stomp post \u2197");
+      const link = safeLink(url, urls.length > 1 ? `Original source ${i + 1} \u2197` : "Reference \u2197");
       if (link) { links.append(link); validLinks++; }
       else links.append(element("span", "source-info", "A source URL is invalid or uses an unsupported protocol."));
     });
@@ -157,22 +166,18 @@
     const content = $("about-content");
     content.replaceChildren();
     if (!collection) {
-      content.append(element("p", "", "Choose recipes.json to read its coverage and extraction notes. No data leaves your browser."));
+      content.append(element("p", "", "Choose recipes.json and ingr-prep.json to read the collection. No data leaves your browser."));
       return;
     }
     content.append(element("p", "", "Recipes from the Savoy Cocktail Book."));
     const facts = element("div", "about-facts");
-    const coverage = collection.coverage || {};
-    for (const [value, label] of [[collection.recipes.length, "recipe & formula records"], [coverage.index_linked_posts, "index-linked posts"], [coverage.unresolved_posts, "unresolved source pages"]]) {
-      if (typeof value !== "number") continue;
-      const fact = element("p", "", label);
-      fact.prepend(element("strong", "", value.toLocaleString()));
-      facts.append(fact);
-    }
+    const fact = element("p", "", "recipe & formula records");
+    fact.prepend(element("strong", "", collection.recipes.length.toLocaleString()));
+    facts.append(fact);
     content.append(facts);
-    if (coverage.complete_recipe_extraction_claimed === false) content.append(element("p", "historical-note", "The collection does not claim exhaustive recipe extraction. Unavailable or unresolved source pages are accounted for in the JSON's sources array."));
-    list(content, strings(collection.notes));
-    content.append(element("p", "measure-note", "Searches and local file loading happen entirely in this browser. No accounts, tracking, remote scripts or build system are used."));
+    //if (coverage.complete_recipe_extraction_claimed === false) content.append(element("p", "historical-note", "The collection does not claim exhaustive recipe extraction. Unavailable or unresolved source pages are accounted for in the JSON's sources array."));
+    //list(content, strings(collection.notes));
+    //content.append(element("p", "measure-note", "Searches and local file loading happen entirely in this browser. No accounts, tracking, remote scripts or build system are used."));
   }
   function status(title, message, retry = false) {
     $("load-status").hidden = false;
@@ -182,9 +187,22 @@
   }
   function accept(data) {
     validateCollection(data);
-    const nextIndex = buildIndex(data.recipes);
-    collection = data;
-    index = nextIndex;
+    drinkCollection = data;
+    refreshCollection();
+  }
+  function acceptPreparations(data) {
+    validateCollection(data);
+    preparationCollection = data;
+    refreshCollection();
+  }
+  function refreshCollection() {
+    if (!drinkCollection) return;
+    const preparationRecipes = preparationCollection ? preparationCollection.recipes : [];
+    collection = {
+      ...drinkCollection,
+      recipes: [...drinkCollection.recipes, ...preparationRecipes]
+    };
+    index = buildIndex(collection.recipes);
     $("load-status").hidden = true;
     $("explorer").hidden = false;
     $("alphabet-nav").hidden = false;
@@ -194,17 +212,27 @@
   async function loadAdjacent() {
     const version = ++loadVersion;
     if (location.protocol === "file:") {
-      status("One small step to open the cabinet.", "Browsers restrict fetching adjacent JSON files when opening HTML directly. Choose the recipes.json file in this folder below. Everything stays on your device.");
+      status("One small step to open the cabinet.", "Browsers restrict fetching adjacent JSON files when opening HTML directly. Choose recipes.json and ingr-prep.json below. Everything stays on your device.");
       return;
     }
-    status("Opening the cabinet\u2026", "Loading the adjacent recipes.json collection.");
+    status("Opening the cabinet\u2026", "Loading recipes.json and ingr-prep.json.");
     try {
-      const response = await fetch("./recipes.json");
-      if (!response.ok) throw new Error(`HTTP ${response.status}: could not fetch recipes.json.`);
-      const data = await response.json();
-      if (version === loadVersion) accept(data);
+      const [drinkResponse, preparationResponse] = await Promise.all([
+        fetch("./recipes.json"),
+        fetch("./ingr-prep.json")
+      ]);
+      if (!drinkResponse.ok) throw new Error(`HTTP ${drinkResponse.status}: could not fetch recipes.json.`);
+      if (!preparationResponse.ok) throw new Error(`HTTP ${preparationResponse.status}: could not fetch ingr-prep.json.`);
+      const [drinkData, preparationData] = await Promise.all([
+        drinkResponse.json(),
+        preparationResponse.json()
+      ]);
+      if (version === loadVersion) {
+        accept(drinkData);
+        acceptPreparations(preparationData);
+      }
     } catch (error) {
-      if (version === loadVersion) status("The collection could not be opened.", `${error.message} Keep recipes.json next to index.html, serve this folder with a static web server, or choose the JSON file below.`, true);
+      if (version === loadVersion) status("The collection could not be opened.", `${error.message} Keep recipes.json and ingr-prep.json next to index.html, serve this folder with a static web server, or choose the JSON files below.`, true);
     }
   }
   function ingredientStatus(message, retry = false, busy = false) {
@@ -259,7 +287,11 @@
   }
   $("search-form").addEventListener("submit", event => event.preventDefault());
   $("name-search").addEventListener("input", update);
-  ["recipe-type", "sort-order"].forEach(id => $(id).addEventListener("change", update));
+  $("sort-order").addEventListener("change", update);
+  document.querySelectorAll("[data-recipe-type]").forEach(link => link.addEventListener("click", () => {
+    selectedType = link.dataset.recipeType;
+    update();
+  }));
   ["reset-button", "empty-reset"].forEach(id => $(id).addEventListener("click", reset));
   document.querySelectorAll("[data-letter]").forEach(link => link.addEventListener("click", () => {
     selectedLetter = link.dataset.letter;
@@ -311,6 +343,20 @@
       if (version === loadVersion) accept(JSON.parse(text));
     } catch (error) {
       if (version === loadVersion) status("That JSON could not be loaded.", `${error.message} Choose a valid Savoy collection JSON.${collection ? " Your previous collection remains available below." : ""}`);
+    } finally {
+      event.target.value = "";
+    }
+  });
+  $("preparation-file-input").addEventListener("change", async event => {
+    const file = event.target.files[0];
+    if (!file) return;
+    const version = ++loadVersion;
+    status("Reading ingredient preparations\u2026", `Opening ${file.name} locally.`);
+    try {
+      const text = await file.text();
+      if (version === loadVersion) acceptPreparations(JSON.parse(text));
+    } catch (error) {
+      if (version === loadVersion) status("That JSON could not be loaded.", `${error.message} Choose a valid ingredient preparations JSON.${collection ? " Your previous collection remains available below." : ""}`);
     } finally {
       event.target.value = "";
     }

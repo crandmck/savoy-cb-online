@@ -4,6 +4,8 @@ const { readFileSync } = require("node:fs");
 const { join } = require("node:path");
 const { normalize, ingredientTerms, validateCollection, buildIndex, search } = require("./search.js");
 const data = JSON.parse(readFileSync(join(__dirname, "recipes.json"), "utf8"));
+const preparations = JSON.parse(readFileSync(join(__dirname, "ingr-prep.json"), "utf8"));
+data.recipes.push(...preparations.recipes);
 const index = buildIndex(validateCollection(data).recipes);
 
 test("all supplied records remain available, including preparations", () => {
@@ -43,6 +45,36 @@ test("accents, whitespace, duplicate terms and source-author substitutions are s
   assert.ok(plain.length > 0);
   assert.deepEqual(search(index, { ingredients: "CRÈME DE CACAO" }).map(recipe => recipe.id), plain);
   assert.ok(search(index, { ingredients: "beefeater" }).some(recipe => recipe.name === "Abbey Cocktail"));
+});
+test("multiword ingredient slugs match recipe ingredient names", () => {
+  for (const ingredient of ["rye_whisky", "triple_sec", "grand_marnier", "creme_de_cacao",
+    "creme_de_violette", "creme_de_menthe", "swedish_punch", "cherry_brandy",
+    "ginger_beer", "vermouth_italian", "vermouth_french", "orange_bitters"]) {
+    assert.ok(search(index, { ingredients: ingredient }).length > 0, `${ingredient} should match recipes`);
+  }
+});
+test("Orange juice searches do not match Orange bitters alone", () => {
+  const ingredientConfig = JSON.parse(readFileSync(join(__dirname, "ingredients.json"), "utf8"));
+  const orangeJuiceValue = ingredientConfig.citrus.find(entry => entry.label === "Orange juice").value;
+  assert.equal(orangeJuiceValue, "orange juice");
+  const orangeJuice = search(index, { ingredients: orangeJuiceValue });
+  const orangeJuiceIds = new Set(orangeJuice.map(recipe => recipe.id));
+  assert.ok(orangeJuice.length > 0);
+  for (const recipe of orangeJuice) {
+    assert.ok(recipe.ingredients.some(item => normalize([
+      item.ingredient, item.original_text, item.raw, ...(item.annotations || [])
+    ].filter(Boolean).join(" ")).includes("orange juice")));
+  }
+  for (const recipe of search(index, { ingredients: "orange bitters" })) {
+    if (recipe.ingredients.some(item => normalize([
+      item.ingredient, item.original_text, item.raw, ...(item.annotations || [])
+    ].filter(Boolean).join(" ")).includes("orange bitters"))
+        && !recipe.ingredients.some(item => normalize([
+          item.ingredient, item.original_text, item.raw, ...(item.annotations || [])
+        ].filter(Boolean).join(" ")).includes("orange juice"))) {
+      assert.ok(!orangeJuiceIds.has(recipe.id));
+    }
+  }
 });
 test("filters reset, sort reverses by name, and no-results is an empty array", () => {
   search(index, { name: "missing cocktail xyz" });

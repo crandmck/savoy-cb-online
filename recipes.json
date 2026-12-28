@@ -1,6 +1,6 @@
 {
   "notes": [
-    "Recipes originally from the Savoy Cocktail Book, as recorded by Erik Flannestad in the Savoy Stomp archive."
+    "Recipes originally from the Savoy Cocktail Book."
   ],
   "coverage": {
     "index_linked_posts": 909,
@@ -519,51 +519,6 @@
         "http://savoystomp.flannestad.com/2011/06/20/albemarle-fizz/index.html"
       ],
       "recipe_type": "drink"
-    },
-    {
-      "id": "raspberry-syrup-320821bf20",
-      "name": "Raspberry Syrup",
-      "source_url": "http://savoystomp.flannestad.com/2011/06/20/albemarle-fizz/index.html",
-      "index_names": [
-        "Albemarle Fizz"
-      ],
-      "ingredients": [
-        {
-          "raw": "1/2 cup Water",
-          "original_text": "1/2 cup Water",
-          "ingredient": "Water",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Cup Washed Raw Sugar",
-          "original_text": "1 Cup Washed Raw Sugar",
-          "ingredient": "Washed Raw Sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Cup Frozen Raspberries",
-          "original_text": "1 Cup Frozen Raspberries",
-          "ingredient": "Frozen Raspberries",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Tablespoon Balsamic Vinegar",
-          "original_text": "1 Tablespoon Balsamic Vinegar",
-          "ingredient": "Balsamic Vinegar",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Combine water and sugar in a saucepan over low heat. When sugar is dissolved, add raspberries and Balsamic Vinegar. Strain through chinois or cheesecloth, mashing to get as much of the liquid as possible. Cool and refrigerate.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/06/20/albemarle-fizz/index.html",
-        "http://savoystomp.flannestad.com/2012/03/04/pineapple-julep/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
     },
     {
       "id": "albertine-cocktail-a6d22fec20",
@@ -1181,54 +1136,6 @@
         "http://savoystomp.flannestad.com/2007/12/14/american-beauty/index.html"
       ],
       "recipe_type": "drink"
-    },
-    {
-      "id": "homemade-grenadine-0baab8bc8c",
-      "name": "Homemade Grenadine",
-      "source_url": "http://savoystomp.flannestad.com/2007/12/14/american-beauty/index.html",
-      "index_names": [
-        "American Beauty",
-        "Apple Jack (Special) Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "*1 Cup Pomegranate Juice (Knudsen Just Pomegranate)",
-          "original_text": "1 Cup Pomegranate Juice",
-          "ingredient": "Pomegranate Juice",
-          "annotations": [
-            "Knudsen Just Pomegranate"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Cup Sugar",
-          "original_text": "1 Cup Sugar",
-          "ingredient": "Sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 Cup Pomegranate Concentrate",
-          "original_text": "1/4 Cup Pomegranate Concentrate",
-          "ingredient": "Pomegranate Concentrate",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 Cup Vodka",
-          "original_text": "1/4 Cup Vodka",
-          "ingredient": "Vodka",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Combine sugar with juice and shake until dissolved. Add Pomegranate Concentrate and Vodka.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2007/12/14/american-beauty/index.html",
-        "http://savoystomp.flannestad.com/2008/01/30/apple-jack-special-cocktail/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
     },
     {
       "id": "angel-face-cocktail-62fc39b6fa",
@@ -2452,7 +2359,7 @@
             "1/2 tsp. Creme de Violette"
           ],
           "origin": "author_parenthetical_addition"
-        }        
+        }
       ],
       "preparation": "Fill a cocktail shaker two-thirds full with ice and add all of the ingredients. Shake for approximately 15 seconds. Strain into a chilled cocktail glass.",
       "yield_text": null,
@@ -14234,14 +14141,18 @@
           "raw": "1/2 Wineglass Water.",
           "original_text": "1/2 Wineglass Water",
           "ingredient": "Water",
-          "annotations": [ "1 oz. Water"],
+          "annotations": [
+            "1 oz. Water"
+          ],
           "origin": "source_formula"
         },
         {
           "raw": "1 Wineglass Gin.",
           "original_text": "1 Wineglass Gin",
           "ingredient": "Gin",
-          "annotations": [ "2 oz. Gin"],
+          "annotations": [
+            "2 oz. Gin"
+          ],
           "origin": "source_formula"
         }
       ],
@@ -14450,7 +14361,6 @@
       ],
       "recipe_type": "drink"
     },
-
     {
       "id": "glad-eye-cocktail-406729044f",
       "name": "Glad Eye Cocktail",
@@ -16176,322 +16086,6 @@
         "http://savoystomp.flannestad.com/2008/12/09/hell-cocktail/index.html"
       ],
       "recipe_type": "drink"
-    },
-    {
-      "id": "hercules-5-977eed8d26",
-      "name": "Hercules #5",
-      "source_url": "http://savoystomp.flannestad.com/2009/11/22/hercules-no-5/index.html",
-      "index_names": [
-        "Hercules No. 5"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Stick Cassia Cinnamon, crushed",
-          "original_text": "1 Stick Cassia Cinnamon, crushed",
-          "ingredient": "Cassia Cinnamon, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 tsp. Coriander Seed, crushed",
-          "original_text": "2 tsp. Coriander Seed, crushed",
-          "ingredient": "Coriander Seed, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3 Cardamom Pods, crushed",
-          "original_text": "3 Cardamom Pods, crushed",
-          "ingredient": "Cardamom Pods, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "8 Whole Cloves, crushed",
-          "original_text": "8 Whole Cloves, crushed",
-          "ingredient": "Whole Cloves, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tsp. Quinine Powder",
-          "original_text": "1 tsp. Quinine Powder",
-          "ingredient": "Quinine Powder",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tsp Gentian Root",
-          "original_text": "1 tsp Gentian Root",
-          "ingredient": "Gentian Root",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 Cup Yerba Mate",
-          "original_text": "1/4 Cup Yerba Mate",
-          "ingredient": "Yerba Mate",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 bag peppermint tea",
-          "original_text": "1 bag peppermint tea",
-          "ingredient": "bag peppermint tea",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "Rind 2 Seville Oranges",
-          "original_text": "Rind 2 Seville Oranges",
-          "ingredient": "Rind 2 Seville Oranges",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "Rind 1/2 Valencia Orange",
-          "original_text": "Rind 1/2 Valencia Orange",
-          "ingredient": "Rind 1/2 Valencia Orange",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 cup Raw Sugar",
-          "original_text": "1/2 cup Raw Sugar",
-          "ingredient": "Raw Sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "750ml Quady Elektra Orange Muscat",
-          "original_text": "750ml Quady Elektra Orange Muscat",
-          "ingredient": "Quady Elektra Orange Muscat",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 cup Osocalis Brandy",
-          "original_text": "1/4 cup Osocalis Brandy",
-          "ingredient": "Osocalis Brandy",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Heat to 160 degrees. Add mint and allow to steep for 15 minutes. Filter through chinois and add Brandy. Let stand for at least a day. Pour liquid off of sediment and through a coffee filter and bottle.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/11/22/hercules-no-5/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
-    },
-    {
-      "id": "hercules-2-bbbf728909",
-      "name": "Hercules #2",
-      "source_url": "http://savoystomp.flannestad.com/2009/05/17/hercules-recipes/index.html",
-      "index_names": [
-        "Hercules Recipes"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 bottle Navarro Chardonnay",
-          "original_text": "1 bottle Navarro Chardonnay",
-          "ingredient": "Navarro Chardonnay",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 cup Yerba Mate",
-          "original_text": "1/4 cup Yerba Mate",
-          "ingredient": "Yerba Mate",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 tsp oregano",
-          "original_text": "1/2 tsp oregano",
-          "ingredient": "oregano",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 tsp Gentian",
-          "original_text": "2 tsp Gentian",
-          "ingredient": "Gentian",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 tsp Cinchona Powder",
-          "original_text": "2 tsp Cinchona Powder",
-          "ingredient": "Cinchona Powder",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 tsp Wormwood flowers and leaves",
-          "original_text": "1/2 tsp Wormwood flowers and leaves",
-          "ingredient": "Wormwood flowers and leaves",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "4 whole cloves",
-          "original_text": "4 whole cloves",
-          "ingredient": "whole cloves",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/05/17/hercules-recipes/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
-    },
-    {
-      "id": "hercules-2-5b18354eed",
-      "name": "Hercules #2",
-      "source_url": "http://savoystomp.flannestad.com/2009/05/17/hercules-recipes/index.html",
-      "index_names": [
-        "Hercules Recipes"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 stick Ceylon Cinnamon",
-          "original_text": "1 stick Ceylon Cinnamon",
-          "ingredient": "Ceylon Cinnamon",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 tsp whole coriander seed",
-          "original_text": "1/2 tsp whole coriander seed",
-          "ingredient": "whole coriander seed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 cup sugar",
-          "original_text": "1/2 cup sugar",
-          "ingredient": "sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 cup Apple Brandy",
-          "original_text": "1/4 cup Apple Brandy",
-          "ingredient": "Apple Brandy",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Strain off solids, cool, and add Brandy.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/05/17/hercules-recipes/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
-    },
-    {
-      "id": "hercules-3-cc215e7298",
-      "name": "Hercules #3",
-      "source_url": "http://savoystomp.flannestad.com/2009/05/17/hercules-recipes/index.html",
-      "index_names": [
-        "Hercules Recipes"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Stick Cassia Cinnamon, crushed",
-          "original_text": "1 Stick Cassia Cinnamon, crushed",
-          "ingredient": "Cassia Cinnamon, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 tsp. Coriander Seed, crushed",
-          "original_text": "2 tsp. Coriander Seed, crushed",
-          "ingredient": "Coriander Seed, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "8 Whole Cloves, crushed",
-          "original_text": "8 Whole Cloves, crushed",
-          "ingredient": "Whole Cloves, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tsp. Quinine Powder",
-          "original_text": "1 tsp. Quinine Powder",
-          "ingredient": "Quinine Powder",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tsp Gentian Root",
-          "original_text": "1 tsp Gentian Root",
-          "ingredient": "Gentian Root",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 Cup Yerba Mate",
-          "original_text": "1/4 Cup Yerba Mate",
-          "ingredient": "Yerba Mate",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 bag peppermint tea",
-          "original_text": "1 bag peppermint tea",
-          "ingredient": "bag peppermint tea",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "Rind 2 Seville Oranges",
-          "original_text": "Rind 2 Seville Oranges",
-          "ingredient": "Rind 2 Seville Oranges",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "Rind 1/2 Valencia Orange",
-          "original_text": "Rind 1/2 Valencia Orange",
-          "ingredient": "Rind 1/2 Valencia Orange",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 cup Raw Sugar",
-          "original_text": "1/2 cup Raw Sugar",
-          "ingredient": "Raw Sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "750ml Quady Elektra Orange Muscat",
-          "original_text": "750ml Quady Elektra Orange Muscat",
-          "ingredient": "Quady Elektra Orange Muscat",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 cup Osocalis Brandy",
-          "original_text": "1/4 cup Osocalis Brandy",
-          "ingredient": "Osocalis Brandy",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Heat to 140 degrees. Add mint and allow to steep for 15 minutes. Filter through chinois and add Brandy. Let stand for at least a day. Pour liquid off of sediment and through a coffee filter and bottle.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/05/17/hercules-recipes/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
     },
     {
       "id": "hesitation-cocktail-19f489c232",
@@ -20526,14 +20120,18 @@
           "raw": "1 pony of rye whiskey.",
           "original_text": "1 pony of rye whiskey",
           "ingredient": "rye whiskey",
-          "annotations": ["1 oz. Rye Whiskey"],
+          "annotations": [
+            "1 oz. Rye Whiskey"
+          ],
           "origin": "source_formula"
         },
         {
           "raw": "1 wine-glass of vermouth.",
           "original_text": "1 wine-glass of vermouth",
           "ingredient": "vermouth",
-          "annotations": ["2 oz. Vermouth"],
+          "annotations": [
+            "2 oz. Vermouth"
+          ],
           "origin": "source_formula"
         },
         {
@@ -27013,50 +26611,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "tiny-orchard-syrup-846431fc77",
-      "name": "Tiny Orchard Syrup",
-      "source_url": "http://savoystomp.flannestad.com/2010/03/12/piggerac/index.html",
-      "index_names": [
-        "Piggerac"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 cup Apple Cider",
-          "original_text": "1 cup Apple Cider",
-          "ingredient": "Apple Cider",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/8 Cup Natural Sugar",
-          "original_text": "1/8 Cup Natural Sugar",
-          "ingredient": "Natural Sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Clove",
-          "original_text": "1 Clove",
-          "ingredient": "Clove",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 teaspoon Caraway Seed",
-          "original_text": "1/2 teaspoon Caraway Seed",
-          "ingredient": "Caraway Seed",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Strain before serving.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/03/12/piggerac/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
-    },
-    {
       "id": "pineapple-cocktail-d3a6c2a392",
       "name": "Pineapple Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2009/08/02/pineapple-cocktail/index.html",
@@ -28812,64 +28366,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "prune-syrup-f7d18a18db",
-      "name": "Prune Syrup",
-      "source_url": "http://savoystomp.flannestad.com/2009/10/03/pruneaux-cocktail/index.html",
-      "index_names": [
-        "Pruneaux Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 lb prunes",
-          "original_text": "1 lb prunes",
-          "ingredient": "prunes",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "Cold water, to soak and cover",
-          "original_text": "Cold water, to soak and cover",
-          "ingredient": "Cold water, to soak and cover",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 heaped teaspoonfuls brown sugar",
-          "original_text": "2 heaped teaspoonfuls brown sugar",
-          "ingredient": "heaped teaspoonfuls brown sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "A piece vanilla",
-          "original_text": "A piece vanilla",
-          "ingredient": "A piece vanilla",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tumblerful claret",
-          "original_text": "1 tumblerful claret",
-          "ingredient": "tumblerful claret",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 port glass Brandy, optional",
-          "original_text": "1 port glass Brandy, optional",
-          "ingredient": "port glass Brandy, optional",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Soak the prunes in cold water for 24 hours.\nPut them in a saucepan with sugar, vanilla, and enough fresh cold water to cover.\nBoil until the liquid is reduced by half, then add claret and simmer until the prunes are cooked.\nIf using brandy, add it about ten minutes before the end.\nStrain through muslin, cool, and bottle.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/10/03/pruneaux-cocktail/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
-    },
-    {
       "id": "quakers-cocktail-4a3b23f44d",
       "name": "Quaker’s Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2009/10/05/quakers-cocktail/index.html",
@@ -29359,99 +28855,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "hercules-4-29115a71ee",
-      "name": "Hercules #4",
-      "source_url": "http://savoystomp.flannestad.com/2009/10/21/ramon-newton-cocktail/index.html",
-      "index_names": [
-        "Ramon Newton Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Stick Cassia Cinnamon, crushed",
-          "original_text": "1 Stick Cassia Cinnamon, crushed",
-          "ingredient": "Cassia Cinnamon, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 tsp. Coriander Seed, crushed",
-          "original_text": "2 tsp. Coriander Seed, crushed",
-          "ingredient": "Coriander Seed, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "8 Whole Cloves, crushed",
-          "original_text": "8 Whole Cloves, crushed",
-          "ingredient": "Whole Cloves, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tsp. Quinine Powder",
-          "original_text": "1 tsp. Quinine Powder",
-          "ingredient": "Quinine Powder",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 tsp Gentian Root",
-          "original_text": "2 tsp Gentian Root",
-          "ingredient": "Gentian Root",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 Cup Yerba Mate",
-          "original_text": "1/4 Cup Yerba Mate",
-          "ingredient": "Yerba Mate",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "Rind 1 Valencia Orange",
-          "original_text": "Rind 1 Valencia Orange",
-          "ingredient": "Rind 1 Valencia Orange",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 bag peppermint tea",
-          "original_text": "1 bag peppermint tea",
-          "ingredient": "bag peppermint tea",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 cup Raw Sugar",
-          "original_text": "1/2 cup Raw Sugar",
-          "ingredient": "Raw Sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "750ml Quady Elektra Orange Muscat",
-          "original_text": "750ml Quady Elektra Orange Muscat",
-          "ingredient": "Quady Elektra Orange Muscat",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 cup Osocalis Brandy",
-          "original_text": "1/4 cup Osocalis Brandy",
-          "ingredient": "Osocalis Brandy",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/10/21/ramon-newton-cocktail/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
-    },
-    {
       "id": "raspberry-cocktail-57370390a2",
       "name": "Raspberry Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2009/10/23/raspberry-cocktail/index.html",
@@ -29767,7 +29170,9 @@
           "raw": "1 Glass of Gin",
           "original_text": "1 Glass Dry Gin",
           "ingredient": "Gin",
-          "annotations": ["2oz Gin"],
+          "annotations": [
+            "2oz Gin"
+          ],
           "origin": "source_formula"
         },
         {
@@ -30031,7 +29436,9 @@
           "raw": "1 Glass Rye Whisky",
           "original_text": "1 Glass Rye Whisky",
           "ingredient": "Rye Whisky",
-          "annotations": ["2 oz. Rye Whisky"],
+          "annotations": [
+            "2 oz. Rye Whisky"
+          ],
           "origin": "source_formula"
         },
         {
@@ -31727,10 +31134,10 @@
     },
     {
       "id": "savoy-hotel-special-cocktail-no-1-05e19691e9",
-      "name": "Savoy Hotel Special Cocktail* (No. 1)",
+      "name": "Savoy Hotel Special Cocktail (No. 1)",
       "source_url": "http://savoystomp.flannestad.com/2009/12/30/savoy-hotel-special-cocktail-no-1/index.html",
       "index_names": [
-        "Savoy Hotel Special Cocktail* (No. 1)"
+        "Savoy Hotel Special Cocktail (No. 1)"
       ],
       "ingredients": [
         {
@@ -31812,106 +31219,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "hercules-5d-c786ed319b",
-      "name": "Hercules #5d",
-      "source_url": "http://savoystomp.flannestad.com/2012/12/30/savoy-sunday-dec-2012/index.html",
-      "index_names": [
-        "Savoy Sunday, Dec 2012"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Stick Cassia Cinnamon, crushed",
-          "original_text": "1 Stick Cassia Cinnamon, crushed",
-          "ingredient": "Cassia Cinnamon, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 tsp. Coriander Seed, crushed",
-          "original_text": "2 tsp. Coriander Seed, crushed",
-          "ingredient": "Coriander Seed, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3 Cardamom Pods, crushed",
-          "original_text": "3 Cardamom Pods, crushed",
-          "ingredient": "Cardamom Pods, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "8 Whole Cloves, crushed",
-          "original_text": "8 Whole Cloves, crushed",
-          "ingredient": "Whole Cloves, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tsp. Quinine Powder",
-          "original_text": "1 tsp. Quinine Powder",
-          "ingredient": "Quinine Powder",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tsp. Gentian Root",
-          "original_text": "1 tsp. Gentian Root",
-          "ingredient": "Gentian Root",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tsp. Peppermint Leaf",
-          "original_text": "1 tsp. Peppermint Leaf",
-          "ingredient": "Peppermint Leaf",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 Cup Yerba Mate",
-          "original_text": "1/4 Cup Yerba Mate",
-          "ingredient": "Yerba Mate",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "Zest 2 Tangerine",
-          "original_text": "2 Tangerine",
-          "ingredient": "Tangerine",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 cup Raw Sugar",
-          "original_text": "1/2 cup Raw Sugar",
-          "ingredient": "Raw Sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "750ml Quady Elektra",
-          "original_text": "750ml Quady Elektra",
-          "ingredient": "Quady Elektra",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 cup Apple-Ation California Apple Brandy",
-          "original_text": "1/4 cup Apple-Ation California Apple Brandy",
-          "ingredient": "Apple-Ation California Apple Brandy",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2012/12/30/savoy-sunday-dec-2012/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
-    },
-    {
       "id": "savoy-tango-cocktail-8009ae6c8a",
       "name": "Savoy Tango Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2010/01/03/savoy-tango-cocktail/index.html",
@@ -31985,7 +31292,7 @@
         "http://savoystomp.flannestad.com/2010/02/18/sazerac-cocktail-germain-robin-brandy/index.html"
       ],
       "recipe_type": "drink"
-    },    
+    },
     {
       "id": "brooklyn-cocktail-c108e6957a",
       "name": "Brooklyn Cocktail",
@@ -33584,7 +32891,9 @@
           "raw": "1 oz Sling Business",
           "original_text": "1 oz Sling Business",
           "ingredient": "Sling Business",
-          "annotations": [ "Mixture of 1/2 Cherry Heering, 1/4 Benedictine, and 1/4 Cointreau."],
+          "annotations": [
+            "Mixture of 1/2 Cherry Heering, 1/4 Benedictine, and 1/4 Cointreau."
+          ],
           "origin": "source_formula"
         },
         {
@@ -33876,68 +33185,6 @@
         "http://savoystomp.flannestad.com/2010/05/01/sloeberry-cocktail/index.html"
       ],
       "recipe_type": "drink"
-    },
-    {
-      "id": "orgeat-on-a-small-scale-3268868463",
-      "name": "Orgeat On a Small Scale",
-      "source_url": "http://savoystomp.flannestad.com/2010/12/22/small-ish-orgeat-recipe/index.html",
-      "index_names": [
-        "Small-ish Orgeat Recipe"
-      ],
-      "ingredients": [
-        {
-          "raw": "16 ounces Water",
-          "original_text": "16 ounces Water",
-          "ingredient": "Water",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "16 ounces sugar (by weight)",
-          "original_text": "16 ounces sugar",
-          "ingredient": "sugar",
-          "annotations": [
-            "by weight"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "4 ounces Whole Almonds, Pulsed to coarse grind in food processor (by weight)",
-          "original_text": "4 ounces Whole Almonds, Pulsed to coarse grind in food processor",
-          "ingredient": "Whole Almonds, Pulsed to coarse grind in food processor",
-          "annotations": [
-            "by weight"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Tablespoon Brandy",
-          "original_text": "1 Tablespoon Brandy",
-          "ingredient": "Brandy",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 tsp Natural Almond Extract",
-          "original_text": "1/2 tsp Natural Almond Extract",
-          "ingredient": "Natural Almond Extract",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "A couple drops Orange Flower Water",
-          "original_text": "A couple drops Orange Flower Water",
-          "ingredient": "A couple drops Orange Flower Water",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Dissolve sugar in water over low flame. Add almonds and bring up to 140 degrees. Filter almonds out of syrup, squeezing to remove as much liquid as possible. Add Brandy, Almond Extract, and Orange Flower Water.\nChill before serving.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/12/22/small-ish-orgeat-recipe/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
     },
     {
       "id": "smash-1da9d04bb9",
@@ -35867,113 +35114,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "sunday-savoy-sunday-1d0a7e2ebd",
-      "name": "Hercules #5c",
-      "source_url": "http://savoystomp.flannestad.com/2012/06/24/sunday-savoy-sunday/index.html",
-      "index_names": [
-        "Hercules #5c"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Stick Cassia Cinnamon, crushed",
-          "original_text": "1 Stick Cassia Cinnamon, crushed",
-          "ingredient": "Cassia Cinnamon, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 tsp. Coriander Seed, crushed",
-          "original_text": "2 tsp. Coriander Seed, crushed",
-          "ingredient": "Coriander Seed, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3 Cardamom Pods, crushed",
-          "original_text": "3 Cardamom Pods, crushed",
-          "ingredient": "Cardamom Pods, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "8 Whole Cloves, crushed",
-          "original_text": "8 Whole Cloves, crushed",
-          "ingredient": "Whole Cloves, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tsp. Quinine Powder",
-          "original_text": "1 tsp. Quinine Powder",
-          "ingredient": "Quinine Powder",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tsp. Gentian Root",
-          "original_text": "1 tsp. Gentian Root",
-          "ingredient": "Gentian Root",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tsp. Fennel Seed, crushed",
-          "original_text": "1 tsp. Fennel Seed, crushed",
-          "ingredient": "Fennel Seed, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 package Peppermint Tea",
-          "original_text": "1 package Peppermint Tea",
-          "ingredient": "package Peppermint Tea",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 Cup Yerba Mate",
-          "original_text": "1/4 Cup Yerba Mate",
-          "ingredient": "Yerba Mate",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "Zest 1 Valencia Orange, 1 Tangerine",
-          "original_text": "1 Valencia Orange, 1 Tangerine",
-          "ingredient": "Valencia Orange, 1 Tangerine",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 cup Raw Sugar",
-          "original_text": "1/2 cup Raw Sugar",
-          "ingredient": "Raw Sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "750ml Quady Elektra",
-          "original_text": "750ml Quady Elektra",
-          "ingredient": "Quady Elektra",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 cup Apple-Ation California Apple Brandy",
-          "original_text": "1/4 cup Apple-Ation California Apple Brandy",
-          "ingredient": "Apple-Ation California Apple Brandy",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Heat to 160 degrees. Filter through chinois and add Brandy.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2012/06/24/sunday-savoy-sunday/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
-    },
-    {
       "id": "sunrise-cocktail-f22fa68483",
       "name": "Sunrise Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2010/07/01/sunrise-cocktail/index.html",
@@ -36037,7 +35177,9 @@
           "raw": "1 Apricot, quartered",
           "original_text": "1 apricot, Quartered",
           "ingredient": "apricot, Quartered",
-          "annotations": ["Optional: Crushed pit"],
+          "annotations": [
+            "Optional: Crushed pit"
+          ],
           "origin": "source_formula"
         },
         {
@@ -36046,7 +35188,7 @@
           "ingredient": "1 teaspoon peach preserve",
           "annotations": [],
           "origin": "source_formula"
-        },        
+        },
         {
           "raw": "Orange rind, thinly cut",
           "original_text": "Orange rind, thinly cut",
@@ -36058,14 +35200,18 @@
           "raw": "Spoonful Kirsch",
           "original_text": "Spoonful Kirsch",
           "ingredient": "Spoonful Kirsch",
-          "annotations": ["1/4 oz. Kirsch"],
+          "annotations": [
+            "1/4 oz. Kirsch"
+          ],
           "origin": "source_formula"
         },
         {
           "raw": "1 Glass Brandy",
           "original_text": "1 Glass Brandy",
           "ingredient": "Brandy",
-          "annotations": ["2 oz. Brandy"],
+          "annotations": [
+            "2 oz. Brandy"
+          ],
           "origin": "source_formula"
         }
       ],
@@ -39034,7 +38180,6 @@
       ],
       "recipe_type": "drink"
     },
-
     {
       "id": "valentino-4697e521e0",
       "name": "Valentino",
@@ -39545,99 +38690,6 @@
         "http://savoystomp.flannestad.com/2010/11/25/warden-cocktail/index.html"
       ],
       "recipe_type": "drink"
-    },
-    {
-      "id": "hercules-5a-583f53ed54",
-      "name": "Hercules #5a",
-      "source_url": "http://savoystomp.flannestad.com/2010/11/25/warden-cocktail/index.html",
-      "index_names": [
-        "Warden Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Stick Cassia Cinnamon, crushed",
-          "original_text": "1 Stick Cassia Cinnamon, crushed",
-          "ingredient": "Cassia Cinnamon, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 tsp. Coriander Seed, crushed",
-          "original_text": "2 tsp. Coriander Seed, crushed",
-          "ingredient": "Coriander Seed, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3 Cardamom Pods, crushed",
-          "original_text": "3 Cardamom Pods, crushed",
-          "ingredient": "Cardamom Pods, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "8 Whole Cloves, crushed",
-          "original_text": "8 Whole Cloves, crushed",
-          "ingredient": "Whole Cloves, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tsp. Quinine Powder",
-          "original_text": "1 tsp. Quinine Powder",
-          "ingredient": "Quinine Powder",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tsp Gentian Root",
-          "original_text": "1 tsp Gentian Root",
-          "ingredient": "Gentian Root",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 Cup Yerba Mate",
-          "original_text": "1/4 Cup Yerba Mate",
-          "ingredient": "Yerba Mate",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "Zest 2 Valencia Oranges",
-          "original_text": "2 Valencia Oranges",
-          "ingredient": "Valencia Oranges",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 cup Raw Sugar",
-          "original_text": "1/2 cup Raw Sugar",
-          "ingredient": "Raw Sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "750ml Picpoul de Pinet",
-          "original_text": "750ml Picpoul de Pinet",
-          "ingredient": "Picpoul de Pinet",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 cup Osocalis Brandy",
-          "original_text": "1/4 cup Osocalis Brandy",
-          "ingredient": "Osocalis Brandy",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Heat to 160 degrees. Filter through chinois and add Brandy. Let stand for at least a day. Pour liquid off of sediment and through a coffee filter and bottle.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/11/25/warden-cocktail/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
     },
     {
       "id": "washington-cocktail-6fe31b960b",
@@ -42354,6 +41406,2033 @@
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2011/04/05/zed-cocktail/index.html"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "bacardi-cocktail-8a8779e045",
+      "name": "Bacardi Cocktail",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/bacardi-cocktail/",
+      "index_names": [
+        "Bacardi Cocktail"
+      ],
+      "ingredients": [
+        {
+          "raw": "1/4 Lemon Juice or Lime Juice",
+          "original_text": "1/4 Lemon Juice or Lime Juice",
+          "ingredient": "Lemon Juice or Lime Juice",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 Grenadine",
+          "original_text": "1/4 Grenadine",
+          "ingredient": "Grenadine",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/2 Bacardi Rum",
+          "original_text": "1/2 Bacardi Rum",
+          "ingredient": "Bacardi Rum",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Shake well and strain into cocktail glass.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/bacardi-cocktail/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "bamboo-cocktail-d0627f1095",
+      "name": "Bamboo Cocktail",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/bamboo-cocktail/",
+      "index_names": [
+        "Bamboo Cocktail"
+      ],
+      "ingredients": [
+        {
+          "raw": "1/4 French Vermouth",
+          "original_text": "1/4 French Vermouth",
+          "ingredient": "French Vermouth",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 Italian Vermouth",
+          "original_text": "1/4 Italian Vermouth",
+          "ingredient": "Italian Vermouth",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/2 Dry Sherry",
+          "original_text": "1/2 Dry Sherry",
+          "ingredient": "Dry Sherry",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Stir well and strain into cocktail glass.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/bamboo-cocktail/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "basic-sour-f3cea431f7",
+      "name": "Basic Sour",
+      "source_url": "https://savoycocktaildatabase.com/sours/basic-sour/",
+      "index_names": [
+        "Basic Sour"
+      ],
+      "ingredients": [
+        {
+          "raw": "The Juice of 1/2 Lemon",
+          "original_text": "The Juice of 1/2 Lemon",
+          "ingredient": "The Juice of 1/2 Lemon",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/2 Tablespoonful of Sugar",
+          "original_text": "1/2 Tablespoonful of Sugar",
+          "ingredient": "Sugar",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "Add 1 Glass of Spirit or Liqueur as fancy dictates, Gin, Whisky, Brandy, Rum, Calvados, etc",
+          "original_text": "Add 1 Glass of Spirit or Liqueur as fancy dictates, Gin, Whisky, Brandy, Rum, Calvados, etc",
+          "ingredient": "Add 1 Glass of Spirit or Liqueur as fancy dictates, Gin, Whisky, Brandy, Rum, Calvados, etc",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Shake well and strain into medium size glass. One squirt of Soda water. Add one slice of orange and a cherry.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/sours/basic-sour/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "belmont-cocktail-8f3dfd1acb",
+      "name": "Belmont Cocktail",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/belmont-cocktail/",
+      "index_names": [
+        "Belmont Cocktail"
+      ],
+      "ingredients": [
+        {
+          "raw": "1/3 Grenadine",
+          "original_text": "1/3 Grenadine",
+          "ingredient": "Grenadine",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2/3 Dry Gin",
+          "original_text": "2/3 Dry Gin",
+          "ingredient": "Dry Gin",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Teaspoonful Fresh Cream",
+          "original_text": "1 Teaspoonful Fresh Cream",
+          "ingredient": "Fresh Cream",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Shake well and strain into cocktail glass.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/belmont-cocktail/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "blackthorn-cocktail-no-2-8b1682f055",
+      "name": "Blackthorn Cocktail (No. 2)",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/blackthorn-cocktail-no-2/",
+      "index_names": [
+        "Blackthorn Cocktail (No. 2)"
+      ],
+      "ingredients": [
+        {
+          "raw": "Dash Orange Bitters",
+          "original_text": "Dash Orange Bitters",
+          "ingredient": "Orange Bitters",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/3 Italian Vermouth",
+          "original_text": "1/3 Italian Vermouth",
+          "ingredient": "Italian Vermouth",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2/3 Sloe Gin",
+          "original_text": "2/3 Sloe Gin",
+          "ingredient": "Sloe Gin",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Stir well and strain into cocktail glass.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/blackthorn-cocktail-no-2/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "bombay-punch-c7bc3f3dab",
+      "name": "Bombay Punch",
+      "source_url": "https://savoycocktaildatabase.com/punch/bombay-punch/",
+      "index_names": [
+        "Bombay Punch"
+      ],
+      "ingredients": [
+        {
+          "raw": "1 Qt. Brandy",
+          "original_text": "1 Qt. Brandy",
+          "ingredient": "Qt. Brandy",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Qt. Sherry",
+          "original_text": "1 Qt. Sherry",
+          "ingredient": "Qt. Sherry",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 Pt. Maraschino",
+          "original_text": "1/4 Pt. Maraschino",
+          "ingredient": "Pt. Maraschino",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 Pt. Orange Curacao",
+          "original_text": "1/4 Pt. Orange Curacao",
+          "ingredient": "Pt. Orange Curacao",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "4 Qts. Champagne",
+          "original_text": "4 Qts. Champagne",
+          "ingredient": "Qts. Champagne",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2 Qts. Carbonated Water",
+          "original_text": "2 Qts. Carbonated Water",
+          "ingredient": "Qts. Carbonated Water",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Stir gently. Surround the Punch Bowl with cracked ice and decorate with fruits in season.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/punch/bombay-punch/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "bookseller-s-special-pride-3cfb74214c",
+      "name": "Bookseller’s (Special) Pride",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/booksellers-special-pride/",
+      "index_names": [
+        "Bookseller’s (Special) Pride"
+      ],
+      "ingredients": [
+        {
+          "raw": "1/4 Orange Juice",
+          "original_text": "1/4 Orange Juice",
+          "ingredient": "Orange Juice",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 Calvados",
+          "original_text": "1/4 Calvados",
+          "ingredient": "Calvados",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/2 Gin-Booth’s Dry",
+          "original_text": "1/2 Gin-Booth’s Dry",
+          "ingredient": "Gin-Booth’s Dry",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "A green cherry that has been macerated in orange Curacao",
+          "original_text": "A green cherry that has been macerated in orange Curacao",
+          "ingredient": "A green cherry that has been macerated in orange Curacao",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Shake well and strain into cocktail glass, afterwards adding the green cherry.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/booksellers-special-pride/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "brandy-punch-187415662b",
+      "name": "Brandy Punch",
+      "source_url": "https://savoycocktaildatabase.com/punch/brandy-punch/",
+      "index_names": [
+        "Brandy Punch"
+      ],
+      "ingredients": [
+        {
+          "raw": "The Juice of 15 Lemons",
+          "original_text": "The Juice of 15 Lemons",
+          "ingredient": "The Juice of 15 Lemons",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "The Juice of 4 Oranges",
+          "original_text": "The Juice of 4 Oranges",
+          "ingredient": "The Juice of 4 Oranges",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1-1/4 lbs. Powdered Sugar",
+          "original_text": "1-1/4 lbs. Powdered Sugar",
+          "ingredient": "lbs. Powdered Sugar",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/2 Pt. Curacao",
+          "original_text": "1/2 Pt. Curacao",
+          "ingredient": "Pt. Curacao",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Glass Grenadine",
+          "original_text": "1 Glass Grenadine",
+          "ingredient": "Grenadine",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2 Qts. Brandy",
+          "original_text": "2 Qts. Brandy",
+          "ingredient": "Qts. Brandy",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Place large block of ice in a punch bowl, add the above ingredients and from one to two quarts of sparkling water.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/punch/brandy-punch/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "bucks-fizz-b97268038c",
+      "name": "Bucks Fizz",
+      "source_url": "https://savoycocktaildatabase.com/fizzes/bucks-fizz/",
+      "index_names": [
+        "Bucks Fizz"
+      ],
+      "ingredients": [
+        {
+          "raw": "1/4 Glass Orange Juice",
+          "original_text": "1/4 Glass Orange Juice",
+          "ingredient": "Orange Juice",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Fill with Champagne.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/fizzes/bucks-fizz/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "cardinal-punch-b025722f79",
+      "name": "Cardinal Punch",
+      "source_url": "https://savoycocktaildatabase.com/punch/cardinal-punch/",
+      "index_names": [
+        "Cardinal Punch"
+      ],
+      "ingredients": [
+        {
+          "raw": "1-1/2 lbs. Sugar",
+          "original_text": "1-1/2 lbs. Sugar",
+          "ingredient": "lbs. Sugar",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2 Qts. Sparkling Water",
+          "original_text": "2 Qts. Sparkling Water",
+          "ingredient": "Qts. Sparkling Water",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2 Qts. Claret",
+          "original_text": "2 Qts. Claret",
+          "ingredient": "Qts. Claret",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Pt. Brandy",
+          "original_text": "1 Pt. Brandy",
+          "ingredient": "Pt. Brandy",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Pt. Rum",
+          "original_text": "1 Pt. Rum",
+          "ingredient": "Pt. Rum",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Pt. Sparkling White Wine",
+          "original_text": "1 Pt. Sparkling White Wine",
+          "ingredient": "Pt. Sparkling White Wine",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Glass Italian Vermouth",
+          "original_text": "1 Glass Italian Vermouth",
+          "ingredient": "Italian Vermouth",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Use punch bowl with a large block of ice.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/punch/cardinal-punch/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "casino-cocktail-ea012515b5",
+      "name": "Casino Cocktail",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/casino-cocktail/",
+      "index_names": [
+        "Casino Cocktail"
+      ],
+      "ingredients": [
+        {
+          "raw": "2 Dashes Maraschino",
+          "original_text": "2 Dashes Maraschino",
+          "ingredient": "Maraschino",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2 Dashes Orange Bitters",
+          "original_text": "2 Dashes Orange Bitters",
+          "ingredient": "Orange Bitters",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2 Dashes Lemon Juice",
+          "original_text": "2 Dashes Lemon Juice",
+          "ingredient": "Lemon Juice",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Glass Old Tom Gin",
+          "original_text": "1 Glass Old Tom Gin",
+          "ingredient": "Old Tom Gin",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Stir well and add cherry.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/casino-cocktail/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "champagne-cup-f63344708b",
+      "name": "Champagne Cup",
+      "source_url": "https://savoycocktaildatabase.com/cups/champagne-cup/",
+      "index_names": [
+        "Champagne Cup"
+      ],
+      "ingredients": [
+        {
+          "raw": "1 Tablespoonful Powdered Sugar",
+          "original_text": "1 Tablespoonful Powdered Sugar",
+          "ingredient": "Powdered Sugar",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Glass Brandy",
+          "original_text": "1 Glass Brandy",
+          "ingredient": "Brandy",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2 Liqueur Glasses Curacao",
+          "original_text": "2 Liqueur Glasses Curacao",
+          "ingredient": "Liqueur Glasses Curacao",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Liqueur Glass Maraschino",
+          "original_text": "1 Liqueur Glass Maraschino",
+          "ingredient": "Liqueur Glass Maraschino",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Liqueur Glass Grand Marnier",
+          "original_text": "1 Liqueur Glass Grand Marnier",
+          "ingredient": "Liqueur Glass Grand Marnier",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Quart Champagne",
+          "original_text": "1 Quart Champagne",
+          "ingredient": "Champagne",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Serve in large pitcher with four lumps of ice, decorate with slices of orange and pineapple and one very small slice of cucumber peel. 3 or 4 sprigs of fresh Mint on top.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cups/champagne-cup/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "champagne-punch-ddb5b39522",
+      "name": "Champagne Punch",
+      "source_url": "https://savoycocktaildatabase.com/punch/champagne-punch/",
+      "index_names": [
+        "Champagne Punch"
+      ],
+      "ingredients": [
+        {
+          "raw": "1/2 lb. Powdered Sugar",
+          "original_text": "1/2 lb. Powdered Sugar",
+          "ingredient": "lb. Powdered Sugar",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2 Qts. Champagne",
+          "original_text": "2 Qts. Champagne",
+          "ingredient": "Qts. Champagne",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Qt. Mineral Water (Sparkling)",
+          "original_text": "1 Qt. Mineral Water",
+          "ingredient": "Qt. Mineral Water",
+          "annotations": [
+            "Sparkling"
+          ],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Glass Brandy",
+          "original_text": "1 Glass Brandy",
+          "ingredient": "Brandy",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Glass Maraschino",
+          "original_text": "1 Glass Maraschino",
+          "ingredient": "Maraschino",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Glass Curacao",
+          "original_text": "1 Glass Curacao",
+          "ingredient": "Curacao",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Mix well in punch bowl. Surround bowl with cracked ice and add slices of fruit in season.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/punch/champagne-punch/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "champs-elysees-cocktail-5c90b146dd",
+      "name": "Champs Elysees Cocktail",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/champs-elysees-cocktail/",
+      "index_names": [
+        "Champs Elysees Cocktail"
+      ],
+      "ingredients": [
+        {
+          "raw": "3 Glasses Cognac",
+          "original_text": "3 Glasses Cognac",
+          "ingredient": "Cognac",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Glass Chartreuse",
+          "original_text": "1 Glass Chartreuse",
+          "ingredient": "Chartreuse",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1-1/2 Glasses Sweetened Lemon Juice",
+          "original_text": "1-1/2 Glasses Sweetened Lemon Juice",
+          "ingredient": "Sweetened Lemon Juice",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Dash Angostura Bitters",
+          "original_text": "1 Dash Angostura Bitters",
+          "ingredient": "Angostura Bitters",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Shake well and strain into cocktail glass.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/champs-elysees-cocktail/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "cider-cup-no-1-3593481457",
+      "name": "Cider Cup (No. 1)",
+      "source_url": "https://savoycocktaildatabase.com/cups/cider-cup/",
+      "index_names": [
+        "Cider Cup (No. 1)"
+      ],
+      "ingredients": [
+        {
+          "raw": "1 Liqueur Glass Maraschino",
+          "original_text": "1 Liqueur Glass Maraschino",
+          "ingredient": "Liqueur Glass Maraschino",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Liqueur Glass Curacao",
+          "original_text": "1 Liqueur Glass Curacao",
+          "ingredient": "Liqueur Glass Curacao",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Liqueur Glass Brandy",
+          "original_text": "1 Liqueur Glass Brandy",
+          "ingredient": "Liqueur Glass Brandy",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Quart Cider",
+          "original_text": "1 Quart Cider",
+          "ingredient": "Cider",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "4 Lumps of Ice",
+          "original_text": "4 Lumps of Ice",
+          "ingredient": "Ice",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "Add 1 Split of Soda Water",
+          "original_text": "Add 1 Split of Soda Water",
+          "ingredient": "Add 1 Split of Soda Water",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Stir gently and decorate with slices of fruit in season.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cups/cider-cup/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "cider-cup-no-2-489637d88f",
+      "name": "Cider Cup (No. 2)",
+      "source_url": "https://savoycocktaildatabase.com/cups/cider-cup-no-2/",
+      "index_names": [
+        "Cider Cup (No. 2)"
+      ],
+      "ingredients": [
+        {
+          "raw": "1 Liqueur Glass Calvados",
+          "original_text": "1 Liqueur Glass Calvados",
+          "ingredient": "Liqueur Glass Calvados",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Liqueur Glass Brandy",
+          "original_text": "1 Liqueur Glass Brandy",
+          "ingredient": "Liqueur Glass Brandy",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Liqueur Glass Orange Curacao",
+          "original_text": "1 Liqueur Glass Orange Curacao",
+          "ingredient": "Liqueur Glass Orange Curacao",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "3 Lumps of Ice",
+          "original_text": "3 Lumps of Ice",
+          "ingredient": "Ice",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Bottle Cider",
+          "original_text": "1 Bottle Cider",
+          "ingredient": "Cider",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Split of Soda Water",
+          "original_text": "1 Split of Soda Water",
+          "ingredient": "Split of Soda Water",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Decorate with slice of fruit, and add 2 sprigs of mint on top.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cups/cider-cup-no-2/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "claret-cup-3994e7640a",
+      "name": "Claret Cup",
+      "source_url": "https://savoycocktaildatabase.com/cups/claret-cup/",
+      "index_names": [
+        "Claret Cup"
+      ],
+      "ingredients": [
+        {
+          "raw": "1 Liqueur Glass Maraschino",
+          "original_text": "1 Liqueur Glass Maraschino",
+          "ingredient": "Liqueur Glass Maraschino",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2 Liqueur Glasses Curacao",
+          "original_text": "2 Liqueur Glasses Curacao",
+          "ingredient": "Liqueur Glasses Curacao",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2 Tablespoonsful Powdered Sugar",
+          "original_text": "2 Tablespoonsful Powdered Sugar",
+          "ingredient": "Tablespoonsful Powdered Sugar",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Quart Claret Burgundy",
+          "original_text": "1 Quart Claret Burgundy",
+          "ingredient": "Claret Burgundy",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Serve in large Jug with four lumps of ice, decorate with slices of orange and pineapple and one very small slice of cucumber peel. 3 or 4 sprigs of fresh Mint on top.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cups/claret-cup/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "claret-punch-ec4c95e621",
+      "name": "Claret Punch",
+      "source_url": "https://savoycocktaildatabase.com/punch/claret-punch/",
+      "index_names": [
+        "Claret Punch"
+      ],
+      "ingredients": [
+        {
+          "raw": "1/2 lb. Powdered Sugar",
+          "original_text": "1/2 lb. Powdered Sugar",
+          "ingredient": "lb. Powdered Sugar",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "3 Qts. Claret",
+          "original_text": "3 Qts. Claret",
+          "ingredient": "Qts. Claret",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2 Qts. Sparkling Water",
+          "original_text": "2 Qts. Sparkling Water",
+          "ingredient": "Qts. Sparkling Water",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/2 Pt. Lemon Juice",
+          "original_text": "1/2 Pt. Lemon Juice",
+          "ingredient": "Pt. Lemon Juice",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Glass Curacao",
+          "original_text": "1 Glass Curacao",
+          "ingredient": "Curacao",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Mix well in punch bowl. Surround bowl with cracked ice. Add slices of fruits in season.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/punch/claret-punch/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "common-highball-e8dca0d628",
+      "name": "Common Highball",
+      "source_url": "https://savoycocktaildatabase.com/highballs/common-highball/",
+      "index_names": [
+        "Common Highball"
+      ],
+      "ingredients": [
+        {
+          "raw": "1 Lump of Ice",
+          "original_text": "1 Lump of Ice",
+          "ingredient": "Ice",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Glass of any Spirit, Liqueur or Wine desired",
+          "original_text": "1 Glass of any Spirit, Liqueur or Wine desired",
+          "ingredient": "any Spirit, Liqueur or Wine desired",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Fill glass with syphon soda water or split of soda. Ginger Ale can be used if preferred. Add twist of Lemon Peel if desired.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/highballs/common-highball/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "devonshire-pride-788d169792",
+      "name": "Devonshire Pride",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/devonshire-pride/",
+      "index_names": [
+        "Devonshire Pride"
+      ],
+      "ingredients": [
+        {
+          "raw": "1 Dash Lemon Juice",
+          "original_text": "1 Dash Lemon Juice",
+          "ingredient": "Lemon Juice",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/3 Swedish Punch",
+          "original_text": "1/3 Swedish Punch",
+          "ingredient": "Swedish Punch",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2/3 Calvados (Apple Brandy)",
+          "original_text": "2/3 Calvados",
+          "ingredient": "Calvados",
+          "annotations": [
+            "Apple Brandy"
+          ],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Shake well and strain into cocktail glass.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/devonshire-pride/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "ethel-cocktail-a264713d59",
+      "name": "Ethel Cocktail",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/ethel-cocktail/",
+      "index_names": [
+        "Ethel Cocktail"
+      ],
+      "ingredients": [
+        {
+          "raw": "1/3 Apricot Brandy",
+          "original_text": "1/3 Apricot Brandy",
+          "ingredient": "Apricot Brandy",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/3 White Creme de Menthe",
+          "original_text": "1/3 White Creme de Menthe",
+          "ingredient": "White Creme de Menthe",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/3 Curacao",
+          "original_text": "1/3 Curacao",
+          "ingredient": "Curacao",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Shake well and strain into cocktail glass.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/ethel-cocktail/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "fish-house-punch-1b4cfc6ed3",
+      "name": "Fish House Punch",
+      "source_url": "https://savoycocktaildatabase.com/punch/fish-house-punch/",
+      "index_names": [
+        "Fish House Punch"
+      ],
+      "ingredients": [
+        {
+          "raw": "The Juice of 6 Lemons",
+          "original_text": "The Juice of 6 Lemons",
+          "ingredient": "The Juice of 6 Lemons",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/2 lb. Powdered Sugar",
+          "original_text": "1/2 lb. Powdered Sugar",
+          "ingredient": "lb. Powdered Sugar",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/2 Pt. Brandy",
+          "original_text": "1/2 Pt. Brandy",
+          "ingredient": "Pt. Brandy",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 Pt. Peach Brandy",
+          "original_text": "1/4 Pt. Peach Brandy",
+          "ingredient": "Pt. Peach Brandy",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 Pt. Jamaica Rum",
+          "original_text": "1/4 Pt. Jamaica Rum",
+          "ingredient": "Pt. Jamaica Rum",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "3 Pts. Sparkling Water",
+          "original_text": "3 Pts. Sparkling Water",
+          "ingredient": "Pts. Sparkling Water",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Use large punch bowl with block of ice.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/punch/fish-house-punch/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "frappe-45cc3e8fc8",
+      "name": "Frappe",
+      "source_url": "https://savoycocktaildatabase.com/frappe/frappe/",
+      "index_names": [
+        "Frappe"
+      ],
+      "ingredients": [
+        {
+          "raw": "2/3 Absinthe",
+          "original_text": "2/3 Absinthe",
+          "ingredient": "Absinthe",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/6 Syrup of Anisette, double quantity of water",
+          "original_text": "1/6 Syrup of Anisette, double quantity of water",
+          "ingredient": "Syrup of Anisette, double quantity of water",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Shake up long enough until the outside of the shaker is thoroughly covered with ice. Strain into a small tumbler.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/frappe/frappe/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "golden-dawn-3092124f16",
+      "name": "Golden Dawn",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/golden-dawn/",
+      "index_names": [
+        "Golden Dawn"
+      ],
+      "ingredients": [
+        {
+          "raw": "1 Dash Grenadine",
+          "original_text": "1 Dash Grenadine",
+          "ingredient": "Grenadine",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 Orange Juice",
+          "original_text": "1/4 Orange Juice",
+          "ingredient": "Orange Juice",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 Pricota (Apricot Brandy)",
+          "original_text": "1/4 Pricota",
+          "ingredient": "Pricota",
+          "annotations": [
+            "Apricot Brandy"
+          ],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 Calvados (Apple Brandy)",
+          "original_text": "1/4 Calvados",
+          "ingredient": "Calvados",
+          "annotations": [
+            "Apple Brandy"
+          ],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 Gin-Booth’s Dry",
+          "original_text": "1/4 Gin-Booth’s Dry",
+          "ingredient": "Gin-Booth’s Dry",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Shake well and strain into cocktail glass.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/golden-dawn/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "gun-cotton-092e14628a",
+      "name": "Gun Cotton",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/gun-cotton/",
+      "index_names": [
+        "Gun Cotton"
+      ],
+      "ingredients": [
+        {
+          "raw": "2 Dashes Absinthe",
+          "original_text": "2 Dashes Absinthe",
+          "ingredient": "Absinthe",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/3 Hercules",
+          "original_text": "1/3 Hercules",
+          "ingredient": "Hercules",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2/3 Gin-Booth’s Dry",
+          "original_text": "2/3 Gin-Booth’s Dry",
+          "ingredient": "Gin-Booth’s Dry",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Shake well and strain into cocktail glass.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/gun-cotton/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "hoffmann-fizz-2dcf6aaabc",
+      "name": "Hoffmann Fizz",
+      "source_url": "https://savoycocktaildatabase.com/fizzes/hoffmann-fizz/",
+      "index_names": [
+        "Hoffmann Fizz"
+      ],
+      "ingredients": [
+        {
+          "raw": "The Juice of 1/2 Lemon",
+          "original_text": "The Juice of 1/2 Lemon",
+          "ingredient": "The Juice of 1/2 Lemon",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/2 Tablespoonful Powdered Sugar",
+          "original_text": "1/2 Tablespoonful Powdered Sugar",
+          "ingredient": "Powdered Sugar",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Glass Gin",
+          "original_text": "1 Glass Gin",
+          "ingredient": "Gin",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Shake well, strain into medium size glass and fill with syphon soda water. Add teaspoonful of Grenadine.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/fizzes/hoffmann-fizz/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "jersey-lightning-1d723b7a73",
+      "name": "Jersey Lightning",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/jersey-lightning/",
+      "index_names": [
+        "Jersey Lightning"
+      ],
+      "ingredients": [
+        {
+          "raw": "1 Dash Angostura Bitters",
+          "original_text": "1 Dash Angostura Bitters",
+          "ingredient": "Angostura Bitters",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 Italian Vermouth",
+          "original_text": "1/4 Italian Vermouth",
+          "ingredient": "Italian Vermouth",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 Calvados (Apple Brandy)",
+          "original_text": "1/4 Calvados",
+          "ingredient": "Calvados",
+          "annotations": [
+            "Apple Brandy"
+          ],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/2 Brandy",
+          "original_text": "1/2 Brandy",
+          "ingredient": "Brandy",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Shake well and strain into cocktail glass.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/jersey-lightning/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "lulu-s-favorite-af00aec086",
+      "name": "Lulu’s Favorite",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/lulus-favorite/",
+      "index_names": [
+        "Lulu’s Favorite"
+      ],
+      "ingredients": [
+        {
+          "raw": "1/4 Lemon Juice",
+          "original_text": "1/4 Lemon Juice",
+          "ingredient": "Lemon Juice",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 Orange Juice",
+          "original_text": "1/4 Orange Juice",
+          "ingredient": "Orange Juice",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/2 Cointreau",
+          "original_text": "1/2 Cointreau",
+          "ingredient": "Cointreau",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Shake well and strain into cocktail glass.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/lulus-favorite/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "maragato-cocktail-special-57bdc8ac22",
+      "name": "Maragato Cocktail (Special)",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/maragato-cocktail-special/",
+      "index_names": [
+        "Maragato Cocktail (Special)"
+      ],
+      "ingredients": [
+        {
+          "raw": "1/3 Bacardi Rum",
+          "original_text": "1/3 Bacardi Rum",
+          "ingredient": "Bacardi Rum",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/3 French Vermouth",
+          "original_text": "1/3 French Vermouth",
+          "ingredient": "French Vermouth",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/3 Italian Vermouth",
+          "original_text": "1/3 Italian Vermouth",
+          "ingredient": "Italian Vermouth",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Dash Kirsch",
+          "original_text": "1 Dash Kirsch",
+          "ingredient": "Kirsch",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "The Juice of 1/2 Lemon",
+          "original_text": "The Juice of 1/2 Lemon",
+          "ingredient": "The Juice of 1/2 Lemon",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "The Juice of 1/3 Lime",
+          "original_text": "The Juice of 1/3 Lime",
+          "ingredient": "The Juice of 1/3 Lime",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "A little sugar dissolved in soda-water",
+          "original_text": "A little sugar dissolved in soda-water",
+          "ingredient": "A little sugar dissolved in soda-water",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Shake well and serve in cocktail glass.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/maragato-cocktail-special/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "milk-punch-no-1-40b0654ff2",
+      "name": "Milk Punch (No. 1)",
+      "source_url": "https://savoycocktaildatabase.com/punch/milk-punch-no-1/",
+      "index_names": [
+        "Milk Punch (No. 1)"
+      ],
+      "ingredients": [
+        {
+          "raw": "The Juice of 4 Lemons",
+          "original_text": "The Juice of 4 Lemons",
+          "ingredient": "The Juice of 4 Lemons",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "The Rind of 2 Lemons",
+          "original_text": "The Rind of 2 Lemons",
+          "ingredient": "The Rind of 2 Lemons",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/2 Pound of White Sugar, dissolved in just sufficient hot water",
+          "original_text": "1/2 Pound of White Sugar, dissolved in just sufficient hot water",
+          "ingredient": "Pound of White Sugar, dissolved in just sufficient hot water",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Pineapple, peeled, sliced and pounded",
+          "original_text": "1 Pineapple, peeled, sliced and pounded",
+          "ingredient": "Pineapple, peeled, sliced and pounded",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "6 Cloves",
+          "original_text": "6 Cloves",
+          "ingredient": "Cloves",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "20 Coriander Seeds",
+          "original_text": "20 Coriander Seeds",
+          "ingredient": "Coriander Seeds",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Small Stick Cinnamon",
+          "original_text": "1 Small Stick Cinnamon",
+          "ingredient": "Small Stick Cinnamon",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Pint Brandy",
+          "original_text": "1 Pint Brandy",
+          "ingredient": "Brandy",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Pint Jamaica Rum",
+          "original_text": "1 Pint Jamaica Rum",
+          "ingredient": "Jamaica Rum",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Gill Batavia Arrack",
+          "original_text": "1 Gill Batavia Arrack",
+          "ingredient": "Batavia Arrack",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Cup Strong Green Tea",
+          "original_text": "1 Cup Strong Green Tea",
+          "ingredient": "Cup Strong Green Tea",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Quarter Boiling Water",
+          "original_text": "1 Quarter Boiling Water",
+          "ingredient": "Quarter Boiling Water",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Quart Hot Milk",
+          "original_text": "1 Quart Hot Milk",
+          "ingredient": "Hot Milk",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Put all the materials in a clean demijohn, the boiling water to be added last; cork this down to prevent evaporation, and allow the ingredients to steep for at least six hours; then add the hot milk and the juice of two more lemons; mix and filter through a jelly-bag; and when the punch as passed bright, put it away in tightly corked bottles.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/punch/milk-punch-no-1/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "milk-punch-no-2-927b26a1b5",
+      "name": "Milk Punch (No. 2)",
+      "source_url": "https://savoycocktaildatabase.com/punch/milk-punch-no-2/",
+      "index_names": [
+        "Milk Punch (No. 2)"
+      ],
+      "ingredients": [
+        {
+          "raw": "1 Glass Milk",
+          "original_text": "1 Glass Milk",
+          "ingredient": "Milk",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/2 Tablespoonful Powdered Sugar",
+          "original_text": "1/2 Tablespoonful Powdered Sugar",
+          "ingredient": "Powdered Sugar",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Glass Whisky or Rum",
+          "original_text": "1 Glass Whisky or Rum",
+          "ingredient": "Whisky or Rum",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Shake well and strain into long tumbler, grating a little nutmeg on top.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/punch/milk-punch-no-2/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "philadelphia-scotchman-cocktail-85631c29b0",
+      "name": "Philadelphia Scotchman Cocktail",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/philadelphia-scotchman-cocktail/",
+      "index_names": [
+        "Philadelphia Scotchman Cocktail"
+      ],
+      "ingredients": [
+        {
+          "raw": "1 Hooker Applejack",
+          "original_text": "1 Hooker Applejack",
+          "ingredient": "Hooker Applejack",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Hooker Port",
+          "original_text": "1 Hooker Port",
+          "ingredient": "Hooker Port",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "The Juice of 1 Orange",
+          "original_text": "The Juice of 1 Orange",
+          "ingredient": "The Juice of 1 Orange",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Place in tumbler and fill up with ginger ale.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/philadelphia-scotchman-cocktail/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "rhine-wine-cup-dad2269488",
+      "name": "Rhine Wine Cup",
+      "source_url": "https://savoycocktaildatabase.com/cups/rhine-wine-cup/",
+      "index_names": [
+        "Rhine Wine Cup"
+      ],
+      "ingredients": [
+        {
+          "raw": "2 Liqueur Glasses Maraschino",
+          "original_text": "2 Liqueur Glasses Maraschino",
+          "ingredient": "Liqueur Glasses Maraschino",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Liqueur Glass Curacao",
+          "original_text": "1 Liqueur Glass Curacao",
+          "ingredient": "Liqueur Glass Curacao",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/2 Tablespoonful Sugar",
+          "original_text": "1/2 Tablespoonful Sugar",
+          "ingredient": "Sugar",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Quart Rhine Wine",
+          "original_text": "1 Quart Rhine Wine",
+          "ingredient": "Rhine Wine",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Serve in large Jug with four lumps of ice. Decorate with slices of orange and pineapple and one very small slice of cucumber peel. 3 or 4 sprigs of fresh Mint on top.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cups/rhine-wine-cup/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "rhine-wine-punch-2c9bfb6584",
+      "name": "Rhine Wine Punch",
+      "source_url": "https://savoycocktaildatabase.com/punch/rhine-wine-punch/",
+      "index_names": [
+        "Rhine Wine Punch"
+      ],
+      "ingredients": [
+        {
+          "raw": "1/2 lb. Powdered Sugar",
+          "original_text": "1/2 lb. Powdered Sugar",
+          "ingredient": "lb. Powdered Sugar",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "3 Qts. Rhine Wine",
+          "original_text": "3 Qts. Rhine Wine",
+          "ingredient": "Qts. Rhine Wine",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Qt. Sparkling Mineral Water",
+          "original_text": "1 Qt. Sparkling Mineral Water",
+          "ingredient": "Qt. Sparkling Mineral Water",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Glass Brandy",
+          "original_text": "1 Glass Brandy",
+          "ingredient": "Brandy",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Glass Maraschino",
+          "original_text": "1 Glass Maraschino",
+          "ingredient": "Maraschino",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2 Tablespoonsful of Tea",
+          "original_text": "2 Tablespoonsful of Tea",
+          "ingredient": "Tablespoonsful of Tea",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Put the tea in a small piece of cheese cloth and leave in the above mixture for about ten minutes. Surround punch bowl with cracked ice and add slices of fruit in Season.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/punch/rhine-wine-punch/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "roman-punch-a54188fccf",
+      "name": "Roman Punch",
+      "source_url": "https://savoycocktaildatabase.com/punch/roman-punch/",
+      "index_names": [
+        "Roman Punch"
+      ],
+      "ingredients": [
+        {
+          "raw": "1 Qt. Champagne",
+          "original_text": "1 Qt. Champagne",
+          "ingredient": "Qt. Champagne",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Qt. Rum",
+          "original_text": "1 Qt. Rum",
+          "ingredient": "Qt. Rum",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/2 Liqueur Glass Orange Bitters",
+          "original_text": "1/2 Liqueur Glass Orange Bitters",
+          "ingredient": "Liqueur Glass Orange Bitters",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "The Juice of 10 Lemons",
+          "original_text": "The Juice of 10 Lemons",
+          "ingredient": "The Juice of 10 Lemons",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "The Juice of 3 Oranges",
+          "original_text": "The Juice of 3 Oranges",
+          "ingredient": "The Juice of 3 Oranges",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2 lbs. Sugar",
+          "original_text": "2 lbs. Sugar",
+          "ingredient": "lbs. Sugar",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "The Whites of 10 Eggs",
+          "original_text": "The Whites of 10 Eggs",
+          "ingredient": "The Whites of 10 Eggs",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Use punch bowl. Dissolve Sugar in lemon and orange juice, add the rind of one orange, add the well beaten whites of eggs. Surround the bowl with cracked ice and stir the ingredients well together.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/punch/roman-punch/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "rye-whisky-cocktail-0c123cbd35",
+      "name": "Rye Whisky Cocktail",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/rye-whisky-cocktail/",
+      "index_names": [
+        "Rye Whisky Cocktail"
+      ],
+      "ingredients": [
+        {
+          "raw": "1 Dash Angostura Bitters",
+          "original_text": "1 Dash Angostura Bitters",
+          "ingredient": "Angostura Bitters",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "4 Dashes Syrup",
+          "original_text": "4 Dashes Syrup",
+          "ingredient": "Syrup",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Glass Rye or Canadian Club Whisky",
+          "original_text": "1 Glass Rye or Canadian Club Whisky",
+          "ingredient": "Rye or Canadian Club Whisky",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Stir well and strain into cocktail glass. Add 1 cherry.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/rye-whisky-cocktail/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "sauterne-punch-72e4bc43fd",
+      "name": "Sauterne Punch",
+      "source_url": "https://savoycocktaildatabase.com/punch/sauterne-punch/",
+      "index_names": [
+        "Sauterne Punch"
+      ],
+      "ingredients": [
+        {
+          "raw": "1/2 lb. Powdered Sugar",
+          "original_text": "1/2 lb. Powdered Sugar",
+          "ingredient": "lb. Powdered Sugar",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2 Qts. Sauterne",
+          "original_text": "2 Qts. Sauterne",
+          "ingredient": "Qts. Sauterne",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Liqueur Glass Maraschino",
+          "original_text": "1 Liqueur Glass Maraschino",
+          "ingredient": "Liqueur Glass Maraschino",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Liqueur Glass Curacao",
+          "original_text": "1 Liqueur Glass Curacao",
+          "ingredient": "Liqueur Glass Curacao",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Liqueur Glass Grand Marnier",
+          "original_text": "1 Liqueur Glass Grand Marnier",
+          "ingredient": "Liqueur Glass Grand Marnier",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Use punch bowl, 1 block of ice and add slices of fruit in season.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/punch/sauterne-punch/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "sweet-patotie-cocktail-bbae58615f",
+      "name": "Sweet Patotie Cocktail",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/sweet-patotie-cocktail/",
+      "index_names": [
+        "Sweet Patotie Cocktail"
+      ],
+      "ingredients": [
+        {
+          "raw": "1/4 Orange Juice",
+          "original_text": "1/4 Orange Juice",
+          "ingredient": "Orange Juice",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 Cointreau",
+          "original_text": "1/4 Cointreau",
+          "ingredient": "Cointreau",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/2 Dry Gin",
+          "original_text": "1/2 Dry Gin",
+          "ingredient": "Dry Gin",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Shake well and strain into cocktail glass.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/sweet-patotie-cocktail/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "weesuer-special-cocktail-c106f9b4b9",
+      "name": "Weesuer Special Cocktail",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/weesuer-special-cocktail/",
+      "index_names": [
+        "Weesuer Special Cocktail"
+      ],
+      "ingredients": [
+        {
+          "raw": "4 Dashes Absinthe",
+          "original_text": "4 Dashes Absinthe",
+          "ingredient": "Absinthe",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 French Vermouth",
+          "original_text": "1/4 French Vermouth",
+          "ingredient": "French Vermouth",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 Italian Vermouth",
+          "original_text": "1/4 Italian Vermouth",
+          "ingredient": "Italian Vermouth",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 Orange Curacao",
+          "original_text": "1/4 Orange Curacao",
+          "ingredient": "Orange Curacao",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/4 Dry Gin",
+          "original_text": "1/4 Dry Gin",
+          "ingredient": "Dry Gin",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Shake well and strain into cocktail glass.",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/weesuer-special-cocktail/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "nuremberg-punch-f3188b5b44",
+      "name": "Nuremberg Punch",
+      "source_url": "https://savoycocktaildatabase.com/punch/nuremberg-punch/",
+      "index_names": [
+        "Nuremberg Punch"
+      ],
+      "ingredients": [
+        {
+          "raw": "Sugar",
+          "original_text": "3/4 of a pound of sugar",
+          "ingredient": "Sugar",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2 or more Oranges",
+          "original_text": "2 or more Oranges",
+          "ingredient": "2 or more Oranges",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "Batavia Arrack",
+          "original_text": "Batavia Arrack",
+          "ingredient": "Batavia Arrack",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "Bottle of Red Wine",
+          "original_text": "Bottle of Red Wine",
+          "ingredient": "Bottle of Red Wine",
+          "annotations": [],
+          "origin": "source_formula"
+        }     
+      ],
+      "preparation": "Take 3/4 of a pound of loaf sugar; squeeze upon it, through muslin, the juice of two or more good-sized oranges; add a little of the peel, cut very thin, pour upon a quart of boiling water, the third part of that quantity of Batavia Arrack, and a bottle of hot, but not boiling, Red or White French Wine–-Red is best. Stir together. This is excellent when cold, and will improve with age.",
+      "yield_text": "15 servings",
+      "source_urls": [
+        "https://savoycocktaildatabase.com/punch/nuremberg-punch/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "santa-cruz-fix-c31d54d892",
+      "name": "Santa Cruz Fix",
+      "source_url": "https://savoycocktaildatabase.com/fixes/santa-cruz-fix/",
+      "index_names": [
+        "Santa Cruz Fix"
+      ],
+      "ingredients": [
+        {
+          "raw": "1 teaspoonful Sugar",
+          "original_text": "1 teaspoonful sugar",
+          "ingredient": "Sugar",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 teaspoonful Water",
+          "original_text": "1 teaspoonful water",
+          "ingredient": "Water",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "Juice of 1/2 Lemon",
+          "original_text": "Juice of 1/2 Lemon",
+          "ingredient": "Juice of 1/2 Lemon",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/2 Liqueur Glass Santa Cruz Rum",
+          "original_text": "1/2 Liqueur Glass Santa Cruz Rum",
+          "ingredient": "Santa Cruz Rum",
+          "annotations": ["1 oz. Rum"],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 Liqueur Glass Brandy",
+          "original_text": "1 Liqueur Glass Brandy",
+          "ingredient": "Brandy",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "Fine ice",
+          "original_text": "Fine ice",
+          "ingredient": "Fine ice",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 slice Lemon",
+          "original_text": "1 slice Lemon",
+          "ingredient": "Lemon",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "The Santa Cruz Fix is made by substituting Santa Cruz Rum for Brandy in the Brandy Fix . In making fixes be careful to put the lemon skin in the glass. ",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/fixes/santa-cruz-fix/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "the-blue-train-special-cocktail-2ad4079e6b",
+      "name": "The Blue Train Special Cocktail",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/the-blue-train-special-cocktail/",
+      "index_names": [
+        "The Blue Train Special Cocktail"
+      ],
+      "ingredients": [
+        {
+          "raw": "1 glass Brandy",
+          "original_text": "1 glass Brandy",
+          "ingredient": "Brandy",
+          "annotations": [
+            "1 glass"
+          ],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 glass Pineapple syrup",
+          "original_text": "1 glass Pineapple syrup",
+          "ingredient": "Pineapple syrup",
+          "annotations": [
+            "1 glass"
+          ],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "3 glasses Champagne",
+          "original_text": "3 glasses Champagne",
+          "ingredient": "Champagne",
+          "annotations": [
+            "3 glasses"
+          ],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Fill the shaker with cracked ice and pour into it 1 glass of Brandy and 1 glass of Pineapple syrup. Shake carefully, and then add 3 glasses of Champagne. Give one or two more shakes and serve without further delay.",
+      "yield_text": "(6 people)",
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/the-blue-train-special-cocktail/"
+      ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "the-nose-dive-cocktail-a71cf2b209",
+      "name": "The Nose-Dive Cocktail",
+      "source_url": "https://savoycocktaildatabase.com/cocktails/the-nose-dive-cocktail/",
+      "index_names": [
+        "The Nose-Dive Cocktail"
+      ],
+      "ingredients": [
+        {
+          "raw": "Hooker Gin",
+          "original_text": "Hooker Gin",
+          "ingredient": "1 Hooker Gin",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "Ginger Ale",
+          "original_text": "Ginger Ale",
+          "ingredient": "Ginger Ale",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Take the hooker of Gin, place in it an olive, then deposit the glass carefully in the bottom of an ordinary tumbler. Fill the said tumbler with Water, Ginger Ale, or What Have You*, until almost to the top of the small glass, the down the whole thing quickly.  That is, everything but the small glass.\n\nThis Cocktail is very well known among pilots on American Flying Fields. ",
+      "yield_text": null,
+      "source_urls": [
+        "https://savoycocktaildatabase.com/cocktails/the-nose-dive-cocktail/"
       ],
       "recipe_type": "drink"
     }
