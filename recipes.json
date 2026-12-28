@@ -1955,108 +1955,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "sea-breeze-cooler-39dc09369e",
-      "name": "Sea Breeze Cooler?",
-      "source_url": "http://savoystomp.flannestad.com/2011/11/04/apricot-brandy/index.html",
-      "index_names": [
-        "Apricot \"Brandy\""
-      ],
-      "ingredients": [
-        {
-          "raw": "3/4 oz Lemon Juice",
-          "original_text": "3/4 oz Lemon Juice",
-          "ingredient": "Lemon Juice",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 teaspoon Grenadine",
-          "original_text": "1 teaspoon Grenadine",
-          "ingredient": "Grenadine",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 oz Apricot Eau-de-Vie",
-          "original_text": "1 oz Apricot Eau-de-Vie",
-          "ingredient": "Apricot Eau-de-Vie",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 oz Dry Gin",
-          "original_text": "1 oz Dry Gin",
-          "ingredient": "Dry Gin",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Lump of ice.",
-          "original_text": "1 Lump of ice",
-          "ingredient": "ice",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Use long tumbler and fill with soda Water. 2 sprigs fresh mint on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/11/04/apricot-brandy/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sea-breeze-cooler-9f5c4cadb3",
-      "name": "Sea Breeze Cooler?",
-      "source_url": "http://savoystomp.flannestad.com/2011/11/04/apricot-brandy/index.html",
-      "index_names": [
-        "Apricot \"Brandy\""
-      ],
-      "ingredients": [
-        {
-          "raw": "3/4 oz Lemon Juice",
-          "original_text": "3/4 oz Lemon Juice",
-          "ingredient": "Lemon Juice",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 teaspoon Grenadine",
-          "original_text": "1 teaspoon Grenadine",
-          "ingredient": "Grenadine",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 oz Apricot Liqueur",
-          "original_text": "1 oz Apricot Liqueur",
-          "ingredient": "Apricot Liqueur",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 oz Dry Gin",
-          "original_text": "1 oz Dry Gin",
-          "ingredient": "Dry Gin",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Lump of ice.",
-          "original_text": "1 Lump of ice",
-          "ingredient": "ice",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Use long tumbler and fill with soda Water. 2 sprigs fresh mint on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/11/04/apricot-brandy/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "apricot-cocktail-61b66b291e",
       "name": "Apricot Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2008/02/08/apricot-cocktail/index.html",
@@ -23405,87 +23303,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "new-life-cocktail-0a56106f7f",
-      "name": "New Life Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2009/04/15/new-life-cocktail/index.html",
-      "index_names": [
-        "New Life Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 bottle Navarro White Table Wine",
-          "original_text": "1 bottle Navarro White Table Wine",
-          "ingredient": "Navarro White Table Wine",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 cup Yerba Mate",
-          "original_text": "1/4 cup Yerba Mate",
-          "ingredient": "Yerba Mate",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tablespoon Gentian",
-          "original_text": "1 tablespoon Gentian",
-          "ingredient": "Gentian",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 clove",
-          "original_text": "1 clove",
-          "ingredient": "clove",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/04/15/new-life-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "new-life-cocktail-ba9b4904b1",
-      "name": "New Life Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2009/04/15/new-life-cocktail/index.html",
-      "index_names": [
-        "New Life Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1/2 stick Ceylon Cinnamon",
-          "original_text": "1/2 stick Ceylon Cinnamon",
-          "ingredient": "Ceylon Cinnamon",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 cup sugar",
-          "original_text": "1/2 cup sugar",
-          "ingredient": "sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 cup Havana Club 8 Year Rum",
-          "original_text": "1/4 cup Havana Club 8 Year Rum",
-          "ingredient": "Havana Club 8 Year Rum",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Strain off solids, cool, and add rum.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/04/15/new-life-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "new-life-cocktail-c04953a1bd",
       "name": "New Life Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2009/04/15/new-life-cocktail/index.html",
@@ -23498,7 +23315,7 @@
           "original_text": "1/4 Hercules",
           "ingredient": "Hercules",
           "annotations": [
-            "1/2 oz “Hercules”"
+            "1/2 oz Hercules"
           ],
           "origin": "source_formula"
         },
@@ -24800,57 +24617,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "none-but-the-brave-22daa7f493",
-      "name": "None But the Brave",
-      "source_url": "http://savoystomp.flannestad.com/2009/08/08/none-but-the-brave/index.html",
-      "index_names": [
-        "None But the Brave"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 1/2 oz Brandy",
-          "original_text": "1 1/2 oz Brandy",
-          "ingredient": "Brandy",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 oz Pimento Dram",
-          "original_text": "1/2 oz Pimento Dram",
-          "ingredient": "Pimento Dram",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 oz Lemon Juice",
-          "original_text": "1/4 oz Lemon Juice",
-          "ingredient": "Lemon Juice",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 oz Jamaica Rum",
-          "original_text": "1/4 oz Jamaica Rum",
-          "ingredient": "Jamaica Rum",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 tsp. sugar",
-          "original_text": "1/4 tsp. sugar",
-          "ingredient": "sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Shake the ingredients.\nServe in a cocktail glass.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/08/08/none-but-the-brave/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "none-but-the-brave-7a091f2e1f",
       "name": "None but the Brave",
       "source_url": "http://savoystomp.flannestad.com/2009/08/08/none-but-the-brave/index.html",
@@ -25165,7 +24931,7 @@
     },
     {
       "id": "old-pal-cocktail-3a8d32ea9c",
-      "name": "Old Pal” Cocktail",
+      "name": "Old Pal Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2009/05/17/old-pal-cocktail/index.html",
       "index_names": [
         "\"Old Pal\" Cocktail"
@@ -25782,49 +25548,6 @@
       "yield_text": "(6 People)",
       "source_urls": [
         "http://savoystomp.flannestad.com/2009/06/08/orange-martini-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-76b52e7512",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/25/organic-sazerac-cocktail-gather/index.html",
-      "index_names": [
-        "Organic Sazerac Cocktail (Gather)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (Florida Crystals Organic Sugar Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "Florida Crystals Organic Sugar Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (Organic Blood Orange and Hibiscus “tincture”)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "Organic Blood Orange and Hibiscus “tincture”"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (Espirito Organic California Brandy)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "Espirito Organic California Brandy"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled, add 1 dash Absinthe (Anise, fennel, and wormwood tincture) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/25/organic-sazerac-cocktail-gather/index.html"
       ],
       "recipe_type": "drink"
     },
@@ -26785,65 +26508,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "pegu-club-b2130166d9",
-      "name": "Pegu Club",
-      "source_url": "http://savoystomp.flannestad.com/2009/07/09/pegu-club-cocktail/index.html",
-      "index_names": [
-        "Pegu Club Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "4 parts Dry Gin. (2 oz Gin)",
-          "original_text": "4 parts Dry Gin",
-          "ingredient": "Dry Gin",
-          "annotations": [
-            "2 oz Gin"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 part Curacao. (1/2 oz Curacao)",
-          "original_text": "1 part Curacao",
-          "ingredient": "Curacao",
-          "annotations": [
-            "1/2 oz Curacao"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 part Lime Juice. (1/2 oz Lime Juice)",
-          "original_text": "1 part Lime Juice",
-          "ingredient": "Lime Juice",
-          "annotations": [
-            "1/2 oz Lime Juice"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura Bitters per cocktail.",
-          "original_text": "1 Dash Angostura Bitters per cocktail",
-          "ingredient": "Angostura Bitters per cocktail",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Orange Bitters per cocktail. (Angostura Orange Bitters)",
-          "original_text": "1 Dash Orange Bitters per cocktail",
-          "ingredient": "Orange Bitters per cocktail",
-          "annotations": [
-            "Angostura Orange Bitters"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/07/09/pegu-club-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "perfect-cocktail-8503a4da80",
       "name": "Perfect Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2009/07/11/perfect-cocktail/index.html",
@@ -27569,7 +27233,7 @@
     },
     {
       "id": "pineapple-julep-77cdd300ac",
-      "name": "Pineapple Julep",
+      "name": "Pineapple Julep (single serving)",
       "source_url": "http://savoystomp.flannestad.com/2012/03/04/pineapple-julep/index.html",
       "index_names": [
         "Pineapple Julep"
@@ -27865,58 +27529,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "pink-lady-cocktail-0be7ffe2a6",
-      "name": "Pink Lady Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2009/08/14/pink-lady-cocktail/index.html",
-      "index_names": [
-        "Pink Lady Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1/2 jigger Lime Juice. (3/4 oz lime juice)",
-          "original_text": "1/2 jigger Lime Juice",
-          "ingredient": "Lime Juice",
-          "annotations": [
-            "3/4 oz lime juice"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 jigger gin. (3/4 oz Plymouth Gin)",
-          "original_text": "1/2 jigger gin",
-          "ingredient": "gin",
-          "annotations": [
-            "3/4 oz Plymouth Gin"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 jigger apple jack. (3/4 oz Laird’s Bonded Apple Brandy)",
-          "original_text": "1/2 jigger apple jack",
-          "ingredient": "apple jack",
-          "annotations": [
-            "3/4 oz Laird’s Bonded Apple Brandy"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "5 dashes grenadine. (2 teaspoons Grenadine)",
-          "original_text": "5 dashes grenadine",
-          "ingredient": "grenadine",
-          "annotations": [
-            "2 teaspoons Grenadine"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Shake well.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/08/14/pink-lady-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "pink-pearl-cocktail-9fd824d564",
       "name": "Pink Pearl Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2009/08/10/pink-pearl-cocktail/index.html",
@@ -27957,70 +27569,10 @@
           "ingredient": "White of 1 egg",
           "annotations": [],
           "origin": "source_formula"
-        },
-        {
-          "raw": "Crushed ice",
-          "original_text": "Crushed ice",
-          "ingredient": "Crushed ice",
-          "annotations": [],
-          "origin": "source_formula"
         }
       ],
       "preparation": "Shake thoroughly with plenty of crushed ice.",
       "yield_text": "(6 People)",
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/08/10/pink-pearl-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "pink-pearl-cocktail-c92fcc6ed2",
-      "name": "Pink Pearl Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2009/08/10/pink-pearl-cocktail/index.html",
-      "index_names": [
-        "Pink Pearl Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 1/2 oz Grapefruit Juice",
-          "original_text": "1 1/2 oz Grapefruit Juice",
-          "ingredient": "Grapefruit Juice",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 1/2 oz Mild White Agricole Rhum (Barbancourt white, Batiste White, or 10 Cane Rum)",
-          "original_text": "1 1/2 oz Mild White Agricole Rhum",
-          "ingredient": "Mild White Agricole Rhum",
-          "annotations": [
-            "Barbancourt white, Batiste White, or 10 Cane Rum"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "dash Lemon Juice",
-          "original_text": "dash Lemon Juice",
-          "ingredient": "dash Lemon Juice",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "dash Grenadine",
-          "original_text": "dash Grenadine",
-          "ingredient": "dash Grenadine",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 oz egg white",
-          "original_text": "1/2 oz egg white",
-          "ingredient": "egg white",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Shake without ice first. Add ice, shake again, and chill before serving. Garnish with dashes of Peychaud's bitters on top.",
-      "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2009/08/10/pink-pearl-cocktail/index.html"
       ],
@@ -29412,7 +28964,7 @@
     },
     {
       "id": "queen-elizabeth-cocktail-282afdf17f",
-      "name": "Queen Elizabeth Cocktail",
+      "name": "Queen Elizabeth Cocktail No. 2",
       "source_url": "http://savoystomp.flannestad.com/2009/10/11/queen-elizabeth-cocktail-2/index.html",
       "index_names": [
         "Queen Elizabeth Cocktail"
@@ -29446,7 +28998,7 @@
           "origin": "source_formula"
         }
       ],
-      "preparation": "Stir well and strain into cocktail glass. Add 1 cherry.\nUse the specified citrus-peel garnish.",
+      "preparation": "Stir well and strain into cocktail glass. Add 1 cherry.",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2009/10/11/queen-elizabeth-cocktail-2/index.html"
@@ -29455,7 +29007,7 @@
     },
     {
       "id": "queen-elizabeth-cocktail-bf4f208fc1",
-      "name": "Queen Elizabeth Cocktail",
+      "name": "Queen Elizabeth Cocktail No. 1",
       "source_url": "http://savoystomp.flannestad.com/2009/10/09/queen-elizabeth-cocktail/index.html",
       "index_names": [
         "Queen Elizabeth Cocktail"
@@ -30018,58 +29570,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "ray-long-cocktail-054b83ab48",
-      "name": "Ray Long Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2009/10/27/ray-long-cocktail/index.html",
-      "index_names": [
-        "Ray Long Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Dash Angostura Bitters. (1 dash Angostura Bitters)",
-          "original_text": "1 Dash Angostura Bitters",
-          "ingredient": "Angostura Bitters",
-          "annotations": [
-            "1 dash Angostura Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "4 Dashes Absinthe. (3 dashes Verte de Fougerolles Absinthe)",
-          "original_text": "4 Dashes Absinthe",
-          "ingredient": "Absinthe",
-          "annotations": [
-            "3 dashes Verte de Fougerolles Absinthe"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/3 glass Italian Vermouth. (3/4 oz Carpano Antica Vermouth)",
-          "original_text": "1/3 glass Italian Vermouth",
-          "ingredient": "Italian Vermouth",
-          "annotations": [
-            "3/4 oz Carpano Antica Vermouth"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2/3 Glass Brandy. (1 1/2 oz Junipero Gin)",
-          "original_text": "2/3 Glass Brandy",
-          "ingredient": "Brandy",
-          "annotations": [
-            "1 1/2 oz Junipero Gin"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Shake or stir the ingredients (both methods appear in the preparation summary).\nStrain before serving.\nServe in a cocktail glass.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/10/27/ray-long-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "ray-long-cocktail-c427a93442",
       "name": "Ray Long Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2009/10/27/ray-long-cocktail/index.html",
@@ -30248,91 +29748,10 @@
           "origin": "source_formula"
         }
       ],
-      "preparation": "Add a (Luxardo!) cherry.\nStir the ingredients.\nStrain before serving.\nServe in a cocktail glass.",
+      "preparation": "Add a cherry. Stir the ingredients with ice. Strain before serving. Serve in a cocktail glass.",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2009/10/31/reform-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "reform-cocktail-3c4b905929",
-      "name": "Reform Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2009/10/31/reform-cocktail/index.html",
-      "index_names": [
-        "Reform Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Dash Orange Bitters",
-          "original_text": "1 Dash Orange Bitters",
-          "ingredient": "Orange Bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3/4 oz Sazerac Straight Rye Whiskey",
-          "original_text": "3/4 oz Sazerac Straight Rye Whiskey",
-          "ingredient": "Sazerac Straight Rye Whiskey",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3/4 oz Noilly Prat Original Dry",
-          "original_text": "3/4 oz Noilly Prat Original Dry",
-          "ingredient": "Noilly Prat Original Dry",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3/4 oz Bodega Dios Baco Amontillado Sherry",
-          "original_text": "3/4 oz Bodega Dios Baco Amontillado Sherry",
-          "ingredient": "Bodega Dios Baco Amontillado Sherry",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir, strain, cocktail glass.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/10/31/reform-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "remsen-cooler-0b85bd6f36",
-      "name": "Remsen Cooler",
-      "source_url": "http://savoystomp.flannestad.com/2011/09/30/remsen-cooler/index.html",
-      "index_names": [
-        "Remsen Cooler"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 drink Dry Gin or Scotch Whiskey;",
-          "original_text": "1 drink Dry Gin or Scotch Whiskey",
-          "ingredient": "drink Dry Gin or Scotch Whiskey",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Lemon;",
-          "original_text": "1 Lemon",
-          "ingredient": "Lemon",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 bottle Club Soda.",
-          "original_text": "1 bottle Club Soda",
-          "ingredient": "Club Soda",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Peel off rind of lemon in spiral form, place in Collins glass with cube of ice, add Gin or Scotch and fill up with Club Soda.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/09/30/remsen-cooler/index.html"
       ],
       "recipe_type": "drink"
     },
@@ -30345,10 +29764,10 @@
       ],
       "ingredients": [
         {
-          "raw": "2 oz Bols Aged Genever*.",
-          "original_text": "2 oz Bols Aged Genever*",
-          "ingredient": "Bols Aged Genever*",
-          "annotations": [],
+          "raw": "1 Glass of Gin",
+          "original_text": "1 Glass Dry Gin",
+          "ingredient": "Gin",
+          "annotations": ["2oz Gin"],
           "origin": "source_formula"
         },
         {
@@ -30359,7 +29778,7 @@
           "origin": "source_formula"
         }
       ],
-      "preparation": "Peel rind of lemon in spiral form, place in long tumbler with 1 lump of Ice, add Genever and fill with soda water.",
+      "preparation": "Peel rind of lemon in spiral form, place in long tumbler with 1 lump of Ice, add Gin and fill with soda water.",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2011/09/30/remsen-cooler/index.html"
@@ -30445,7 +29864,7 @@
     },
     {
       "id": "rickeys-f85e468f6c",
-      "name": "RICKEYS",
+      "name": "Rickeys",
       "source_url": "http://savoystomp.flannestad.com/2011/10/08/rickey/index.html",
       "index_names": [
         "Rickey"
@@ -30601,29 +30020,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "rock-and-rye-cocktail-8fd57df4b2",
-      "name": "Rock and Rye Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2009/11/14/rock-and-rye-cocktail/index.html",
-      "index_names": [
-        "Rock and Rye Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Glass Rye Whisky or Canadian Club. Dissolve 1 Piece of Rock Candy in it. The Juice of 1 Lemon can be added if desired.",
-          "original_text": "1 Glass Rye Whisky or Canadian Club. Dissolve 1 Piece of Rock Candy in it. The Juice of 1 Lemon can be added if desired",
-          "ingredient": "Rye Whisky or Canadian Club. Dissolve 1 Piece of Rock Candy in it. The Juice of 1 Lemon can be added if desired",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/11/14/rock-and-rye-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "rock-and-rye-cocktail-d9962c571e",
       "name": "Rock and Rye Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2009/11/14/rock-and-rye-cocktail/index.html",
@@ -30632,65 +30028,21 @@
       ],
       "ingredients": [
         {
-          "raw": "750ml Wild Turkey Rye",
-          "original_text": "750ml Wild Turkey Rye",
-          "ingredient": "Wild Turkey Rye",
-          "annotations": [],
+          "raw": "1 Glass Rye Whisky",
+          "original_text": "1 Glass Rye Whisky",
+          "ingredient": "Rye Whisky",
+          "annotations": ["2 oz. Rye Whisky"],
           "origin": "source_formula"
         },
         {
-          "raw": "Zest 1 Lemon",
-          "original_text": "1 Lemon",
-          "ingredient": "Lemon",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "Zest 1 orange",
-          "original_text": "1 orange",
-          "ingredient": "orange",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Cup Water",
-          "original_text": "1 Cup Water",
-          "ingredient": "Water",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 Cup Horehound",
-          "original_text": "1/4 Cup Horehound",
-          "ingredient": "Horehound",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 TBSP fresh Lemon Balm (Melissa officianalis)",
-          "original_text": "1 TBSP fresh Lemon Balm",
-          "ingredient": "fresh Lemon Balm",
-          "annotations": [
-            "Melissa officianalis"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tsp. Fennel Seed, crushed",
-          "original_text": "1 tsp. Fennel Seed, crushed",
-          "ingredient": "Fennel Seed, crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Pound Honey",
-          "original_text": "1 Pound Honey",
-          "ingredient": "Honey",
+          "raw": "1 Piece Rock Candy",
+          "original_text": "1 Piece Rock Candy",
+          "ingredient": "Rock Candy",
           "annotations": [],
           "origin": "source_formula"
         }
       ],
-      "preparation": "",
+      "preparation": "Dissolve the rock candy in the rye whisky. Add the juice of 1/2 lemon if desired. Serve in a cocktail glass.",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2009/11/14/rock-and-rye-cocktail/index.html"
@@ -31645,7 +30997,7 @@
     },
     {
       "id": "s-g-cocktail-a8f40f1568",
-      "name": "S.G.” Cocktail",
+      "name": "S.G. Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2010/03/27/s-g-cocktail/index.html",
       "index_names": [
         "S.G. Cocktail"
@@ -32197,113 +31549,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "savoy-cocktail-book-night-june-2009-5fc699c0a7",
-      "name": "Savoy Cocktail Book Night, June 2009",
-      "source_url": "http://savoystomp.flannestad.com/2009/06/18/savoy-cocktail-book-night-june-2009/index.html",
-      "index_names": [
-        "Savoy Cocktail Book Night, June 2009"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 qt Osocalis Brandy",
-          "original_text": "1 qt Osocalis Brandy",
-          "ingredient": "Osocalis Brandy",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 pt Appleton V/X",
-          "original_text": "1 pt Appleton V/X",
-          "ingredient": "Appleton V/X",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 pt Coruba",
-          "original_text": "1 pt Coruba",
-          "ingredient": "Coruba",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 pt Batavia Arrack",
-          "original_text": "1 pt Batavia Arrack",
-          "ingredient": "Batavia Arrack",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "peel 4 lemons",
-          "original_text": "4 lemons",
-          "ingredient": "lemons",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "juice 6 lemons",
-          "original_text": "juice 6 lemons",
-          "ingredient": "juice 6 lemons",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 pineapple, chopped and crushed",
-          "original_text": "1/2 pineapple, chopped and crushed",
-          "ingredient": "pineapple, chopped and crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "6 cloves",
-          "original_text": "6 cloves",
-          "ingredient": "cloves",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 cinnamon stick",
-          "original_text": "1 cinnamon stick",
-          "ingredient": "cinnamon stick",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "5 Cardamom Pods, Crushed",
-          "original_text": "5 Cardamom Pods, Crushed",
-          "ingredient": "Cardamom Pods, Crushed",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "4 teaspoons Lung Ching Dragonwell Tea",
-          "original_text": "4 teaspoons Lung Ching Dragonwell Tea",
-          "ingredient": "Lung Ching Dragonwell Tea",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 # Florida Crystals",
-          "original_text": "1/2 # Florida Crystals",
-          "ingredient": "# Florida Crystals",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 quart Straus Family Creamery Whole Milk",
-          "original_text": "1 quart Straus Family Creamery Whole Milk",
-          "ingredient": "Straus Family Creamery Whole Milk",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/06/18/savoy-cocktail-book-night-june-2009/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "jeyplak-cocktail-ef2abe3d0c",
       "name": "Jeyplak Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2008/07/21/savoy-cocktail-volume/index.html",
@@ -32701,471 +31946,11 @@
       "recipe_type": "drink"
     },
     {
-      "id": "sazerac-cocktail-4fae5a7da9",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/04/sazerac-hudson-manhattan-rye/index.html",
-      "index_names": [
-        "Sazerac (Hudson Manhattan Rye)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (Generous Bar Spoon Rich Simple Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "Generous Bar Spoon Rich Simple Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Hudson Manhattan Rye)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Hudson Manhattan Rye"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Sirene Absinthe Verte) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/04/sazerac-hudson-manhattan-rye/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-c6221e285f",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/06/sazerac-old-overholt-rye/index.html",
-      "index_names": [
-        "Sazerac (Old Overholt Rye)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (Generous Bar Spoon Rich Simple Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "Generous Bar Spoon Rich Simple Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Old Overholt Rye)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Old Overholt Rye"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Sirene Absinthe Verte) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/06/sazerac-old-overholt-rye/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-f439e595cc",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/05/sazerac-rittenhouse-rye/index.html",
-      "index_names": [
-        "Sazerac (Rittenhouse Rye)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (Generous Bar Spoon Rich Simple Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "Generous Bar Spoon Rich Simple Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Rittenhouse 100 Rye)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Rittenhouse 100 Rye"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Sirene Absinthe Verte) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/05/sazerac-rittenhouse-rye/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-448c4d8592",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/21/sazerac-cocktail-alberta-premium-25-year/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Alberta Premium 25 Year)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (5ml Rich Simple Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "5ml Rich Simple Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Alberta Premium 25 Year Canadian Rye Whisky)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Alberta Premium 25 Year Canadian Rye Whisky"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Sirene Absinthe Verte) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/21/sazerac-cocktail-alberta-premium-25-year/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-c129382104",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/09/sazerac-cocktail-anchor-genevieve-gin/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Anchor Genevieve Gin)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (Generous Bar Spoon Rich Simple Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "Generous Bar Spoon Rich Simple Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Anchor Genevieve Gin)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Anchor Genevieve Gin"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Sirene Absinthe Verte) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/09/sazerac-cocktail-anchor-genevieve-gin/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-718625b486",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/16/sazerac-cocktail-barbancourt-15/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Barbancourt 15)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (10ml Rich Simple Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "10ml Rich Simple Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Barbancourt 15 Year Old Rhum)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Barbancourt 15 Year Old Rhum"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Sirene Absinthe Verte) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/16/sazerac-cocktail-barbancourt-15/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-128ad17678",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/15/sazerac-cocktail-beretta/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Beretta)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (Small Hand Foods Gum Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "Small Hand Foods Gum Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters.",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (Wild Turkey Rye Whiskey)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "Wild Turkey Rye Whiskey"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled, add l dash Absinthe and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/15/sazerac-cocktail-beretta/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-d4db1b4a2d",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/04/01/sazerac-cocktail-bitter-truth-creole-bitters/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Bitter Truth Creole Bitters)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar.",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (Or even better, Bitter Truth Creole Bitters!)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "Or even better, Bitter Truth Creole Bitters!"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/04/01/sazerac-cocktail-bitter-truth-creole-bitters/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-69529421f4",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/08/sazerac-cocktail-bols-genever/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Bols Genever)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (Generous Bar Spoon Rich Simple Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "Generous Bar Spoon Rich Simple Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Bols Genever Gin)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Bols Genever Gin"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Sirene Absinthe Verte) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/08/sazerac-cocktail-bols-genever/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-38aaa601a9",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/23/sazerac-cocktail-bulleit-bourbon/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Bulleit Bourbon)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (5ml Rich Simple Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "5ml Rich Simple Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Bulleit Bourbon Whiskey)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Bulleit Bourbon Whiskey"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Sirene Absinthe Verte) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/23/sazerac-cocktail-bulleit-bourbon/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-b6bdc3771e",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/12/sazerac-cocktail-deaths-door-white-whiskey/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Death's Door White Whiskey)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (10ml* Rich Simple Syrup**)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "10ml* Rich Simple Syrup**"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Death’s Door White Whiskey)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Death’s Door White Whiskey"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Sirene Absinthe Verte) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/12/sazerac-cocktail-deaths-door-white-whiskey/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "sazerac-cocktail-012270611b",
       "name": "Sazerac Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2010/02/18/sazerac-cocktail-germain-robin-brandy/index.html",
       "index_names": [
-        "Sazerac Cocktail (Germain-Robin Brandy)"
+        "Sazerac Cocktail"
       ],
       "ingredients": [
         {
@@ -33178,357 +31963,35 @@
           "origin": "source_formula"
         },
         {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
+          "raw": "1 Dash Angostura or Peychaud’s Bitters.",
+          "original_text": "1 Dash Angostura or Peychaud’s Bitters",
+          "ingredient": "Angostura or Peychaud’s Bitters",
           "annotations": [
-            "a couple dashes Peychaud’s Bitters"
+            "A couple dashes Peychaud’s Bitters"
           ],
           "origin": "source_formula"
         },
         {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Germain-Robin Fine Alambic Brandy)",
+          "raw": "1 Glass Rye or Canadian Club Whisky.",
           "original_text": "1 Glass Rye or Canadian Club Whisky",
           "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Germain-Robin Fine Alambic Brandy"
-          ],
+          "annotations": [],
           "origin": "source_formula"
         }
       ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Greenway Distillers/Germain-Robin Absinthe Superior) and squeeze lemon peel on top.",
+      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe and squeeze lemon peel on top.",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2010/02/18/sazerac-cocktail-germain-robin-brandy/index.html"
       ],
       "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-e66d42102f",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/19/sazerac-cocktail-high-west-rendezvous-rye/index.html",
-      "index_names": [
-        "Sazerac Cocktail (High West Rendezvous Rye)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (10ml Rich Simple Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "10ml Rich Simple Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz High West Rendezvous Rye)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz High West Rendezvous Rye"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Greenway Distiller’s Absinthe Superior) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/19/sazerac-cocktail-high-west-rendezvous-rye/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-2d32d1bfc9",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/13/sazerac-cocktail-jardiniere/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Jardiniere)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar.",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters.",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/13/sazerac-cocktail-jardiniere/index.html",
-        "http://savoystomp.flannestad.com/2010/03/07/sazerac-cocktail-presidio-social-club/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-737a2124ac",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/13/sazerac-cocktail-jardiniere/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Jardiniere)"
-      ],
-      "ingredients": [
-        {
-          "raw": ".75 oz St Germain",
-          "original_text": ".75 oz St Germain",
-          "ingredient": "St Germain",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": ".75 oz Lemon",
-          "original_text": ".75 oz Lemon",
-          "ingredient": "Lemon",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "dashes of Vieux Pontarlier Absinhte",
-          "original_text": "dashes of Vieux Pontarlier Absinhte",
-          "ingredient": "dashes of Vieux Pontarlier Absinhte",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Shake the ingredients.\nStrain before serving.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/13/sazerac-cocktail-jardiniere/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-a594b7afaa",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/03/05/sazerac-cocktail-jim-beam-rye/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Jim Beam Rye)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (10ml Puerh Tea Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "10ml Puerh Tea Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters.",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (Jim Beam Rye Whiskey)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "Jim Beam Rye Whiskey"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with 1 dash Absinthe (Lucid) Squeeze lemon peel on top and discard or drop in as you prefer.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/03/05/sazerac-cocktail-jim-beam-rye/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-6a1a0a1285",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/17/sazerac-cocktail-michters-straight-rye/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Michter's Straight Rye)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (10ml Rich Simple Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "10ml Rich Simple Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Michter’s Straight Rye)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Michter’s Straight Rye"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Sirene Absinthe Verte) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/17/sazerac-cocktail-michters-straight-rye/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-3d5c3f410f",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/27/sazerac-cocktail-old-potrero-ryes/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Old Potrero Ryes)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (5ml Rich Simple Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "5ml Rich Simple Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Old Potrero Rye)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Old Potrero Rye"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Sirene Absinthe Verte). Squeeze lemon peel over glass and drop in (or discard).",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/27/sazerac-cocktail-old-potrero-ryes/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-b56f3da849",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/01/sazerac-cocktail-pikesville-rye/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Pikesville Rye)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (1 lump demerara sugar)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "1 lump demerara sugar"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Pikesville Rye Whiskey)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Pikesville Rye Whiskey"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir the ingredients.\nStrain before serving.\nExpress the specified citrus peel over the drink.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/01/sazerac-cocktail-pikesville-rye/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-29f78fb50e",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/22/sazerac-cocktail-range/index.html",
-      "index_names": [
-        "Sazerac Cocktail (range)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar.",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters.",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (Sazerac 18 Rye Whiskey)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "Sazerac 18 Rye Whiskey"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled, add l dash Absinthe and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/22/sazerac-cocktail-range/index.html"
-      ],
-      "recipe_type": "drink"
-    },
+    },    
     {
       "id": "brooklyn-cocktail-c108e6957a",
       "name": "Brooklyn Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2010/02/22/sazerac-cocktail-range/index.html",
       "index_names": [
-        "Sazerac Cocktail (range)"
+        "Brooklyn Cocktail"
       ],
       "ingredients": [
         {
@@ -33572,324 +32035,6 @@
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2010/02/22/sazerac-cocktail-range/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-3cff9591f3",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/10/sazerac-cocktail-ransom-old-tom-gin/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Ransom Old Tom Gin)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (Generous Bar Spoon Rich Simple Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "Generous Bar Spoon Rich Simple Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Ransom Old Tom Gin)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Ransom Old Tom Gin"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Sirene Absinthe Verte) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/10/sazerac-cocktail-ransom-old-tom-gin/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-2545647ab0",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/14/sazerac-cocktail-rickhouse/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Rickhouse)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar.",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters.",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir the ingredients.\nStrain before serving.\nExpress the specified citrus peel over the drink.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/14/sazerac-cocktail-rickhouse/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-317afc28fd",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/02/sazerac-cocktail-sazerac-18-2005/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Sazerac 18, 2005)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (Generous Bar Spoon Rich Simple Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "Generous Bar Spoon Rich Simple Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Sazerac 18 Rye Whiskey, 2005)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Sazerac 18 Rye Whiskey, 2005"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Sirene Absinthe Verte) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/02/sazerac-cocktail-sazerac-18-2005/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-3ac66c1ac0",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/03/sazerac-cocktail-sazerac-straight-rye/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Sazerac Straight Rye)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (Generous Bar Spoon Rich Simple Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "Generous Bar Spoon Rich Simple Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Sazerac Straight Rye Whiskey, Plump Jack Barrel Select)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Sazerac Straight Rye Whiskey, Plump Jack Barrel Select"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Sirene Absinthe Verte) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/03/sazerac-cocktail-sazerac-straight-rye/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-4910f513b7",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/24/sazerac-cocktail-small-hand-foods-gum-syrup/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Small Hand Foods Gum Syrup)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (Small Hand Foods Gum Syrup vs. 1-1 Organic Cane Sugar Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "Small Hand Foods Gum Syrup vs. 1-1 Organic Cane Sugar Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters.",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/24/sazerac-cocktail-small-hand-foods-gum-syrup/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-5ffebfe874",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/03/03/sazerac-cocktail-smugglers-cove/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Smuggler's Cove)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (Simple Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "Simple Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters.",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (Pampero Anniversario Rum)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "Pampero Anniversario Rum"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with 1 dash Absinthe (Herbsaint) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/03/03/sazerac-cocktail-smugglers-cove/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-cd9446bd20",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/20/sazerac-cocktail-van-winkle-family-reserve-rye/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Van Winkle Family Reserve Rye)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (10ml Rich Simple Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "10ml Rich Simple Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Van Winkle Family Reserve Rye, H1889)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Van Winkle Family Reserve Rye, H1889"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Sirene Absinthe Verte) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/20/sazerac-cocktail-van-winkle-family-reserve-rye/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sazerac-cocktail-da4c94b2f1",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/07/sazerac-cocktail-wild-turkey-rye/index.html",
-      "index_names": [
-        "Sazerac Cocktail (Wild Turkey Rye)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (Generous Bar Spoon Rich Simple Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "Generous Bar Spoon Rich Simple Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Wild Turkey Rye)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Wild Turkey Rye"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Sirene Absinthe Verte) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/07/sazerac-cocktail-wild-turkey-rye/index.html"
       ],
       "recipe_type": "drink"
     },
@@ -34727,43 +32872,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "sherry-sangaree-3db3c4fb28",
-      "name": "Sherry Sangaree",
-      "source_url": "http://savoystomp.flannestad.com/2011/06/06/sherry-sangaree/index.html",
-      "index_names": [
-        "Sherry Sangaree"
-      ],
-      "ingredients": [
-        {
-          "raw": "Take 1 claret glass of Sherry wine.",
-          "original_text": "1 claret glass of Sherry wine",
-          "ingredient": "claret glass of Sherry wine",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "½ tea-spoonful of fine white sugar.",
-          "original_text": "½ tea-spoonful of fine white sugar",
-          "ingredient": "fine white sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 or 3 small lumps of ice.",
-          "original_text": "2 or 3 small lumps of ice",
-          "ingredient": "or 3 small lumps of ice",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Shake up well, strain into a small bar-glass, serve with a little grated nutmeg.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/06/06/sherry-sangaree/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "sherry-twist-cocktail-no-1-98ee4ad0a7",
       "name": "Sherry Twist Cocktail (No. 1)",
       "source_url": "http://savoystomp.flannestad.com/2010/04/08/sherry-twist-cocktail-no-1/index.html",
@@ -35458,66 +33566,8 @@
       "recipe_type": "drink"
     },
     {
-      "id": "straits-sling-fcd33359d8",
-      "name": "Straits Sling",
-      "source_url": "http://savoystomp.flannestad.com/2011/05/27/singapore-sling/index.html",
-      "index_names": [
-        "Singapore Sling"
-      ],
-      "ingredients": [
-        {
-          "raw": "2 dashes Orange Bitters",
-          "original_text": "2 dashes Orange Bitters",
-          "ingredient": "Orange Bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 dashes Angostura Bitters",
-          "original_text": "2 dashes Angostura Bitters",
-          "ingredient": "Angostura Bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "The juice of half a lemon",
-          "original_text": "The juice of half a lemon",
-          "ingredient": "The juice of half a lemon",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/8 Gill of Benedictine",
-          "original_text": "1/8 Gill of Benedictine",
-          "ingredient": "Benedictine",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/8 Gill of Dry Cherry Brandy",
-          "original_text": "1/8 Gill of Dry Cherry Brandy",
-          "ingredient": "Dry Cherry Brandy",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 Gill of Gin",
-          "original_text": "1/2 Gill of Gin",
-          "ingredient": "Gin",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Pour into a tumbler and fill up with cold soda water.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/05/27/singapore-sling/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "slanted-door-singapore-sling-0726bd17e2",
-      "name": "Slanted Door Singapore Sling",
+      "name": "Singapore Sling (Slanted Door)",
       "source_url": "http://savoystomp.flannestad.com/2011/05/27/singapore-sling/index.html",
       "index_names": [
         "Singapore Sling"
@@ -35531,10 +33581,10 @@
           "origin": "source_formula"
         },
         {
-          "raw": "1 oz Sling Business*",
+          "raw": "1 oz Sling Business",
           "original_text": "1 oz Sling Business",
           "ingredient": "Sling Business",
-          "annotations": [],
+          "annotations": [ "Mixture of 1/2 Cherry Heering, 1/4 Benedictine, and 1/4 Cointreau."],
           "origin": "source_formula"
         },
         {
@@ -35941,50 +33991,6 @@
         }
       ],
       "preparation": "Dissolve the sugar in a medium glass and lightly bruise the mint with it.\nAdd ice and the chosen spirit; garnish with orange and expressed lemon peel.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2012/03/23/smash/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "old-style-whiskey-smash-60718815ed",
-      "name": "Old Style Whiskey Smash",
-      "source_url": "http://savoystomp.flannestad.com/2012/03/23/smash/index.html",
-      "index_names": [
-        "Smashes."
-      ],
-      "ingredients": [
-        {
-          "raw": "1/4 tablespoonful of sugar;",
-          "original_text": "1/4 tablespoonful of sugar",
-          "ingredient": "sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 wineglass of water;",
-          "original_text": "1/2 wineglass of water",
-          "ingredient": "water",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3 or 4 sprigs of mint, dissolve well, in in order to get the essence of the mint;",
-          "original_text": "3 or 4 sprigs of mint, dissolve well, in in order to get the essence of the mint",
-          "ingredient": "or 4 sprigs of mint, dissolve well, in in order to get the essence of the mint",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 wine glass of whiskey;",
-          "original_text": "1 wine glass of whiskey",
-          "ingredient": "whiskey",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Fill the glass with small pieces of ice;\n\nPut in fruit in season, mix well, place the strainer in the glass and serve.",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2012/03/23/smash/index.html"
@@ -36402,94 +34408,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "some-moth-take-1-9659062bb3",
-      "name": "Some Moth (take 1)",
-      "source_url": "http://savoystomp.flannestad.com/2010/05/13/some-moth-cocktail/index.html",
-      "index_names": [
-        "Some Moth Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 oz Plymouth Gin",
-          "original_text": "1 oz Plymouth Gin",
-          "ingredient": "Plymouth Gin",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 oz Genevieve",
-          "original_text": "1/2 oz Genevieve",
-          "ingredient": "Genevieve",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3/4 oz Noilly Prat Dry Vermouth",
-          "original_text": "3/4 oz Noilly Prat Dry Vermouth",
-          "ingredient": "Noilly Prat Dry Vermouth",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "dash Greenway Distillers Absinthe",
-          "original_text": "dash Greenway Distillers Absinthe",
-          "ingredient": "dash Greenway Distillers Absinthe",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Add 1 pearl onion.\nShake or stir the ingredients (both methods appear in the preparation summary).\nStrain before serving.\nServe in a cocktail glass.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/05/13/some-moth-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "some-moth-take-2-60974a50d1",
-      "name": "Some Moth (take 2)",
-      "source_url": "http://savoystomp.flannestad.com/2010/05/13/some-moth-cocktail/index.html",
-      "index_names": [
-        "Some Moth Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 oz Junipero Gin",
-          "original_text": "1 oz Junipero Gin",
-          "ingredient": "Junipero Gin",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 oz Genevieve",
-          "original_text": "1/2 oz Genevieve",
-          "ingredient": "Genevieve",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3/4 oz Noilly Prat Dry Vermouth",
-          "original_text": "3/4 oz Noilly Prat Dry Vermouth",
-          "ingredient": "Noilly Prat Dry Vermouth",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "dash Greenway Distillers Absinthe",
-          "original_text": "dash Greenway Distillers Absinthe",
-          "ingredient": "dash Greenway Distillers Absinthe",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Add 1 pearl onion.\nShake or stir the ingredients (both methods appear in the preparation summary).\nStrain before serving.\nServe in a cocktail glass.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/05/13/some-moth-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "sonora-cocktail-01072322e1",
       "name": "Sonora Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2010/05/18/sonora-cocktail/index.html",
@@ -36527,130 +34445,6 @@
         }
       ],
       "preparation": "Shake well and strain into cocktail glass.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/05/18/sonora-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sonora-cocktail-3d2b5b95e2",
-      "name": "Sonora Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/05/18/sonora-cocktail/index.html",
-      "index_names": [
-        "Sonora Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "2.5ml Lemon Juice (aka a half barspoon. mine happens to be 2.5ml, yours may not be.)",
-          "original_text": "2.5ml Lemon Juice",
-          "ingredient": "Lemon Juice",
-          "annotations": [
-            "aka a half barspoon. mine happens to be 2.5ml, yours may not be."
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "5ml Brizard Apry (aka a barspoon. mine happens to be 5ml, yours may not be.)",
-          "original_text": "5ml Brizard Apry",
-          "ingredient": "Brizard Apry",
-          "annotations": [
-            "aka a barspoon. mine happens to be 5ml, yours may not be."
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 oz Groult Reserve Calvados",
-          "original_text": "1 oz Groult Reserve Calvados",
-          "ingredient": "Groult Reserve Calvados",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 oz Tequila Ocho Plata*",
-          "original_text": "1 oz Tequila Ocho Plata",
-          "ingredient": "Tequila Ocho Plata",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/05/18/sonora-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sonora-cocktail-e567c457d3",
-      "name": "Sonora Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/05/18/sonora-cocktail/index.html",
-      "index_names": [
-        "Sonora Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "5ml Lemon (aka a barspoon. mine happens to be 5ml, yours may not be.)",
-          "original_text": "5ml Lemon",
-          "ingredient": "Lemon",
-          "annotations": [
-            "aka a barspoon. mine happens to be 5ml, yours may not be."
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "5 ml Brizard Apry",
-          "original_text": "5 ml Brizard Apry",
-          "ingredient": "Brizard Apry",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 oz Laird’s Bonded Apple Brandy",
-          "original_text": "1 oz Laird’s Bonded Apple Brandy",
-          "ingredient": "Laird’s Bonded Apple Brandy",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 oz Tequila Ocho Plata*",
-          "original_text": "1 oz Tequila Ocho Plata",
-          "ingredient": "Tequila Ocho Plata",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/05/18/sonora-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sonora-cocktail-10204d9e86",
-      "name": "Sonora Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/05/18/sonora-cocktail/index.html",
-      "index_names": [
-        "Sonora Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 oz Laird’s Bonded",
-          "original_text": "1 oz Laird’s Bonded",
-          "ingredient": "Laird’s Bonded",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 oz Tequila Ocho Plata*",
-          "original_text": "1 oz Tequila Ocho Plata",
-          "ingredient": "Tequila Ocho Plata",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2010/05/18/sonora-cocktail/index.html"
@@ -37063,49 +34857,6 @@
         }
       ],
       "preparation": "Use long tumbler and crush the Mint leaves and dissolved sugar lightly together, add Spirits and fill glass with cracked ice; stir gently until glass is frosted.\nGarnish with mint.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2012/03/09/southern-mint-julep/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "mint-julep-c1f740a7ff",
-      "name": "Southern Mint Julep",
-      "source_url": "http://savoystomp.flannestad.com/2012/03/09/southern-mint-julep/index.html",
-      "index_names": [
-        "Southern Mint Julep"
-      ],
-      "ingredients": [
-        {
-          "raw": "4 fresh and lively sprigs mint (there is nothing sadder than a julep made with wilted mint)",
-          "original_text": "4 fresh and lively sprigs mint",
-          "ingredient": "fresh and lively sprigs mint",
-          "annotations": [
-            "there is nothing sadder than a julep made with wilted mint"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 oz Simple Syrup (generous 1/4 oz Small Hand Foods Gum Syrup)",
-          "original_text": "1/4 oz Simple Syrup",
-          "ingredient": "Simple Syrup",
-          "annotations": [
-            "generous 1/4 oz Small Hand Foods Gum Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 oz Bourbon and a little extra for garnish (2+ oz Old Forester Birthday Bourbon, bottled 2003)",
-          "original_text": "2 oz Bourbon and a little extra for garnish",
-          "ingredient": "Bourbon and a little extra for garnish",
-          "annotations": [
-            "2+ oz Old Forester Birthday Bourbon, bottled 2003"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2012/03/09/southern-mint-julep/index.html"
@@ -37555,49 +35306,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "sazerac-cocktail-f83005d4f3",
-      "name": "Sazerac Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/02/11/staggerac-hazmat-2006/index.html",
-      "index_names": [
-        "Staggerac (Hazmat 2006)"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Lump of Sugar. (Generous Bar Spoon Rich Simple Syrup)",
-          "original_text": "1 Lump of Sugar",
-          "ingredient": "Sugar",
-          "annotations": [
-            "Generous Bar Spoon Rich Simple Syrup"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Dash Angostura or Peychana Bitters. (a couple dashes Peychaud’s Bitters)",
-          "original_text": "1 Dash Angostura or Peychana Bitters",
-          "ingredient": "Angostura or Peychana Bitters",
-          "annotations": [
-            "a couple dashes Peychaud’s Bitters"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Glass Rye or Canadian Club Whisky. (2 oz Ransom George T. Stagg Bourbon, 2006 Antique Collection)",
-          "original_text": "1 Glass Rye or Canadian Club Whisky",
-          "ingredient": "Rye or Canadian Club Whisky",
-          "annotations": [
-            "2 oz Ransom George T. Stagg Bourbon, 2006 Antique Collection"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into another glass that has been cooled and rinsed with Absinthe (Sirene Absinthe Verte) and squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/02/11/staggerac-hazmat-2006/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "stanley-cocktail-af7e53f0a4",
       "name": "Stanley Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2010/06/11/stanley-cocktail/index.html",
@@ -37725,36 +35433,6 @@
         }
       ],
       "preparation": "Use long tumbler and fill with soda water (Oliver’s Herefordshire Dry Perry).",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/06/19/stone-fence-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "stone-fence-cocktail-2ac13fb02b",
-      "name": "Stone Fence Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/06/19/stone-fence-cocktail/index.html",
-      "index_names": [
-        "Stone Fence Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "Take 1 wine-glass of Bourbon or rye whiskey.",
-          "original_text": "1 wine-glass of Bourbon or rye whiskey",
-          "ingredient": "Bourbon or rye whiskey",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 or 3 small lumps of ice.",
-          "original_text": "2 or 3 small lumps of ice",
-          "ingredient": "or 3 small lumps of ice",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Fill up the glass with sweet cider.",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2010/06/19/stone-fence-cocktail/index.html"
@@ -37935,226 +35613,6 @@
         }
       ],
       "preparation": "Shake with cracked ice; strain into 12 oz glass containing several lumps of ice; fill with chilled club soda and garnish with the spiral peel of 1 green lime.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/05/29/straits-sling/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "singapore-sling1-af5720f5ff",
-      "name": "Singapore Sling–1",
-      "source_url": "http://savoystomp.flannestad.com/2011/05/29/straits-sling/index.html",
-      "index_names": [
-        "Straits Sling"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 1/2 oz dry gin",
-          "original_text": "1 1/2 oz dry gin",
-          "ingredient": "dry gin",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 oz Cherry Brandy",
-          "original_text": "1/2 oz Cherry Brandy",
-          "ingredient": "Cherry Brandy",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 oz lemon juice",
-          "original_text": "1/2 oz lemon juice",
-          "ingredient": "lemon juice",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 lime",
-          "original_text": "1/2 lime",
-          "ingredient": "lime",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tsp grenadine",
-          "original_text": "1 tsp grenadine",
-          "ingredient": "grenadine",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 oz sloe gin",
-          "original_text": "1/4 oz sloe gin",
-          "ingredient": "sloe gin",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 oz Creme de Cassis",
-          "original_text": "1/2 oz Creme de Cassis",
-          "ingredient": "Creme de Cassis",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Squeeze lime and drop into 12 oz glass with cracked ice; add rest of ingredients and stir well; fill rest of glass with selzer.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/05/29/straits-sling/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "singapore-sling2-1ef870facb",
-      "name": "Singapore Sling–2",
-      "source_url": "http://savoystomp.flannestad.com/2011/05/29/straits-sling/index.html",
-      "index_names": [
-        "Straits Sling"
-      ],
-      "ingredients": [
-        {
-          "raw": "Juice 1/2 lemon",
-          "original_text": "Juice 1/2 lemon",
-          "ingredient": "Juice 1/2 lemon",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 dash benedictine",
-          "original_text": "1 dash benedictine",
-          "ingredient": "benedictine",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3/4 oz cherry brandy",
-          "original_text": "3/4 oz cherry brandy",
-          "ingredient": "cherry brandy",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 oz dry gin",
-          "original_text": "2 oz dry gin",
-          "ingredient": "dry gin",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir in a 12oz glass with cracked ice; decorate with slice of orange and sprig of mint; fill with selzer and serve with straws.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/05/29/straits-sling/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "singapore-sling-6c76098169",
-      "name": "Singapore Sling",
-      "source_url": "http://savoystomp.flannestad.com/2011/05/29/straits-sling/index.html",
-      "index_names": [
-        "Straits Sling"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 lime",
-          "original_text": "1 lime",
-          "ingredient": "lime",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 dash grenadine",
-          "original_text": "1 dash grenadine",
-          "ingredient": "grenadine",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 oz creme de cassis",
-          "original_text": "1/4 oz creme de cassis",
-          "ingredient": "creme de cassis",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 oz sloe gin",
-          "original_text": "1/2 oz sloe gin",
-          "ingredient": "sloe gin",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 oz cherry liqueur",
-          "original_text": "1/2 oz cherry liqueur",
-          "ingredient": "cherry liqueur",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 oz gin",
-          "original_text": "1 oz gin",
-          "ingredient": "gin",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/05/29/straits-sling/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "straits-sling-17162ff7aa",
-      "name": "Straits Sling",
-      "source_url": "http://savoystomp.flannestad.com/2011/05/29/straits-sling/index.html",
-      "index_names": [
-        "Straits Sling"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 teaspoonful Sugar Syrup",
-          "original_text": "1 teaspoonful Sugar Syrup",
-          "ingredient": "Sugar Syrup",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "Juice of 1/4 large Lemon or 1/2 large Lime",
-          "original_text": "Juice of 1/4 large Lemon or 1/2 large Lime",
-          "ingredient": "Juice of 1/4 large Lemon or 1/2 large Lime",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 pony Cherry Brandy (Kirsch)",
-          "original_text": "1 pony Cherry Brandy",
-          "ingredient": "Cherry Brandy",
-          "annotations": [
-            "Kirsch"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 1/2 jiggers Gin",
-          "original_text": "1 1/2 jiggers Gin",
-          "ingredient": "Gin",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 dash Angostura",
-          "original_text": "1 dash Angostura",
-          "ingredient": "Angostura",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Shake and strain into 8 oz Highball glass or use 10 oz glass and leave 1 large ice cube in the glass. Fill glass with charged water.\nUse ginger ale as directed.\nUse the specified citrus-peel garnish.",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2011/05/29/straits-sling/index.html"
@@ -38409,50 +35867,11 @@
       "recipe_type": "drink"
     },
     {
-      "id": "super-trooper-this-bee-has-flown-f0cc5bdd08",
-      "name": "Super Trooper (This Bee Has Flown)",
-      "source_url": "http://savoystomp.flannestad.com/2010/12/30/sun-lakes-cocktail-menu/index.html",
-      "index_names": [
-        "Sun Lakes Cocktail Menu"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 1/2 oz Krogstad Aquavit",
-          "original_text": "1 1/2 oz Krogstad Aquavit",
-          "ingredient": "Krogstad Aquavit",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3/4 oz Lemon Juice",
-          "original_text": "3/4 oz Lemon Juice",
-          "ingredient": "Lemon Juice",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3/4 oz Honey Syrup (1-1 mixture of Clover honey and warm water)",
-          "original_text": "3/4 oz Honey Syrup",
-          "ingredient": "Honey Syrup",
-          "annotations": [
-            "1-1 mixture of Clover honey and warm water"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Shake and strain into cocktail glass.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/12/30/sun-lakes-cocktail-menu/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "sunday-savoy-sunday-1d0a7e2ebd",
-      "name": "Sunday, Savoy Sunday",
+      "name": "Hercules #5c",
       "source_url": "http://savoystomp.flannestad.com/2012/06/24/sunday-savoy-sunday/index.html",
       "index_names": [
-        "Sunday, Savoy Sunday"
+        "Hercules #5c"
       ],
       "ingredients": [
         {
@@ -38552,7 +35971,7 @@
       "source_urls": [
         "http://savoystomp.flannestad.com/2012/06/24/sunday-savoy-sunday/index.html"
       ],
-      "recipe_type": "drink"
+      "recipe_type": "ingredient_preparation"
     },
     {
       "id": "sunrise-cocktail-f22fa68483",
@@ -38615,66 +36034,43 @@
       ],
       "ingredients": [
         {
-          "raw": "1 apricot, Quartered",
+          "raw": "1 Apricot, quartered",
           "original_text": "1 apricot, Quartered",
           "ingredient": "apricot, Quartered",
+          "annotations": ["Optional: Crushed pit"],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 teaspoon peach preserve",
+          "original_text": "1 teaspoon peach preserve",
+          "ingredient": "1 teaspoon peach preserve",
+          "annotations": [],
+          "origin": "source_formula"
+        },        
+        {
+          "raw": "Orange rind, thinly cut",
+          "original_text": "Orange rind, thinly cut",
+          "ingredient": "Orange rind, thinly cut",
           "annotations": [],
           "origin": "source_formula"
         },
         {
-          "raw": "1 apricot pit, crushed",
-          "original_text": "1 apricot pit, crushed",
-          "ingredient": "apricot pit, crushed",
-          "annotations": [],
+          "raw": "Spoonful Kirsch",
+          "original_text": "Spoonful Kirsch",
+          "ingredient": "Spoonful Kirsch",
+          "annotations": ["1/4 oz. Kirsch"],
           "origin": "source_formula"
         },
         {
-          "raw": "2 oz Germain-Robin Fine Alambic Brandy",
-          "original_text": "2 oz Germain-Robin Fine Alambic Brandy",
-          "ingredient": "Germain-Robin Fine Alambic Brandy",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 tsp. Clear Creek Kirsch",
-          "original_text": "1 tsp. Clear Creek Kirsch",
-          "ingredient": "Clear Creek Kirsch",
-          "annotations": [],
+          "raw": "1 Glass Brandy",
+          "original_text": "1 Glass Brandy",
+          "ingredient": "Brandy",
+          "annotations": ["2 oz. Brandy"],
           "origin": "source_formula"
         }
       ],
-      "preparation": "",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/07/03/sunset-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sunset-cocktail-e41c51f807",
-      "name": "Sunset Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/07/03/sunset-cocktail/index.html",
-      "index_names": [
-        "Sunset Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "2 oz Noilly Prat Dry",
-          "original_text": "2 oz Noilly Prat Dry",
-          "ingredient": "Noilly Prat Dry",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3 oz Right Gin*",
-          "original_text": "3 oz Right Gin",
-          "ingredient": "Right Gin",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
-      "yield_text": null,
+      "preparation": "Soak the fruit in the brandy for two hours. Then transfer the mixture into a shaker and add half a glass of White Wine, a glass and half of Gin, and a glass of French Vermouth. add plenty of ice.",
+      "yield_text": "(6 People)",
       "source_urls": [
         "http://savoystomp.flannestad.com/2010/07/03/sunset-cocktail/index.html"
       ],
@@ -39107,73 +36503,6 @@
         }
       ],
       "preparation": "Shake well and strain into cocktail glass.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/08/05/tantalus-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "the-tantris-sidecar-adce8c2383",
-      "name": "Tantris Sidecar, The",
-      "source_url": "http://savoystomp.flannestad.com/2010/08/05/tantalus-cocktail/index.html",
-      "index_names": [
-        "Tantalus Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 ounce V.S. Cognac . (e.g. Hennessey or Courvoisier)",
-          "original_text": "1 ounce V.S. Cognac",
-          "ingredient": "V.S. Cognac",
-          "annotations": [
-            "e.g. Hennessey or Courvoisier"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 ounce Busnel Calvados.",
-          "original_text": "1/2 ounce Busnel Calvados",
-          "ingredient": "Busnel Calvados",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 ounce Cointreau.",
-          "original_text": "1/2 ounce Cointreau",
-          "ingredient": "Cointreau",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 ounce fresh lemon juice.",
-          "original_text": "1/2 ounce fresh lemon juice",
-          "ingredient": "fresh lemon juice",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 ounce simple syrup.",
-          "original_text": "1/2 ounce simple syrup",
-          "ingredient": "simple syrup",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 ounce green Chartreuse.",
-          "original_text": "1/4 ounce green Chartreuse",
-          "ingredient": "green Chartreuse",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 ounce pineapple juice.",
-          "original_text": "1/4 ounce pineapple juice",
-          "ingredient": "pineapple juice",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2010/08/05/tantalus-cocktail/index.html"
@@ -39697,16 +37026,16 @@
       ],
       "ingredients": [
         {
-          "raw": "2/3 Burrough’s Plymouth Gin. (3/4 oz Plymouth Gin, 3/4 oz Bols Genever)",
-          "original_text": "2/3 Burrough’s Plymouth Gin",
-          "ingredient": "Burrough’s Plymouth Gin",
+          "raw": "2/3 Plymouth Gin.",
+          "original_text": "2/3 Plymouth Gin",
+          "ingredient": "Plymouth Gin",
           "annotations": [
-            "3/4 oz Plymouth Gin, 3/4 oz Bols Genever"
+            "3/4 oz Plymouth Gin"
           ],
           "origin": "source_formula"
         },
         {
-          "raw": "1/3 French Vermouth. (3/4 oz Dolin Dry Vermouth)",
+          "raw": "1/3 French Vermouth",
           "original_text": "1/3 French Vermouth",
           "ingredient": "French Vermouth",
           "annotations": [
@@ -39715,60 +37044,16 @@
           "origin": "source_formula"
         },
         {
-          "raw": "4 Dashes of Absinthe. (1 tsp Greenway Distiller’s Absinthe Superior)",
+          "raw": "4 Dashes of Absinthe.",
           "original_text": "4 Dashes of Absinthe",
           "ingredient": "Absinthe",
           "annotations": [
-            "1 tsp Greenway Distiller’s Absinthe Superior"
+            "1 tsp Absinthe"
           ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3 dashes of Curacao or Maraschino",
-          "original_text": "3 dashes of Curacao or Maraschino",
-          "ingredient": "Curacao or Maraschino",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 gill of Old Tom Gin",
-          "original_text": "1/4 gill of Old Tom Gin",
-          "ingredient": "Old Tom Gin",
-          "annotations": [],
           "origin": "source_formula"
         }
       ],
       "preparation": "Shake well and strain into old-fashioned whisky glass.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/08/11/third-degree-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "third-degree-cocktail-8555816724",
-      "name": "Third Degree Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/08/11/third-degree-cocktail/index.html",
-      "index_names": [
-        "Third Degree Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "2 dashes of Angostura Bitters",
-          "original_text": "2 dashes of Angostura Bitters",
-          "ingredient": "Angostura Bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 gill of Plymouth Gin",
-          "original_text": "1/4 gill of Plymouth Gin",
-          "ingredient": "Plymouth Gin",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2010/08/11/third-degree-cocktail/index.html"
@@ -40155,57 +37440,6 @@
       ],
       "preparation": "Shake thoroughly and serve.",
       "yield_text": "(6 People)",
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/08/29/thunderclap-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "thunderclap-cocktail-author-s-sweetened-version-48a53d6961",
-      "name": "Thunderclap Cocktail (Author's Sweetened Version)",
-      "source_url": "http://savoystomp.flannestad.com/2010/08/29/thunderclap-cocktail/index.html",
-      "index_names": [
-        "Thunderclap Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "3/4 oz Marolo Grappa Moscato",
-          "original_text": "3/4 oz Marolo Grappa Moscato",
-          "ingredient": "Marolo Grappa Moscato",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3/4 oz Bols Genever",
-          "original_text": "3/4 oz Bols Genever",
-          "ingredient": "Bols Genever",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3/4 oz DD White Whiskey",
-          "original_text": "3/4 oz DD White Whiskey",
-          "ingredient": "DD White Whiskey",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 teaspoon Small Hand Foods Gum Syrup",
-          "original_text": "1/2 teaspoon Small Hand Foods Gum Syrup",
-          "ingredient": "Small Hand Foods Gum Syrup",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 dash cardamom-heavy old-fashioned bitters",
-          "original_text": "1 dash cardamom-heavy old-fashioned bitters",
-          "ingredient": "cardamom-heavy old-fashioned bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Mix the spirits with gum syrup and bitters.",
-      "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2010/08/29/thunderclap-cocktail/index.html"
       ],
@@ -41472,50 +38706,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "valencia-cocktail-no-2-9a365b8275",
-      "name": "Valencia Cocktail (No. 2)",
-      "source_url": "http://savoystomp.flannestad.com/2010/10/24/valencia-cocktail-no-2/index.html",
-      "index_names": [
-        "Valencia Cocktail (No. 2)"
-      ],
-      "ingredients": [
-        {
-          "raw": "4 dashes Angostura Orange Bitters",
-          "original_text": "4 dashes Angostura Orange Bitters",
-          "ingredient": "Angostura Orange Bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3/4 oz Orange Juice",
-          "original_text": "3/4 oz Orange Juice",
-          "ingredient": "Orange Juice",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3/4 oz Brizard Apry",
-          "original_text": "3/4 oz Brizard Apry",
-          "ingredient": "Brizard Apry",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3/4 oz Chateau Pellehaut Armagnac",
-          "original_text": "3/4 oz Chateau Pellehaut Armagnac",
-          "ingredient": "Chateau Pellehaut Armagnac",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/10/24/valencia-cocktail-no-2/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "van-dusen-cocktail-741db7659e",
       "name": "Van Dusen Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2010/10/28/van-dusen-cocktail/index.html",
@@ -41756,49 +38946,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "victor-cocktail-021a293a9e",
-      "name": "Victor Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/11/13/victor-cocktail-2/index.html",
-      "index_names": [
-        "Victor Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1/2 Italian Vermouth. (1 oz Carpano Antica)",
-          "original_text": "1/2 Italian Vermouth",
-          "ingredient": "Italian Vermouth",
-          "annotations": [
-            "1 oz Carpano Antica"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 Dry Gin. (1/2 oz Tanqueray Gin*)",
-          "original_text": "1/4 Dry Gin",
-          "ingredient": "Dry Gin",
-          "annotations": [
-            "1/2 oz Tanqueray Gin*"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 Brandy. (1/2 oz Pellehaut Armagnac)",
-          "original_text": "1/4 Brandy",
-          "ingredient": "Brandy",
-          "annotations": [
-            "1/2 oz Pellehaut Armagnac"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Shake or stir the ingredients (both methods appear in the preparation summary).\nStrain before serving.\nServe in a cocktail glass.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/11/13/victor-cocktail-2/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "victor-cocktail-363f6abcb8",
       "name": "Victor Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2010/11/07/victor-cocktail/index.html",
@@ -41807,7 +38954,7 @@
       ],
       "ingredients": [
         {
-          "raw": "1/4 Brandy (1/2 oz Pellehaut Armagnac)",
+          "raw": "1/4 Brandy",
           "original_text": "1/4 Brandy",
           "ingredient": "Brandy",
           "annotations": [
@@ -41816,14 +38963,14 @@
           "origin": "source_formula"
         },
         {
-          "raw": "1/2 Italian Vermouth. (1 oz Carpano Antica",
-          "original_text": "1/2 Italian Vermouth. (1 oz Carpano Antica",
-          "ingredient": "Italian Vermouth. (1 oz Carpano Antica",
+          "raw": "1/2 Italian Vermouth.",
+          "original_text": "1/2 Italian Vermouth.",
+          "ingredient": "Italian Vermouth.",
           "annotations": [],
           "origin": "source_formula"
         },
         {
-          "raw": "1/4 Dry Gin. (1/2 oz Bols Genever)",
+          "raw": "1/4 Dry Gin.",
           "original_text": "1/4 Dry Gin",
           "ingredient": "Dry Gin",
           "annotations": [
@@ -43258,58 +40405,14 @@
           "origin": "source_formula"
         },
         {
-          "raw": "1/4 Brandy.",
-          "original_text": "1/4 Brandy",
+          "raw": "1/2 Brandy.",
+          "original_text": "1/2 Brandy",
           "ingredient": "Brandy",
           "annotations": [],
           "origin": "source_formula"
         }
       ],
       "preparation": "Shake well and strain into cocktail glass.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/12/29/whip-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "whip-cocktail-cb84f449b4",
-      "name": "Whip Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/12/29/whip-cocktail/index.html",
-      "index_names": [
-        "Whip Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1/2 oz Jade PF 1901 Absinthe",
-          "original_text": "1/2 oz Jade PF 1901 Absinthe",
-          "ingredient": "Jade PF 1901 Absinthe",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 oz Noilly Prat Dry Vermouth",
-          "original_text": "1/2 oz Noilly Prat Dry Vermouth",
-          "ingredient": "Noilly Prat Dry Vermouth",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 oz Clement Creole Shrubb Orange Liqueur",
-          "original_text": "1/2 oz Clement Creole Shrubb Orange Liqueur",
-          "ingredient": "Clement Creole Shrubb Orange Liqueur",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 oz Osocalis Rare Alambic Brandy",
-          "original_text": "1/2 oz Osocalis Rare Alambic Brandy",
-          "ingredient": "Osocalis Rare Alambic Brandy",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Shake well with ice and strain into a cocktail glass.",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2010/12/29/whip-cocktail/index.html"
@@ -43433,117 +40536,6 @@
         }
       ],
       "preparation": "Use small bar glass.\n\nFill glass 1/3 full of shaved ice.\n\nShake thoroughly, strain into a large cocktail glass, and fill up with Apollinaris or Seltzer Water.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/10/24/whisky-daisy/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "whiskey-daisy-74ff016586",
-      "name": "Whiskey Daisy",
-      "source_url": "http://savoystomp.flannestad.com/2011/10/24/whisky-daisy/index.html",
-      "index_names": [
-        "Whisky Daisy"
-      ],
-      "ingredients": [
-        {
-          "raw": "1/2 table-spoonful of sugar;",
-          "original_text": "1/2 table-spoonful of sugar",
-          "ingredient": "table-spoonful of sugar",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 or 3 dashes of lemon juice;",
-          "original_text": "2 or 3 dashes of lemon juice",
-          "ingredient": "or 3 dashes of lemon juice",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 dash of lime juice;",
-          "original_text": "1 dash of lime juice",
-          "ingredient": "lime juice",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 squirt of syphon, vichy, or selters; dissolve with the lemon and lime juice;",
-          "original_text": "1 squirt of syphon, vichy, or selters; dissolve with the lemon and lime juice",
-          "ingredient": "squirt of syphon, vichy, or selters; dissolve with the lemon and lime juice",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "3/4 of the glass filled with fine shaved ice;",
-          "original_text": "3/4 of the glass filled with fine shaved ice",
-          "ingredient": "of the glass filled with fine shaved ice",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 wine-glass of good whiskey;",
-          "original_text": "1 wine-glass of good whiskey",
-          "ingredient": "good whiskey",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 pony-glass chartreuse . (yellow)",
-          "original_text": "1/2 pony-glass chartreuse",
-          "ingredient": "-glass chartreuse",
-          "annotations": [
-            "yellow"
-          ],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Fill the glass with shaved ice;\n\nStir up well with a spoon; then take a fancy glass, have it dressed with fruits in season, and strain the mixture into it and serve.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/10/24/whisky-daisy/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "whiskey-daisy-3f2f190854",
-      "name": "Whiskey Daisy",
-      "source_url": "http://savoystomp.flannestad.com/2011/10/24/whisky-daisy/index.html",
-      "index_names": [
-        "Whisky Daisy"
-      ],
-      "ingredients": [
-        {
-          "raw": "Three dashes gum syrup.",
-          "original_text": "Three dashes gum syrup",
-          "ingredient": "Three dashes gum syrup",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "Two dashes orgeat syrup.",
-          "original_text": "Two dashes orgeat syrup",
-          "ingredient": "Two dashes orgeat syrup",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "The juice of half a small lemon.",
-          "original_text": "The juice of half a small lemon",
-          "ingredient": "The juice of half a small lemon",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "One wineglass of Bourbon or rye whiskey.",
-          "original_text": "One wineglass of Bourbon or rye whiskey",
-          "ingredient": "One wineglass of Bourbon or rye whiskey",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Use small bar glass.\n\nFill glass one-third full of shaved ice.\n\nShake thoroughly, strain into a large cocktail glass, and fill up with Apollinaris or selzer water.",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2011/10/24/whisky-daisy/index.html"
@@ -43892,45 +40884,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "white-lady-bf481c499e",
-      "name": "White Lady",
-      "source_url": "http://savoystomp.flannestad.com/2011/01/14/white-lady-cocktail/index.html",
-      "index_names": [
-        "White Lady Cocktail",
-        "Virgin Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1/6 Brandy",
-          "original_text": "1/6 Brandy",
-          "ingredient": "Brandy",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/6 Creme de Menthe",
-          "original_text": "1/6 Creme de Menthe",
-          "ingredient": "Creme de Menthe",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2/3 Cointreau",
-          "original_text": "2/3 Cointreau",
-          "ingredient": "Cointreau",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Shake well and strain.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/01/14/white-lady-cocktail/index.html",
-        "http://savoystomp.flannestad.com/2010/11/15/virgin-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "white-lily-cocktail-91a31bd7ee",
       "name": "White Lily Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2011/01/16/white-lily-cocktail/index.html",
@@ -44216,58 +41169,7 @@
           "origin": "source_formula"
         }
       ],
-      "preparation": "Shake well and strain into cocktail glass.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/01/24/whizz-doodle-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "whizz-doodle-re-make-re-model-9ec90307f5",
-      "name": "Whizz-Doodle Re-Make/Re-Model",
-      "source_url": "http://savoystomp.flannestad.com/2011/01/24/whizz-doodle-cocktail/index.html",
-      "index_names": [
-        "Whizz-Doodle Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 oz Macallan Cask Strength Scotch;",
-          "original_text": "1 oz Macallan Cask Strength Scotch",
-          "ingredient": "Macallan Cask Strength Scotch",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 oz Vodka Which Shall Not Be Named;",
-          "original_text": "1 oz Vodka Which Shall Not Be Named",
-          "ingredient": "Vodka Which Shall Not Be Named",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Barspoon JC Snyder Wild Buckwheat Honey*;",
-          "original_text": "1 Barspoon JC Snyder Wild Buckwheat Honey*",
-          "ingredient": "JC Snyder Wild Buckwheat Honey*",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "dash Bittermens Mole Bitters;",
-          "original_text": "dash Bittermens Mole Bitters",
-          "ingredient": "dash Bittermens Mole Bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 oz Cream;",
-          "original_text": "1/2 oz Cream",
-          "ingredient": "Cream",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
+      "preparation": "Shake well and strain into cocktail glass.\n\nNOTE: This is the same as the Barbary Coast Cocktail.",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2011/01/24/whizz-doodle-cocktail/index.html"
@@ -44298,73 +41200,6 @@
         }
       ],
       "preparation": "Shake well. Strain into medium size glass, and fill glass with cream.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/01/28/widows-dream-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "widows-dream-cocktail-7ae2487edc",
-      "name": "Widow’s Dream Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2011/01/28/widows-dream-cocktail/index.html",
-      "index_names": [
-        "Widow's Dream Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 Drink Benedictine",
-          "original_text": "1 Drink Benedictine",
-          "ingredient": "Drink Benedictine",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 cold fresh Egg",
-          "original_text": "1 cold fresh Egg",
-          "ingredient": "cold fresh Egg",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Fill up with Cream\n\nUse a Cocktail Glass.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2011/01/28/widows-dream-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "widows-dream-cocktail-b62c1423bc",
-      "name": "Widow’s Dream Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2011/01/28/widows-dream-cocktail/index.html",
-      "index_names": [
-        "Widow's Dream Cocktail"
-      ],
-      "ingredients": [
-        {
-          "raw": "1 1/2 oz Benedictine",
-          "original_text": "1 1/2 oz Benedictine",
-          "ingredient": "Benedictine",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 Egg Yolk",
-          "original_text": "1 Egg Yolk",
-          "ingredient": "Egg Yolk",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 oz Sweet Cream, softly whipped",
-          "original_text": "1 oz Sweet Cream, softly whipped",
-          "ingredient": "Sweet Cream, softly whipped",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2011/01/28/widows-dream-cocktail/index.html"
@@ -45521,6 +42356,6 @@
         "http://savoystomp.flannestad.com/2011/04/05/zed-cocktail/index.html"
       ],
       "recipe_type": "drink"
-    },
+    }
   ]
 }
