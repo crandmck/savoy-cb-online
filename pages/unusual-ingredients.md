@@ -2,7 +2,7 @@
 
 Some of the recipes have ingredients that are no longer available (or known), have changed over time, or are difficult to find. While cocktail enthusiasts have resurrected some of these (such as Swedish Punch), others are not available in general. To reconstruct such a drink, you have to make the ingredient yourself following the **Ingredient Preparations** recipes.  A prominent example is "Hercules".
 
----
+<hr center width="50%">
 
 **Abricotine** – An apricot-based brandy or liqueur traditionally produced in Switzerland and France.  It’s similar to other fruit brandies, like Kirsch or Eau-de-Vie, but with a distinct apricot profile.
 
@@ -18,7 +18,7 @@ Some of the recipes have ingredients that are no longer available (or known), ha
 
 **Castor Sugar** – Finely ground sugar with a texture somewhere between granulated sugar and confectioners’ sugar.
 
-**Charbreaux** – A mysterious ingredient in the Cubano cocktail.  Not much is known! 
+**Charbreaux** – A mysterious ingredient in the Cubano cocktail.  Not much is known!
 
 **Crème de Cassis** - A sweet, dark red liqueur made from blackcurrants, originating in France. 
 
@@ -28,7 +28,7 @@ Some of the recipes have ingredients that are no longer available (or known), ha
 
 **East India Punch** - A historical style of punch from the colonial era made with rum or brandy, citrus juices (such as lime or lemon), sugar, tea, and spices like cinnamon, clove, and nutmeg. 
 
-**Eau de Vie de Danzig (Goldwasser) - A traditional herbal liqueur from Gdańsk (Danzig), Poland. It is characterized by its aromatic blend of spices and herbs, like cardamom, cloves, and cinnamon, and is famously infused with real gold flakes.
+**Eau de Vie de Danzig (Goldwasser)** - A traditional herbal liqueur from Gdańsk (Danzig), Poland. It is characterized by its aromatic blend of spices and herbs, like cardamom, cloves, and cinnamon, and is famously infused with real gold flakes.
 
 **Forbidden Fruit Liqueur** – A historic grapefruit-flavored liqueur first crafted in the late 1800s by Charles Jacquin et Cie, with grapefruit or pomelo, grape brandy, and honey.  A  modern version by Lee Spirits Company is available today.
 
@@ -38,9 +38,9 @@ Some of the recipes have ingredients that are no longer available (or known), ha
 
 **Hercules** – A now-defunct brand of red wine-based aperitif infused with yerba maté and other herbs.  Its exact original flavor remains elusive due to a lack of available samples. No commercial reproductions exist, but see **Ingredient Preparations** for several recipes to reconstruct it.
 
-**Kola Tonic – A non-alcoholic syrup known for its unique, sweet, and slightly bitter taste derived from kola nut extracts. Originating in South Africa, it adds a distinctive earthy, herbal flavor with notes of vanilla and caramel.  
+**Kola Tonic** – A non-alcoholic syrup known for its unique, sweet, and slightly bitter taste derived from kola nut extracts. Originating in South Africa, it adds a distinctive earthy, herbal flavor with notes of vanilla and caramel.  
 
-**Kümmel** - A sweet, colorless liqueur flavored primarily with caraway seed, along with other spices like cumin and fennel. Originating in the Baltic region (especially Latvia), it has a distinctive savory, herbal taste, often likened to rye bread.
+**Kümmel** - A sweet, colorless liqueur flavored with caraway seed, and other spices like cumin and fennel. Originating in the Baltic region (especially Latvia), it has a distinctive savory, herbal taste, often likened to rye bread.
 
 **Oxygénée Cusenier** - A historic absinthe from Cusenier, a French spirits company. Known for its high quality, it included added oxygen to enhance smoothness and reduce bitterness. Originally created in the late 19th century, the brand was halted when France banned absinthe in 1915. Cusenier briefly produced a re-edition starting around 1999, with production ceasing again around 2008.  Substitute: Any high-quality Absinthe.
 
@@ -50,12 +50,12 @@ Some of the recipes have ingredients that are no longer available (or known), ha
 
 **Pricota** – An apricot-flavored brandy liqueur originally produced by Humphrey Taylor Co. in England; it’s now unavailable.  Substitutes include  apricot-flavored brandy, apricot liqueurs, or even peach liqueurs, which provide a comparable fruity sweetness.
 
-**Quinquina** – A type of French aperitif wine that is aromatized and fortified with quinine, extracted from the bark of the cinchona tree. The addition of quinine gives it a distinctive, slightly bitter taste, balanced by the wine’s natural sweetness and other herbal and citrus flavors. Popular varieties  include Dubonnet and Lillet.
+**Quinquina** – A type of French aromatized wine that is fortified with quinine, extracted from the bark of the cinchona tree, giving it a distinctive, slightly bitter taste, balanced by the wine’s natural sweetness and other herbal and citrus flavors. Popular varieties  include Dubonnet and Lillet.
 
-**Secrestat Bitter** – A classic French bitters made from a blend of herbs, roots, and botanicals, offering a complex, aromatic flavor profile. Known for its balanced bitterness and subtle sweetness, it’s often compared to other European bitters like Campari or Suze. 
+**Secrestat Bitter** – A classic French bitters made from a blend of herbs, roots, and botanicals, offering a complex, aromatic flavor profile. Often compared to other European bitters like Campari or Suze.
 
-**Sirop-de-Citron** – A sweet, lemon-flavored syrup made from fresh lemon juice, sugar, and water that is popular in French cuisine. 
+**Sirop-de-Citron** – A sweet, lemon-flavored syrup made from fresh lemon juice, sugar, and water that is popular in French cuisine.
 
-**Swedish Punch (Punsch)** – A traditional liqueur from Sweden, made by blending Batavia Arrack (a spirit distilled from sugarcane or rice) with sugar, water, and spices.  The drink has a distinct sweet and slightly spiced flavor. It can be found under several brand names, including Carlshamns Flagpunsch Original, Cederlunds Torr Caloric Punsch, Facile XO Swedish Punsch and Kronan Swedish Punsch Liqueur.
+**Swedish Punch (Punsch)** – A traditional liqueur from Sweden, made by blending Batavia Arrack (a spirit distilled from sugarcane or rice) with sugar, water, and spices.  It has a distinct sweet and slightly spiced flavor. Can be found under several brand names, including Carlshamns Flagpunsch Original, Cederlunds Torr Caloric Punsch, Facile XO Swedish Punsch and Kronan Swedish Punsch Liqueur.
 
 **Syphon** – (or siphon) - A soda siphon or seltzer bottle, a device used to carbonate water and create soda water. It operates by releasing pressurized carbon dioxide into water to produce sparkling water, which is a common ingredient in many cocktails.

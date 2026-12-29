@@ -10,9 +10,6 @@
       "id": "raspberry-syrup-320821bf20",
       "name": "Raspberry Syrup",
       "source_url": "http://savoystomp.flannestad.com/2011/06/20/albemarle-fizz/index.html",
-      "index_names": [
-        "Albemarle Fizz"
-      ],
       "ingredients": [
         {
           "raw": "1/2 cup Water",
@@ -53,12 +50,8 @@
     },
     {
       "id": "homemade-grenadine-0baab8bc8c",
-      "name": "Homemade Grenadine",
+      "name": "Grenadine",
       "source_url": "http://savoystomp.flannestad.com/2007/12/14/american-beauty/index.html",
-      "index_names": [
-        "American Beauty",
-        "Apple Jack (Special) Cocktail"
-      ],
       "ingredients": [
         {
           "raw": "*1 Cup Pomegranate Juice (Knudsen Just Pomegranate)",
@@ -103,9 +96,6 @@
       "id": "hercules-5-977eed8d26",
       "name": "Hercules #5",
       "source_url": "http://savoystomp.flannestad.com/2009/11/22/hercules-no-5/index.html",
-      "index_names": [
-        "Hercules No. 5"
-      ],
       "ingredients": [
         {
           "raw": "1 Stick Cassia Cinnamon, crushed",
@@ -210,9 +200,6 @@
       "id": "hercules-2-bbbf728909",
       "name": "Hercules #2",
       "source_url": "http://savoystomp.flannestad.com/2009/05/17/hercules-recipes/index.html",
-      "index_names": [
-        "Hercules Recipes"
-      ],
       "ingredients": [
         {
           "raw": "1 bottle Navarro Chardonnay",
@@ -275,9 +262,6 @@
       "id": "hercules-2-5b18354eed",
       "name": "Hercules #2",
       "source_url": "http://savoystomp.flannestad.com/2009/05/17/hercules-recipes/index.html",
-      "index_names": [
-        "Hercules Recipes"
-      ],
       "ingredients": [
         {
           "raw": "1 stick Ceylon Cinnamon",
@@ -319,9 +303,6 @@
       "id": "hercules-3-cc215e7298",
       "name": "Hercules #3",
       "source_url": "http://savoystomp.flannestad.com/2009/05/17/hercules-recipes/index.html",
-      "index_names": [
-        "Hercules Recipes"
-      ],
       "ingredients": [
         {
           "raw": "1 Stick Cassia Cinnamon, crushed",
@@ -419,9 +400,6 @@
       "id": "tiny-orchard-syrup-846431fc77",
       "name": "Tiny Orchard Syrup",
       "source_url": "http://savoystomp.flannestad.com/2010/03/12/piggerac/index.html",
-      "index_names": [
-        "Piggerac"
-      ],
       "ingredients": [
         {
           "raw": "1 cup Apple Cider",
@@ -463,9 +441,6 @@
       "id": "prune-syrup-f7d18a18db",
       "name": "Prune Syrup",
       "source_url": "http://savoystomp.flannestad.com/2009/10/03/pruneaux-cocktail/index.html",
-      "index_names": [
-        "Pruneaux Cocktail"
-      ],
       "ingredients": [
         {
           "raw": "1 lb prunes",
@@ -521,9 +496,6 @@
       "id": "hercules-4-29115a71ee",
       "name": "Hercules #4",
       "source_url": "http://savoystomp.flannestad.com/2009/10/21/ramon-newton-cocktail/index.html",
-      "index_names": [
-        "Ramon Newton Cocktail"
-      ],
       "ingredients": [
         {
           "raw": "1 Stick Cassia Cinnamon, crushed",
@@ -614,9 +586,6 @@
       "id": "hercules-5d-c786ed319b",
       "name": "Hercules #5d",
       "source_url": "http://savoystomp.flannestad.com/2012/12/30/savoy-sunday-dec-2012/index.html",
-      "index_names": [
-        "Savoy Sunday, Dec 2012"
-      ],
       "ingredients": [
         {
           "raw": "1 Stick Cassia Cinnamon, crushed",
@@ -712,11 +681,8 @@
     },
     {
       "id": "orgeat-on-a-small-scale-3268868463",
-      "name": "Orgeat On a Small Scale",
+      "name": "Orgeat",
       "source_url": "http://savoystomp.flannestad.com/2010/12/22/small-ish-orgeat-recipe/index.html",
-      "index_names": [
-        "Small-ish Orgeat Recipe"
-      ],
       "ingredients": [
         {
           "raw": "16 ounces Water",
@@ -776,9 +742,6 @@
       "id": "sunday-savoy-sunday-1d0a7e2ebd",
       "name": "Hercules #5c",
       "source_url": "http://savoystomp.flannestad.com/2012/06/24/sunday-savoy-sunday/index.html",
-      "index_names": [
-        "Hercules #5c"
-      ],
       "ingredients": [
         {
           "raw": "1 Stick Cassia Cinnamon, crushed",
@@ -883,9 +846,6 @@
       "id": "hercules-5a-583f53ed54",
       "name": "Hercules #5a",
       "source_url": "http://savoystomp.flannestad.com/2010/11/25/warden-cocktail/index.html",
-      "index_names": [
-        "Warden Cocktail"
-      ],
       "ingredients": [
         {
           "raw": "1 Stick Cassia Cinnamon, crushed",

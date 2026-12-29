@@ -38,7 +38,7 @@
     return recipes.map(recipe => ({
       recipe,
       initial: normalize(recipe.name).charAt(0),
-      name: normalize([recipe.name, ...(Array.isArray(recipe.index_names) ? recipe.index_names : [])].join(" ")),
+      name: normalize(recipe.name),
       ingredients: normalize(recipe.ingredients.map(item =>
         [item.ingredient, item.original_text, item.raw, ...(item.annotations || [])].filter(Boolean).join(" ")).join(" ")),
     }));

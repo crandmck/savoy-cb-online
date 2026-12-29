@@ -105,16 +105,16 @@ test("preparation requires one text string and allows explicitly missing directi
     assert.equal(validateCollection(collection), collection);
   }
 });
-test("alphabet filters match only actual name initials, not contained text or aliases", () => {
+test("alphabet filters match only actual name initials, not contained text", () => {
   const fixtures = buildIndex([
-    { ...data.recipes[0], id: "initial-a", name: "Apricot Cocktail", index_names: [] },
-    { ...data.recipes[0], id: "contains-a", name: "The Apricot Cocktail", index_names: [] },
-    { ...data.recipes[0], id: "alias-a", name: "Berry Cocktail", index_names: ["Apricot alias"] },
-    { ...data.recipes[0], id: "accent-e", name: "  \u00c9clair Cocktail", index_names: [] },
+    { ...data.recipes[0], id: "initial-a", name: "Apricot Cocktail" },
+    { ...data.recipes[0], id: "contains-a", name: "The Apricot Cocktail" },
+    { ...data.recipes[0], id: "initial-b", name: "Berry Cocktail" },
+    { ...data.recipes[0], id: "accent-e", name: "  \u00c9clair Cocktail" },
   ]);
   assert.deepEqual(search(fixtures, { letter: "A" }).map(recipe => recipe.id), ["initial-a"]);
   assert.deepEqual(search(fixtures, { letter: "e" }).map(recipe => recipe.id), ["accent-e"]);
-  assert.deepEqual(search(fixtures, { letter: "B" }).map(recipe => recipe.id), ["alias-a"]);
+  assert.deepEqual(search(fixtures, { letter: "B" }).map(recipe => recipe.id), ["initial-b"]);
   assert.deepEqual(search(fixtures, { letter: "Z" }), []);
   assert.equal(search(fixtures, { letter: "" }).length, fixtures.length);
 });

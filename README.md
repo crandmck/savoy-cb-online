@@ -2,12 +2,7 @@
 
 This site was inspired by the defunct [Savoy Stomp](http://savoystomp.flannestad.com/index.html) blog by Erik Ellestad, in which he attempted to create and drink all the recipes in the seminal Savoy Cocktail Book.
 
-It's intended to be a more user-friendly version than the book, and is implemented as a  client-only HTML, CSS and JavaScript recipe explorer using `recipes.json` and `ingredients.json` data files. It does not require any build, framework, package installation, API, or backend.
-
-References:
-
-- [The Savoy Cocktail Book facimile edition online](https://euvs-vintage-cocktail-books.cld.bz/1930-The-Savoy-Cocktail-Book)
-- [The 1930 Savoy Cocktail Book Database](https://savoycocktaildatabase.com/) - A similar project
+It's intended to be a more user-friendly version than the book, and is implemented as a  client-only HTML, CSS and JavaScript recipe explorer using `recipes.json` and `ingredients.json` data files. It does not require any  framework, package installation, API, or backend.
 
 ## Open it
 
@@ -33,7 +28,9 @@ You can also deploy the folder unchanged to any static website host.
 
 The About, Unusual Ingredients, and Measurements pages are authored in
 `pages/*.md`; their generated HTML files are kept beside `index.html` for
-ordinary static hosting. To regenerate them after editing the Markdown, run this command (requires Pandoc):
+ordinary static hosting. 
+
+To regenerate them after editing the Markdown, run this command (requires Pandoc):
 
 ```
 python3 pages/build.py
@@ -70,14 +67,7 @@ python3 pages/build.py
   source links. **Escape** closes the dialog.
 - **Show more recipes** loads another 24 records without another network request.
 
-## Read before mixing
-
-The supplied collection includes adaptations and ingredient preparations, not
-only verified original Savoy Cocktail Book recipes. It does not claim exhaustive
-extraction. The app preserves the remaining source content; it does not invent
-missing instructions or convert measures.
-Fractions without units are proportions, not ounces. Parenthetical measures
-may describe a different serving size or ingredient ratio.
+## Notes
 
 Each recipe has one `preparation` text string, displayed in a single
 **Preparation** section with its paragraph breaks preserved. It combines the
@@ -85,14 +75,6 @@ earlier summary and source directions without repeating covered steps.
 Distinct methods and source/summary conflicts are identified within the text.
 An empty string means no directions are available; the app displays an explicit
 incomplete-recipe message rather than inventing instructions.
-
-Historical recipes are not modern safety-vetted instructions. Some involve raw
-eggs, unusual botanicals or obsolete methods. Review the original sources and
-warnings before preparing or publishing recipes.
-
-Source content is rendered as text, not HTML. External source links accept only
-HTTP/HTTPS and open in a separate tab. There are no external scripts, fonts,
-analytics or image requests. Only original-source links leave the app.
 
 ## Checks
 
@@ -104,9 +86,7 @@ node --test search.test.cjs ingredients.test.cjs
 
 Tests use the actual adjacent dataset and check name/ingredient combinations,
 multiple ingredients, accents, numbered variants, sorting, reset semantics,
-alphabet initials, type filtering, preparation-string validation, and malformed input. No test
-dependencies are required. Ingredient checks cover dynamic category order/labels,
-empty groups, invalid configuration and duplicate search values.
+alphabet initials, type filtering, preparation-string validation, and malformed input. No test dependencies are required. Ingredient checks cover dynamic category order/labels, empty groups, invalid configuration and duplicate search values.
 
 The app reads the JSON files without modifying them.
 
