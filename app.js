@@ -238,7 +238,7 @@
   function ingredientStatus(message, retry = false, busy = false) {
     $("ingredient-status").textContent = message;
     $("ingredient-status").hidden = !message;
-    $("ingredient-retry").hidden = !retry;
+    // $("ingredient-retry").hidden = !retry;
     $("ingredient-chips").setAttribute("aria-busy", String(busy));
   }
   function acceptIngredients(data) {
@@ -306,8 +306,8 @@
     selectedIngredients = ingredientTerms((terms.includes(ingredient) ? terms.filter(term => term !== ingredient) : [...terms, ingredient]).join(", "));
     update();
   });
-  $("ingredient-retry").addEventListener("click", loadIngredients);
-  $("ingredient-file-input").addEventListener("change", async event => {
+  // $("ingredient-retry").addEventListener("click", loadIngredients);
+  /* $("ingredient-file-input").addEventListener("change", async event => {
     const file = event.target.files[0];
     if (!file) return;
     const version = ++ingredientLoadVersion;
@@ -320,7 +320,7 @@
     } finally {
       event.target.value = "";
     }
-  });
+  }); */
   $("show-more").addEventListener("click", () => { shown += pageSize; renderCards(); });
   $("about-button").addEventListener("click", () => { populateAbout(); $("about-dialog").showModal(); });
   $("close-recipe").addEventListener("click", () => $("recipe-dialog").close());

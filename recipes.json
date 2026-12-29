@@ -28654,40 +28654,6 @@
       "recipe_type": "drink"
     },
     {
-      "id": "scarlet-ibis-fix-2753926953",
-      "name": "Scarlet Ibis Fix",
-      "source_url": "http://savoystomp.flannestad.com/2012/02/06/santa-cruz-rum-fix/index.html",
-      "ingredients": [
-        {
-          "raw": "Juice 1/2 Lemon",
-          "original_text": "Juice 1/2 Lemon",
-          "ingredient": "Juice 1/2 Lemon",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 1/2 oz Scarlet Ibis Rum",
-          "original_text": "1 1/2 oz Scarlet Ibis Rum",
-          "ingredient": "Scarlet Ibis Rum",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 oz St Elizabeth’s Allspice Dram",
-          "original_text": "1/4 oz St Elizabeth’s Allspice Dram",
-          "ingredient": "St Elizabeth’s Allspice Dram",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2012/02/06/santa-cruz-rum-fix/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
       "id": "santiago-cocktail-8afba75f43",
       "name": "Santiago Cocktail",
       "source_url": "http://savoystomp.flannestad.com/2009/12/20/santiago-cocktail/index.html",
@@ -33025,53 +32991,6 @@
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2010/07/20/swazi-freeze-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "sweet-patootie-cocktail-14e5db1d4e",
-      "name": "Sweet Patootie Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2010/07/22/sweet-patootie-cocktail/index.html",
-      "ingredients": [
-        {
-          "raw": "1/4 Orange Juice. (1/2 oz Orange Juice)",
-          "original_text": "1/4 Orange Juice",
-          "ingredient": "Orange Juice",
-          "annotations": [
-            "1/2 oz Orange Juice"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/4 Cointreau. (1/2 oz Cointreau)",
-          "original_text": "1/4 Cointreau",
-          "ingredient": "Cointreau",
-          "annotations": [
-            "1/2 oz Cointreau"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1/2 Dry Gin. (1 oz Ransom Old Tom)",
-          "original_text": "1/2 Dry Gin",
-          "ingredient": "Dry Gin",
-          "annotations": [
-            "1 oz Ransom Old Tom"
-          ],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 dash Angostura Orange Bitters",
-          "original_text": "1 dash Angostura Orange Bitters",
-          "ingredient": "Angostura Orange Bitters",
-          "annotations": [],
-          "origin": "author_parenthetical_addition"
-        }
-      ],
-      "preparation": "Shake well and strain into cocktail glass.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2010/07/22/sweet-patootie-cocktail/index.html"
       ],
       "recipe_type": "drink"
     },

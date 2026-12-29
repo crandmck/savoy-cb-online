@@ -6,7 +6,9 @@ Some of the recipes have ingredients that are no longer available (or known), ha
 
 **Abricotine** – An apricot-based brandy or liqueur traditionally produced in Switzerland and France.  It’s similar to other fruit brandies, like Kirsch or Eau-de-Vie, but with a distinct apricot profile.
 
-**Amer Picon** - A French bitter aperitif.
+**Absinthe Bitters** - Many old cocktail books include recipes for “Gin and Wormwood," which may be close to this: Put three to four sprigs of wormwood into a pitcher, and pour over them a bottle of gin, let it stand for three weeks, then remove the wormwood.
+
+**Amer Picon** - A French bitter aperitif. Substitutes include Torani Amer and Amer CioCiaro.
 
 **Anís del Oso** - A traditional Spanish anisette liqueur known for its strong, sweet anise flavor, similar to other anise-flavored spirits like Sambuca or Pastis.
 
@@ -46,11 +48,15 @@ Some of the recipes have ingredients that are no longer available (or known), ha
 
 **Parfait Amour** - A floral liqueur, often associated with violet and citrus flavors; products sold under this name may differ.
 
+**Pimento dram** - Also called Allspice Dram, a spiced Jamaican rum liqueur made by steeping crushed allspice berries in rum and sweetening with sugar or syrup.
+
 **Plymouth Gin** – A style of gin produced exclusively in Plymouth, England, that is smooth and slightly sweeter and earthier than London Dry Gin.  It is available in the US.  Substitutes would be mild, less juniper-forward gin like Hayman’s Old Tom or a softer London Dry Gin such as Beefeater, which offers a similar balance without overwhelming botanical intensity.
 
 **Pricota** – An apricot-flavored brandy liqueur originally produced by Humphrey Taylor Co. in England; it’s now unavailable.  Substitutes include  apricot-flavored brandy, apricot liqueurs, or even peach liqueurs, which provide a comparable fruity sweetness.
 
 **Quinquina** – A type of French aromatized wine that is fortified with quinine, extracted from the bark of the cinchona tree, giving it a distinctive, slightly bitter taste, balanced by the wine’s natural sweetness and other herbal and citrus flavors. Popular varieties  include Dubonnet and Lillet.
+
+**Santa Cruz Rum** - Refers to rum from St. Croix (in the U.S. Virgin Islands, formerly the Danish West Indies).  Substitute a aged, mildly funky blended rum (such as Appleton Signature, Mount Gay Black Barrel, Chairman's Reserve, or Probitas/Veritas).
 
 **Secrestat Bitter** – A classic French bitters made from a blend of herbs, roots, and botanicals, offering a complex, aromatic flavor profile. Often compared to other European bitters like Campari or Suze.
 

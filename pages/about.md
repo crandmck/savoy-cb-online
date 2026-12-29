@@ -1,6 +1,6 @@
 # About
 
-This site brings together cocktail recipes and ingredient preparations from the 1930 classic,  *The Savoy Cocktail Book* by Harry Craddock.
+This site brings together cocktail recipes from the 1930 classic,  *The Savoy Cocktail Book* by Harry Craddock.  Ingredient preparations are from Erik Ellestad.
 
 ## Using the recipe explorer
 
