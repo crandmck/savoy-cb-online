@@ -14,11 +14,11 @@
       "source_url": "http://savoystomp.flannestad.com/2007/05/27/the-abbey-cocktail/index.html",
       "ingredients": [
         {
-          "raw": "1/2 dry gin (1/5 oz. Beefeater’s Gin)",
-          "original_text": "1/2 dry gin",
+          "raw": "1/2 dry gin (1 1/2 oz. Beefeater's Gin)",
+          "original_text": "1 1/2 dry gin",
           "ingredient": "dry gin",
           "annotations": [
-            "1/5 oz. Beefeater’s Gin"
+            "1 1/2 oz. Beefeater's Gin"
           ],
           "origin": "source_formula"
         },
