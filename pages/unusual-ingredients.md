@@ -1,6 +1,6 @@
 # Unusual Ingredients
 
-Some of the recipes have ingredients that are no longer available (or known), have changed over time, or are difficult to find. While cocktail enthusiasts have resurrected some of these (such as Swedish Punch), others are not available in general. To reconstruct such a drink, you have to make the ingredient yourself following the **Ingredient Preparations** recipes.  A prominent example is "Hercules".
+Some of the recipes have ingredients that are no longer available (or known), have changed over time, or are difficult to find. While cocktail enthusiasts have resurrected some of these (such as Swedish Punch), others (such as _Hercules_) are not commercially available. However, you can make the ingredient yourself following the **Ingredient Preparations** recipes.  
 
 <hr center width="50%">
 
@@ -17,6 +17,8 @@ Some of the recipes have ingredients that are no longer available (or known), ha
 **Batavia Arrack** – A distilled spirit from Indonesia made from sugarcane molasses and fermented red rice. It has a complex flavor profile with notes of funk, spice, and tropical fruit, often likened to a cross between rum, sake, and cognac.  While commonly found in Northern Europe and Southern Asia, it is less readily available in the United States.
 
 **Byrrh** – A French aperitif made from red wine, mistelle (grape juice fortified with brandy), and quinine. Created in the late 19th century, it has a rich, slightly sweet flavor with herbal and fruity notes, balanced by the subtle bitterness of quinine.
+
+**Caperitif** - A South African aromatized fortified wine (vermouth) made by infusing Chenin Blanc from Swartland with around 35 botanicals from the Cape Floral Kingdom.  Dryer than standard red vermouth. Originally produced in the 19th century, it was [revived in the early 2000s](https://www.skurnik.com/producer/caperitif/) specifically to reproduce drinks from The Savoy Cocktail Book.
 
 **Castor Sugar** – Finely ground sugar with a texture somewhere between granulated sugar and confectioners’ sugar.
 
