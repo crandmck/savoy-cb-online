@@ -2,7 +2,9 @@
 
 This site brings together cocktail recipes from the 1930 classic,  *The Savoy Cocktail Book* by Harry Craddock.  Ingredient preparations are from Erik Ellestad.
 
-## Using the recipe explorer
+## Source code
+
+This site is open-source and is created from the GitHub repository <https://github.com/crandmck/savoy-cb-online>.
 
 ## Sources
 

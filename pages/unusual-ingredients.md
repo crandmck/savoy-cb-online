@@ -42,11 +42,13 @@ Some of the recipes have ingredients that are no longer available (or known), ha
 
 **Hercules** – A now-defunct brand of red wine-based aperitif infused with yerba maté and other herbs.  Its exact original flavor remains elusive due to a lack of available samples. No commercial reproductions exist, but see **Ingredient Preparations** for several recipes to reconstruct it.
 
+**Kina Lillet**: An aperitif (made from 1887–1986) with white wine mixed with fruit liqueurs and flavoured with quinine. The "Kina" in its name is derived from quinine's main ingredient: the bark of the kina-kina (or cinchona) tree.  Substitute: Cocchi Americano or Lillet Blanc with bitters.
+
 **Kola Tonic** – A non-alcoholic syrup known for its unique, sweet, and slightly bitter taste derived from kola nut extracts. Originating in South Africa, it adds a distinctive earthy, herbal flavor with notes of vanilla and caramel.  
 
 **Kümmel** - A sweet, colorless liqueur flavored with caraway seed, and other spices like cumin and fennel. Originating in the Baltic region (especially Latvia), it has a distinctive savory, herbal taste, often likened to rye bread.
 
-**Oxygénée Cusenier** - A historic absinthe from Cusenier, a French spirits company. Known for its high quality, it included added oxygen to enhance smoothness and reduce bitterness. Originally created in the late 19th century, the brand was halted when France banned absinthe in 1915. Cusenier briefly produced a re-edition starting around 1999, with production ceasing again around 2008.  Substitute: Any high-quality Absinthe.
+**Oxygénée Cusenier** - A historic absinthe from Cusenier, a French spirits company. Known for its high quality, it included added oxygen to enhance smoothness and reduce bitterness. Originally created in the late 19th century, the brand was halted when France banned absinthe in 1915, though Cusenier produced it again from 1999 - 2008.  Substitute: Any high-quality Absinthe.
 
 **Parfait Amour** - A floral liqueur, often associated with violet and citrus flavors; products sold under this name may differ.
 

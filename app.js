@@ -88,9 +88,9 @@
     if ($("name-search").value.trim()) tags.push(`Name: ${$("name-search").value.trim()}`);
     terms.forEach(term => tags.push(`Ingredient: ${term}`));
     tags.push(typeLabel);
-    $("active-filters").replaceChildren(...tags.map(tag => element("span", "", tag)));
-    $("active-filters").hidden = !tags.length;
-    $("result-count").textContent = `${matches.length.toLocaleString()} of ${index.length.toLocaleString()} recipes & preparations${tags.length ? " match your search" : " to explore"}`;
+    //$("active-filters").replaceChildren(...tags.map(tag => element("span", "", tag)));
+    //$("active-filters").hidden = !tags.length;
+    //$("result-count").textContent = `${matches.length.toLocaleString()} of ${index.length.toLocaleString()} recipes & preparations${tags.length ? " match your search" : " to explore"}`;
     renderCards();
   }
   function renderCards() {
@@ -138,13 +138,10 @@
     $("recipe-link-status").hidden = true;
     $("copy-link-status").hidden = true;
     $("copy-link-status").textContent = "";
-    const content = $("recipe-detail");
+    const content = $("recipe-content");
     content.replaceChildren();
-    const title = element("h2", "", recipe.name);
-    title.id = "recipe-title";
-    const meta = [recipe.recipe_type === "ingredient_preparation" ? "Ingredient preparation" : "Drink recipe"];
-    if (recipe.yield_text) meta.push(String(recipe.yield_text));
-    content.append(title, element("p", "detail-meta", meta.join(" \u00b7 ")));
+    $("recipe-title").textContent = recipe.name;
+    if (recipe.yield_text) content.append(element("p", "detail-meta", String(recipe.yield_text)));
     //content.append(element("h3", "", "Ingredients"));
     const ingredients = element("ul", "ingredient-list");
     recipe.ingredients.forEach(item => {

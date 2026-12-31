@@ -202,9 +202,9 @@
       "source_url": "http://savoystomp.flannestad.com/2009/05/17/hercules-recipes/index.html",
       "ingredients": [
         {
-          "raw": "1 bottle Navarro Chardonnay",
+          "raw": "1 bottle Chardonnay",
           "original_text": "1 bottle Navarro Chardonnay",
-          "ingredient": "Navarro Chardonnay",
+          "ingredient": "Chardonnay",
           "annotations": [],
           "origin": "source_formula"
         },
@@ -249,20 +249,7 @@
           "ingredient": "whole cloves",
           "annotations": [],
           "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/05/17/hercules-recipes/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
-    },
-    {
-      "id": "hercules-2-5b18354eed",
-      "name": "Hercules #2",
-      "source_url": "http://savoystomp.flannestad.com/2009/05/17/hercules-recipes/index.html",
-      "ingredients": [
+        },
         {
           "raw": "1 stick Ceylon Cinnamon",
           "original_text": "1 stick Ceylon Cinnamon",
@@ -290,7 +277,7 @@
           "ingredient": "Apple Brandy",
           "annotations": [],
           "origin": "source_formula"
-        }
+        }        
       ],
       "preparation": "Strain off solids, cool, and add Brandy.",
       "yield_text": null,
