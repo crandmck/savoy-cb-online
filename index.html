@@ -101,6 +101,7 @@
           <div><h2 id="results-heading" tabindex="-1">All Recipes</h2><p id="result-count" class="result-count" role="status" aria-live="polite" aria-atomic="true"></p></div>
           <label class="sort-label" for="sort-order">Sort by<select id="sort-order"><option value="az">Name A&ndash;Z</option><option value="za">Name Z&ndash;A</option></select></label>
         </div>
+        <p id="recipe-link-status" class="recipe-link-status" role="status" aria-live="polite" hidden></p>
         <div id="active-filters" class="active-filters" aria-label="Current search" hidden></div>
         <div id="recipe-grid" class="recipe-grid"></div>
         <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">&#9671;</span><h3>No recipes on this shelf.</h3><p>Try another starting letter, fewer ingredients, or a shorter name. Starting letter, name and ingredient filters apply together.</p><button id="empty-reset" type="button" class="primary-button">Clear all filters</button></div>
@@ -114,7 +115,17 @@
   <dialog id="recipe-dialog" aria-labelledby="recipe-title">
     <div class="dialog-top">
       <!-- span class="eyebrow">FROM THE CABINET</span -->
-      <button id="close-recipe" class="close-button" type="button" aria-label="Close recipe">&#10005;</button></div><div id="recipe-detail"></div></dialog>
+      <div class="dialog-actions">
+        <button id="copy-recipe-link" class="copy-link-button" type="button" aria-label="Copy recipe link">
+          <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x="7" y="7" width="10" height="11" rx="1"></rect><path d="M13 7V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg>
+          <span>Copy link</span>
+        </button>
+        <button id="close-recipe" class="close-button" type="button" aria-label="Close recipe">&#10005;</button>
+      </div>
+    </div>
+    <p id="copy-link-status" class="copy-link-status" role="status" aria-live="polite" hidden></p>
+    <div id="recipe-detail"></div>
+  </dialog>
   <dialog id="about-dialog" aria-labelledby="about-title"><div class="dialog-top"><span class="eyebrow">READ BEFORE MIXING</span><button id="close-about" class="close-button" type="button" aria-label="Close collection notes">&#10005;</button></div><h2 id="about-title">About the collection</h2><div id="about-content"></div></dialog>
   <noscript><p class="load-panel">Enable JavaScript to load and search this entirely client-side recipe collection.</p></noscript>
 </body>

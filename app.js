@@ -17,6 +17,8 @@
   let selectedType = "drink";
   let ingredientLoadVersion = 0;
   let ingredientConfigLoaded = false;
+  let activeRecipeId = null;
+  let recipeHistoryEntry = false;
 
   function element(tag, className, text) {
     const node = document.createElement(tag);
@@ -105,9 +107,15 @@
       const meta = element("div", "card-meta");
 
       const heading = element("h3");
-      const open = element("button", "open-recipe", recipe.name);
-      open.type = "button";
-      open.addEventListener("click", () => openRecipe(recipe, open));
+      const open = element("a", "open-recipe", recipe.name);
+      const url = new URL(location.href);
+      url.searchParams.set("recipe", recipe.id);
+      open.href = url.href;
+      open.addEventListener("click", event => {
+        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        navigateToRecipe(recipe, open);
+      });
       heading.append(open);
       const ingredientNames = recipe.ingredients.map(item => item.ingredient || item.original_text || item.raw);
       const preview = ingredientNames.slice(0, 4).join(" \u00b7 ") + (ingredientNames.length > 4 ? " \u00b7 \u2026" : "");
@@ -125,7 +133,11 @@
     $("shown-count").textContent = matches.length ? `Showing ${Math.min(shown, matches.length)} of ${matches.length.toLocaleString()}` : "";
   }
   function openRecipe(recipe, opener) {
-    lastOpener = opener;
+    if (opener) lastOpener = opener;
+    activeRecipeId = recipe.id;
+    $("recipe-link-status").hidden = true;
+    $("copy-link-status").hidden = true;
+    $("copy-link-status").textContent = "";
     const content = $("recipe-detail");
     content.replaceChildren();
     const title = element("h2", "", recipe.name);
@@ -160,7 +172,88 @@
     if (!urls.length) links.append(element("span", "source-info", "No source URL supplied."));
     content.append(links);
     content.append(element("p", "source-info", `Record: ${recipe.id}`));
-    $("recipe-dialog").showModal();
+    if (!$("recipe-dialog").open) $("recipe-dialog").showModal();
+  }
+  async function copyRecipeLink() {
+    const status = $("copy-link-status");
+    if (!activeRecipeId) {
+      status.textContent = "Open a recipe before copying its link.";
+      status.hidden = false;
+      return;
+    }
+    if (!navigator.clipboard?.writeText) {
+      status.textContent = "Clipboard access is unavailable. Copy the URL from your browser's address bar.";
+      status.hidden = false;
+      return;
+    }
+    const url = new URL(location.href);
+    url.searchParams.set("recipe", activeRecipeId);
+    url.hash = "";
+    try {
+      await navigator.clipboard.writeText(url.href);
+      status.textContent = "Recipe link copied to clipboard.";
+    } catch (error) {
+      status.textContent = `Could not copy the recipe link. ${error.message || "Clipboard access was denied."}`;
+    }
+    status.hidden = false;
+  }
+  function navigateToRecipe(recipe, opener) {
+    const url = new URL(location.href);
+    if (url.searchParams.get("recipe") !== recipe.id) {
+      url.searchParams.set("recipe", recipe.id);
+      const state = history.state && typeof history.state === "object" ? history.state : {};
+      history.pushState({ ...state, savoyRecipe: recipe.id }, "", url);
+      recipeHistoryEntry = true;
+    } else {
+      recipeHistoryEntry = history.state?.savoyRecipe === recipe.id;
+    }
+    openRecipe(recipe, opener);
+  }
+  function syncRecipeFromLocation() {
+    const recipeId = new URL(location.href).searchParams.get("recipe");
+    const dialog = $("recipe-dialog");
+    const linkStatus = $("recipe-link-status");
+    if (!recipeId) {
+      recipeHistoryEntry = false;
+      if (activeRecipeId) {
+        activeRecipeId = null;
+        if (dialog.open) dialog.close();
+      }
+      linkStatus.hidden = true;
+      return;
+    }
+    const recipe = collection?.recipes.find(item => item.id === recipeId);
+    if (!recipe) {
+      recipeHistoryEntry = false;
+      if (activeRecipeId) {
+        activeRecipeId = null;
+        if (dialog.open) dialog.close();
+      }
+      linkStatus.textContent = `No recipe with ID "${recipeId}" was found in the loaded collection.`;
+      linkStatus.hidden = false;
+      return;
+    }
+    linkStatus.hidden = true;
+    recipeHistoryEntry = history.state?.savoyRecipe === recipeId;
+    if (activeRecipeId !== recipeId || !dialog.open) openRecipe(recipe, null);
+  }
+  function handleRecipeDialogClose() {
+    const closedRecipeId = activeRecipeId;
+    activeRecipeId = null;
+    lastOpener?.focus();
+    lastOpener = null;
+
+    const url = new URL(location.href);
+    if (recipeHistoryEntry && url.searchParams.get("recipe") === closedRecipeId) {
+      recipeHistoryEntry = false;
+      history.back();
+      return;
+    }
+    recipeHistoryEntry = false;
+    if (url.searchParams.has("recipe")) {
+      url.searchParams.delete("recipe");
+      history.replaceState(history.state, "", url);
+    }
   }
   function populateAbout() {
     const content = $("about-content");
@@ -208,6 +301,7 @@
     $("alphabet-nav").hidden = false;
     populateAbout();
     reset();
+    syncRecipeFromLocation();
   }
   async function loadAdjacent() {
     const version = ++loadVersion;
@@ -323,9 +417,11 @@
   }); */
   $("show-more").addEventListener("click", () => { shown += pageSize; renderCards(); });
   $("about-button").addEventListener("click", () => { populateAbout(); $("about-dialog").showModal(); });
+  $("copy-recipe-link").addEventListener("click", copyRecipeLink);
   $("close-recipe").addEventListener("click", () => $("recipe-dialog").close());
   $("close-about").addEventListener("click", () => $("about-dialog").close());
-  $("recipe-dialog").addEventListener("close", () => lastOpener?.focus());
+  $("recipe-dialog").addEventListener("close", handleRecipeDialogClose);
+  window.addEventListener("popstate", syncRecipeFromLocation);
   ["recipe-dialog", "about-dialog"].forEach(id => $(id).addEventListener("click", event => {
     if (event.target !== $(id)) return;
     const bounds = $(id).getBoundingClientRect();

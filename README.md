@@ -67,6 +67,17 @@ python3 pages/build.py
   source links. **Escape** closes the dialog.
 - **Show more recipes** loads another 24 records without another network request.
 
+## Recipe links
+
+Each recipe card is a link to that recipe's unique ID, for example
+`/?recipe=abbey-cocktail-3ce126e4ea`. Opening a link loads the collection and
+displays that recipe directly. Opening a recipe from the explorer updates the
+address bar, so you can copy and share the URL; the browser's back and forward
+buttons also navigate between opened recipes. Use **Copy link** in the recipe
+modal to copy its URL to the clipboard. These links work when the site is served
+or deployed as a static site. Opening `index.html` from `file://` still requires
+choosing the JSON files manually.
+
 ## Notes
 
 Each recipe has one `preparation` text string, displayed in a single
