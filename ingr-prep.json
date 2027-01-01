@@ -26,8 +26,7 @@
       ],
       "preparation": "Put the gin and wormwood into a jar, and let it stand for three weeks, then remove the wormwood.",
       "yield_text": null,
-      "source_urls": [],
-      "recipe_type": "ingredient_preparation"
+      "source_urls": []
     },
     {
       "id": "amer-picon-7ad50f08f2",
@@ -69,8 +68,7 @@
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2008/08/01/creole-cocktail/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
+      ]
     },
     {
       "id": "homemade-grenadine-0baab8bc8c",
@@ -109,8 +107,7 @@
       "source_urls": [
         "http://savoystomp.flannestad.com/2007/12/14/american-beauty/index.html",
         "http://savoystomp.flannestad.com/2008/01/30/apple-jack-special-cocktail/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
+      ]
     },
     {
       "id": "hercules-1-bbbf728909",
@@ -188,8 +185,7 @@
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2009/05/17/hercules-recipes/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
+      ]
     },
     {
       "id": "hercules-3-cc215e7298",
@@ -273,8 +269,7 @@
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2009/05/17/hercules-recipes/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
+      ]
     },
     {
       "id": "hercules-4-29115a71ee",
@@ -352,8 +347,7 @@
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2009/10/21/ramon-newton-cocktail/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
+      ]
     },
     {
       "id": "hercules-5-977eed8d26",
@@ -443,8 +437,7 @@
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2009/11/22/hercules-no-5/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
+      ]
     },
     {
       "id": "hercules-5a-583f53ed54",
@@ -522,8 +515,7 @@
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2010/11/25/warden-cocktail/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
+      ]
     },
     {
       "id": "sunday-savoy-sunday-1d0a7e2ebd",
@@ -613,8 +605,7 @@
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2012/06/24/sunday-savoy-sunday/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
+      ]
     },
     {
       "id": "hercules-5d-c786ed319b",
@@ -698,8 +689,7 @@
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2012/12/30/savoy-sunday-dec-2012/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
+      ]
     },
     {
       "id": "orgeat-on-a-small-scale-3268868463",
@@ -751,8 +741,7 @@
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2010/12/22/small-ish-orgeat-recipe/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
+      ]
     },
     {
       "id": "prune-syrup-f7d18a18db",
@@ -800,8 +789,7 @@
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2009/10/03/pruneaux-cocktail/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
+      ]
     },
     {
       "id": "raspberry-syrup-320821bf20",
@@ -838,8 +826,7 @@
       "source_urls": [
         "http://savoystomp.flannestad.com/2011/06/20/albemarle-fizz/index.html",
         "http://savoystomp.flannestad.com/2012/03/04/pineapple-julep/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
+      ]
     },
     {
       "id": "tiny-orchard-syrup-846431fc77",
@@ -875,8 +862,7 @@
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2010/03/12/piggerac/index.html"
-      ],
-      "recipe_type": "ingredient_preparation"
+      ]
     }
   ]
 }

@@ -4,10 +4,16 @@ const { readFileSync } = require("node:fs");
 const { join } = require("node:path");
 const { normalize, ingredientTerms, validateCollection, buildIndex, search } = require("./search.js");
 const { unusualIngredientHref } = require("./unusual-ingredient-links.js");
-const data = JSON.parse(readFileSync(join(__dirname, "recipes.json"), "utf8"));
+const drinkData = JSON.parse(readFileSync(join(__dirname, "recipes.json"), "utf8"));
 const preparations = JSON.parse(readFileSync(join(__dirname, "ingr-prep.json"), "utf8"));
-data.recipes.push(...preparations.recipes);
-const index = buildIndex(validateCollection(data).recipes);
+const data = validateCollection({
+  ...drinkData,
+  recipes: [...drinkData.recipes, ...preparations.recipes],
+});
+const index = [
+  ...buildIndex(drinkData.recipes, "drink"),
+  ...buildIndex(preparations.recipes, "ingredient_preparation"),
+];
 const unusualIngredientsHtml = readFileSync(join(__dirname, "unusual-ingredients.html"), "utf8");
 const unusualIngredientAnchors = new Set(
   [...unusualIngredientsHtml.matchAll(/<h[1-6] id="([^"]+)"/g)].map(match => match[1])
@@ -16,7 +22,7 @@ const unusualIngredientAnchors = new Set(
 test("all supplied records remain available, including preparations", () => {
   const all = search(index);
   assert.equal(all.length, data.recipes.length);
-  assert.ok(all.some(recipe => recipe.recipe_type === "ingredient_preparation"));
+  assert.equal(search(index, { type: "ingredient_preparation" }).length, preparations.recipes.length);
   assert.ok(all.every(recipe => !Object.hasOwn(recipe, "review_notes")));
   assert.ok(all.every(recipe => !Object.hasOwn(recipe, "preparation_alternatives")));
   assert.ok(all.every(recipe => typeof recipe.preparation === "string"));
@@ -50,7 +56,7 @@ test("redundant raw ingredient text is omitted while annotations remain separate
 test("Cubano Cocktail preserves its supplied ingredients", () => {
   const recipe = data.recipes.find(item => item.name === "Cubano Cocktail");
   assert.ok(recipe);
-  assert.equal(recipe.recipe_type, "drink");
+  assert.ok(search(index, { type: "drink" }).some(item => item.id === recipe.id));
   assert.deepEqual(recipe.ingredients.map(item => item.original_text), [
     "1/2 gin",
     "1/2 vermouth",
@@ -147,9 +153,14 @@ test("results always sort A-Z and no-results is an empty array", () => {
   assert.deepEqual(search(index, { ingredients: "nonexistentingredientxyz" }), []);
 });
 test("type filters do not misclassify other records", () => {
-  const preparations = search(index, { type: "ingredient_preparation" });
-  assert.equal(preparations.length, data.recipes.filter(recipe => recipe.recipe_type === "ingredient_preparation").length);
-  assert.ok(preparations.every(recipe => recipe.recipe_type === "ingredient_preparation"));
+  const drinkIds = new Set(drinkData.recipes.map(recipe => recipe.id));
+  const preparationIds = new Set(preparations.recipes.map(recipe => recipe.id));
+  const drinks = search(index, { type: "drink" });
+  const preparationResults = search(index, { type: "ingredient_preparation" });
+  assert.equal(drinks.length, drinkIds.size);
+  assert.equal(preparationResults.length, preparationIds.size);
+  assert.ok(drinks.every(recipe => drinkIds.has(recipe.id)));
+  assert.ok(preparationResults.every(recipe => preparationIds.has(recipe.id)));
 });
 test("malformed collections fail explicitly instead of dropping incomplete records", () => {
   assert.throws(() => validateCollection({}), /recipes array/);

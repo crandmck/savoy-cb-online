@@ -311,7 +311,10 @@
       ...drinkCollection,
       recipes: [...drinkCollection.recipes, ...preparationRecipes]
     };
-    index = buildIndex(collection.recipes);
+    index = [
+      ...buildIndex(drinkCollection.recipes, "drink"),
+      ...buildIndex(preparationRecipes, "ingredient_preparation")
+    ];
     $("load-status").hidden = true;
     $("explorer").hidden = false;
     $("alphabet-nav").hidden = false;

@@ -34,9 +34,10 @@
     }
     return data;
   }
-  function buildIndex(recipes) {
+  function buildIndex(recipes, type) {
     return recipes.map(recipe => ({
       recipe,
+      type,
       initial: normalize(recipe.name).charAt(0),
       name: normalize(recipe.name),
       ingredients: normalize(recipe.ingredients.map(item =>
@@ -51,7 +52,7 @@
       (!letter || entry.initial === letter)
       && names.every(term => entry.name.includes(term))
       && ingredients.every(term => entry.ingredients.includes(term))
-      && (!filters.type || filters.type === "all" || entry.recipe.recipe_type === filters.type)
+      && (!filters.type || filters.type === "all" || entry.type === filters.type)
     ).map(entry => entry.recipe);
     return result.sort((a, b) =>
       a.name.localeCompare(b.name, "en", { sensitivity: "base", numeric: true })
