@@ -8313,55 +8313,7 @@
           "origin": "source_formula"
         }
       ],
-      "preparation": "Stir well and strain into cocktail glass.\nUse the specified citrus-peel garnish.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2008/08/01/creole-cocktail/index.html"
-      ],
-      "recipe_type": "drink"
-    },
-    {
-      "id": "creole-cocktail-7ad50f08f2",
-      "name": "Creole Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2008/08/01/creole-cocktail/index.html",
-      "ingredients": [
-        {
-          "raw": "7 oz vodka",
-          "original_text": "7 oz vodka",
-          "ingredient": "vodka",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 orange",
-          "original_text": "1 orange",
-          "ingredient": "orange",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "10 oz Ramzzotti Amaro",
-          "original_text": "10 oz Ramzzotti Amaro",
-          "ingredient": "Ramzzotti Amaro",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "2 oz Stirring’s Blood Orange Bitters",
-          "original_text": "2 oz Stirring’s Blood Orange Bitters",
-          "ingredient": "Stirring’s Blood Orange Bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "raw": "1 drop orange oil",
-          "original_text": "1 drop orange oil",
-          "ingredient": "orange oil",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "",
+      "preparation": "Stir well and strain into cocktail glass.\nTwist lemon peel on top.",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2008/08/01/creole-cocktail/index.html"
@@ -8531,6 +8483,51 @@
       "source_urls": [
         "http://savoystomp.flannestad.com/2008/08/05/cuban-cocktail-no-2/index.html"
       ],
+      "recipe_type": "drink"
+    },
+    {
+      "id": "cubano-cocktail-997f3fc705",
+      "name": "Cubano Cocktail",
+      "ingredients": [
+        {
+          "raw": "1/2 Gin",
+          "original_text": "1/2 Gin",
+          "ingredient": "Gin",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1/2 Vermouth",
+          "original_text": "1/2 Vermouth",
+          "ingredient": "Vermouth",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "4 Drops Kummel",
+          "original_text": "4 Drops Kummel",
+          "ingredient": "Kummel",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "4 Drops Charbreaux",
+          "original_text": "4 Drops Charbreaux",
+          "ingredient": "Charbreaux",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2 Drops Pineapple Syrup",
+          "original_text": "2 Drops Pineapple Syrup",
+          "ingredient": "Pineapple Syrup",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "Shake well with ice and strain into cocktail glass.",
+      "yield_text": null,
+      "source_urls": [],
       "recipe_type": "drink"
     },
     {

@@ -94,7 +94,7 @@
     },
     {
       "id": "hercules-5-977eed8d26",
-      "name": "Hercules #5",
+      "name": "Hercules #4",
       "source_url": "http://savoystomp.flannestad.com/2009/11/22/hercules-no-5/index.html",
       "ingredients": [
         {
@@ -197,8 +197,8 @@
       "recipe_type": "ingredient_preparation"
     },
     {
-      "id": "hercules-2-bbbf728909",
-      "name": "Hercules #2",
+      "id": "hercules-1-bbbf728909",
+      "name": "Hercules #1",
       "source_url": "http://savoystomp.flannestad.com/2009/05/17/hercules-recipes/index.html",
       "ingredients": [
         {
@@ -288,7 +288,7 @@
     },
     {
       "id": "hercules-3-cc215e7298",
-      "name": "Hercules #3",
+      "name": "Hercules #2",
       "source_url": "http://savoystomp.flannestad.com/2009/05/17/hercules-recipes/index.html",
       "ingredients": [
         {
@@ -481,7 +481,7 @@
     },
     {
       "id": "hercules-4-29115a71ee",
-      "name": "Hercules #4",
+      "name": "Hercules #3",
       "source_url": "http://savoystomp.flannestad.com/2009/10/21/ramon-newton-cocktail/index.html",
       "ingredients": [
         {
@@ -571,7 +571,7 @@
     },
     {
       "id": "hercules-5d-c786ed319b",
-      "name": "Hercules #5d",
+      "name": "Hercules #7",
       "source_url": "http://savoystomp.flannestad.com/2012/12/30/savoy-sunday-dec-2012/index.html",
       "ingredients": [
         {
@@ -727,7 +727,7 @@
     },
     {
       "id": "sunday-savoy-sunday-1d0a7e2ebd",
-      "name": "Hercules #5c",
+      "name": "Hercules #6",
       "source_url": "http://savoystomp.flannestad.com/2012/06/24/sunday-savoy-sunday/index.html",
       "ingredients": [
         {
@@ -831,7 +831,7 @@
     },
     {
       "id": "hercules-5a-583f53ed54",
-      "name": "Hercules #5a",
+      "name": "Hercules #5",
       "source_url": "http://savoystomp.flannestad.com/2010/11/25/warden-cocktail/index.html",
       "ingredients": [
         {
@@ -918,6 +918,54 @@
         "http://savoystomp.flannestad.com/2010/11/25/warden-cocktail/index.html"
       ],
       "recipe_type": "ingredient_preparation"
-    }
+    },
+    {
+      "id": "amer-picon-7ad50f08f2",
+      "name": "Amer Picon",
+      "source_url": "http://savoystomp.flannestad.com/2008/08/01/creole-cocktail/index.html",
+      "ingredients": [
+        {
+          "raw": "7 oz vodka",
+          "original_text": "7 oz vodka",
+          "ingredient": "vodka",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 orange",
+          "original_text": "1 orange",
+          "ingredient": "orange",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "10 oz Ramzzotti Amaro",
+          "original_text": "10 oz Ramzzotti Amaro",
+          "ingredient": "Ramzzotti Amaro",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "2 oz Stirring’s Blood Orange Bitters",
+          "original_text": "2 oz Stirring’s Blood Orange Bitters",
+          "ingredient": "Stirring’s Blood Orange Bitters",
+          "annotations": [],
+          "origin": "source_formula"
+        },
+        {
+          "raw": "1 drop orange oil",
+          "original_text": "1 drop orange oil",
+          "ingredient": "orange oil",
+          "annotations": [],
+          "origin": "source_formula"
+        }
+      ],
+      "preparation": "",
+      "yield_text": null,
+      "source_urls": [
+        "http://savoystomp.flannestad.com/2008/08/01/creole-cocktail/index.html"
+      ],
+      "recipe_type": "ingredient_preparation"
+    }    
   ]
 }

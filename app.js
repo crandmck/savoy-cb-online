@@ -3,7 +3,7 @@
   const { normalize, ingredientTerms, validateCollection, buildIndex, search } = window.SavoySearch;
   const { ingredientGroups } = window.SavoyIngredients;
   const $ = id => document.getElementById(id);
-  const pageSize = 100;
+  const pageSize = 105;
   let collection = null;
   let drinkCollection = null;
   let preparationCollection = null;
@@ -15,6 +15,7 @@
   let selectedLetter = "";
   let selectedIngredients = [];
   let selectedType = "drink";
+  let resultLayout = "expanded";
   let ingredientLoadVersion = 0;
   let ingredientConfigLoaded = false;
   let activeRecipeId = null;
@@ -49,15 +50,26 @@
   }
   function filters() {
     return { name: $("name-search").value, ingredients: selectedIngredients.join(", "),
-      letter: selectedLetter, type: selectedType, sort: $("sort-order").value };
+      letter: selectedLetter, type: selectedType };
   }
   function reset() {
     $("search-form").reset();
-    $("sort-order").value = "az";
     selectedLetter = "";
     selectedIngredients = [];
     selectedType = "drink";
     update();
+  }
+  function recipeLink(recipe) {
+    const link = element("a", "open-recipe", recipe.name);
+    const url = new URL(location.href);
+    url.searchParams.set("recipe", recipe.id);
+    link.href = url.href;
+    link.addEventListener("click", event => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      navigateToRecipe(recipe, link);
+    });
+    return link;
   }
   function syncIngredientChips() {
     const terms = selectedIngredients;
@@ -84,7 +96,7 @@
       else link.removeAttribute("aria-current");
     });
     const typeLabel = selectedType === "ingredient_preparation" ? "Ingredient preparations" : "Recipes";
-    $("results-heading").textContent = selectedLetter ? `Names starting with ${selectedLetter}` : typeLabel;
+    $("results-heading").textContent = selectedLetter ? `Cocktails that start with ${selectedLetter}` : typeLabel;
     if ($("name-search").value.trim()) tags.push(`Name: ${$("name-search").value.trim()}`);
     terms.forEach(term => tags.push(`Ingredient: ${term}`));
     tags.push(typeLabel);
@@ -95,28 +107,24 @@
   }
   function renderCards() {
     const grid = $("recipe-grid");
+    grid.classList.toggle("compact", resultLayout === "compact");
     const start = grid.children.length;
     const fragment = document.createDocumentFragment();
     // A changed result set starts fresh; "show more" preserves existing buttons and focus.
     if (shown === pageSize) grid.replaceChildren();
     const offset = shown === pageSize ? 0 : start;
     matches.slice(offset, shown).forEach(recipe => {
+      if (resultLayout === "compact") {
+        fragment.append(recipeLink(recipe));
+        return;
+      }
       const card = element("article", "recipe-card");
       card.append(element("div", "card-cap"));
       const body = element("div", "card-body");
       const meta = element("div", "card-meta");
 
       const heading = element("h3");
-      const open = element("a", "open-recipe", recipe.name);
-      const url = new URL(location.href);
-      url.searchParams.set("recipe", recipe.id);
-      open.href = url.href;
-      open.addEventListener("click", event => {
-        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-        event.preventDefault();
-        navigateToRecipe(recipe, open);
-      });
-      heading.append(open);
+      heading.append(recipeLink(recipe));
       const ingredientNames = recipe.ingredients.map(item => item.ingredient || item.original_text || item.raw);
       const preview = ingredientNames.slice(0, 4).join(" \u00b7 ") + (ingredientNames.length > 4 ? " \u00b7 \u2026" : "");
       body.append(meta, heading, element("p", "card-ingredients", preview));
@@ -378,7 +386,10 @@
   }
   $("search-form").addEventListener("submit", event => event.preventDefault());
   $("name-search").addEventListener("input", update);
-  $("sort-order").addEventListener("change", update);
+  $("result-layout").addEventListener("change", () => {
+    resultLayout = $("result-layout").value;
+    update();
+  });
   document.querySelectorAll("[data-recipe-type]").forEach(link => link.addEventListener("click", () => {
     selectedType = link.dataset.recipeType;
     update();

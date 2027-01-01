@@ -52,8 +52,8 @@ python3 pages/build.py
   It does not infer ingredient synonyms or claim a drink is makeable from only
   your list. Garnishes mentioned only in instructions are not ingredient matches.
 - Ingredient buttons toggle filters; selected buttons show a minus sign and
-  active ingredient tags appear above the results. **Reset all** clears all filters and
-  sorting. All recipe types are visible by default.
+  active ingredient tags appear above the results. **Reset all** clears all
+  filters. Results are always sorted A-Z; all recipe types are visible by default.
 - Quick buttons load from adjacent `ingredients.json`, grouped in its top-level
   property order. Each property contains an array of `{"value":"gin","label":"Gin"}`
   entries: `value` is the ingredient search term; `label` is the displayed text.
@@ -65,6 +65,9 @@ python3 pages/build.py
   previously loaded groups.
 - Open a recipe for original measures, author annotations, preparation and
   source links. **Escape** closes the dialog.
+- Use **Layout** to switch between the expanded recipe cards and a compact,
+  four-column list of recipe names. The compact grid uses fewer columns on
+  smaller screens.
 - **Show more recipes** loads another 24 records without another network request.
 
 ## Recipe links
@@ -96,7 +99,7 @@ node --test search.test.cjs ingredients.test.cjs
 ```
 
 Tests use the actual adjacent dataset and check name/ingredient combinations,
-multiple ingredients, accents, numbered variants, sorting, reset semantics,
+multiple ingredients, accents, numbered variants, A-Z ordering, reset semantics,
 alphabet initials, type filtering, preparation-string validation, and malformed input. No test dependencies are required. Ingredient checks cover dynamic category order/labels, empty groups, invalid configuration and duplicate search values.
 
 The app reads the JSON files without modifying them.

@@ -18,6 +18,20 @@ test("all supplied records remain available, including preparations", () => {
   assert.ok(all.every(recipe => !Object.hasOwn(recipe, "preparation_source_text")));
   assert.ok(!Object.hasOwn(data.coverage, "recipes_with_review_notes"));
 });
+test("Cubano Cocktail preserves its supplied ingredients", () => {
+  const recipe = data.recipes.find(item => item.name === "Cubano Cocktail");
+  assert.ok(recipe);
+  assert.equal(recipe.recipe_type, "drink");
+  assert.deepEqual(recipe.ingredients.map(item => item.original_text), [
+    "1/2 Gin",
+    "1/2 Vermouth",
+    "4 Drops Kummel",
+    "4 Drops Charbreaux",
+    "2 Drops Pineapple Syrup",
+  ]);
+  assert.equal(recipe.preparation, "");
+  assert.deepEqual(recipe.source_urls, []);
+});
 test("names match case-insensitively with every word, including numbered variants", () => {
   assert.ok(search(index, { name: "hAnKy pAnKy" }).some(recipe => recipe.name.includes("Hanky Panky")));
   const alexanders = search(index, { name: "Alexander Cocktail" });
@@ -76,12 +90,15 @@ test("Orange juice searches do not match Orange bitters alone", () => {
     }
   }
 });
-test("filters reset, sort reverses by name, and no-results is an empty array", () => {
+test("results always sort A-Z and no-results is an empty array", () => {
   search(index, { name: "missing cocktail xyz" });
-  assert.equal(search(index, { name: "", ingredients: "", type: "all" }).length, index.length);
-  const az = search(index).map(recipe => recipe.name);
-  const za = search(index, { sort: "za" }).map(recipe => recipe.name);
-  assert.deepEqual(za, [...az].reverse());
+  const all = search(index, { name: "", ingredients: "", type: "all" });
+  assert.equal(all.length, index.length);
+  const expected = [...all].sort((a, b) =>
+    a.name.localeCompare(b.name, "en", { sensitivity: "base", numeric: true })
+    || a.id.localeCompare(b.id));
+  assert.deepEqual(all, expected);
+  assert.deepEqual(search(index, { type: "all", sort: "za" }), all);
   assert.deepEqual(search(index, { ingredients: "nonexistentingredientxyz" }), []);
 });
 test("type filters do not misclassify other records", () => {

@@ -53,10 +53,9 @@
       && ingredients.every(term => entry.ingredients.includes(term))
       && (!filters.type || filters.type === "all" || entry.recipe.recipe_type === filters.type)
     ).map(entry => entry.recipe);
-    const direction = filters.sort === "za" ? -1 : 1;
-    return result.sort((a, b) => direction * (
+    return result.sort((a, b) =>
       a.name.localeCompare(b.name, "en", { sensitivity: "base", numeric: true })
-      || a.id.localeCompare(b.id)));
+      || a.id.localeCompare(b.id));
   }
   const api = { normalize, ingredientTerms, validateCollection, buildIndex, search };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
