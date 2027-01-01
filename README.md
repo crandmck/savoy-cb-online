@@ -48,7 +48,7 @@ python3 pages/build.py
   space-separated word. Selecting Gin, Lemon and Bitters requires all three,
   even when they appear in different ingredient entries.
 - Matches are case- and accent-insensitive substrings; `creme` matches `crème`.
-  Ingredient search includes raw text and source-author measures/substitutions.
+  Ingredient search includes supplied ingredient text and source-author measures/substitutions.
   It does not infer ingredient synonyms or claim a drink is makeable from only
   your list. Garnishes mentioned only in instructions are not ingredient matches.
 - Ingredient buttons toggle filters; selected buttons show a minus sign and
@@ -64,7 +64,8 @@ python3 pages/build.py
   picker without blocking recipe search. Invalid replacements preserve the
   previously loaded groups.
 - Open a recipe for original measures, author annotations, preparation and
-  source links. **Escape** closes the dialog.
+  source links. Ingredient names covered by the Unusual Ingredients page link
+  directly to their explanations. **Escape** closes the dialog.
 - Use **Layout** to switch between the expanded recipe cards and a compact,
   four-column list of recipe names. The compact grid uses fewer columns on
   smaller screens.

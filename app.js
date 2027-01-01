@@ -2,6 +2,7 @@
   "use strict";
   const { normalize, ingredientTerms, validateCollection, buildIndex, search } = window.SavoySearch;
   const { ingredientGroups } = window.SavoyIngredients;
+  const { unusualIngredientHref } = window.SavoyUnusualIngredientLinks;
   const $ = id => document.getElementById(id);
   const pageSize = 105;
   let collection = null;
@@ -96,7 +97,7 @@
       else link.removeAttribute("aria-current");
     });
     const typeLabel = selectedType === "ingredient_preparation" ? "Ingredient preparations" : "Recipes";
-    $("results-heading").textContent = selectedLetter ? `Cocktails that start with ${selectedLetter}` : typeLabel;
+    $("results-heading").textContent = selectedLetter ? `Drinks that start with ${selectedLetter}` : typeLabel;
     if ($("name-search").value.trim()) tags.push(`Name: ${$("name-search").value.trim()}`);
     terms.forEach(term => tags.push(`Ingredient: ${term}`));
     tags.push(typeLabel);
@@ -125,7 +126,7 @@
 
       const heading = element("h3");
       heading.append(recipeLink(recipe));
-      const ingredientNames = recipe.ingredients.map(item => item.ingredient || item.original_text || item.raw);
+      const ingredientNames = recipe.ingredients.map(item => item.ingredient || item.original_text);
       const preview = ingredientNames.slice(0, 4).join(" \u00b7 ") + (ingredientNames.length > 4 ? " \u00b7 \u2026" : "");
       body.append(meta, heading, element("p", "card-ingredients", preview));
       const bottom = element("div", "card-bottom");
@@ -154,7 +155,17 @@
     const ingredients = element("ul", "ingredient-list");
     recipe.ingredients.forEach(item => {
       const row = element("li");
-      row.append(element("span", "ingredient-original", item.original_text || item.raw || item.ingredient));
+      const ingredientText = item.original_text || item.ingredient;
+      const ingredientLink = unusualIngredientHref(item.ingredient);
+      const original = element("span", "ingredient-original");
+      if (ingredientLink) {
+        const link = element("a", "unusual-ingredient-link", ingredientText);
+        link.href = ingredientLink;
+        original.append(link);
+      } else {
+        original.textContent = ingredientText;
+      }
+      row.append(original);
       const annotations = strings(item.annotations);
       // Add annotations if they exist
       if (annotations.length) row.append(element("span", "annotation", `${annotations.join("; ")}`));
@@ -424,7 +435,7 @@
     }
   }); */
   $("show-more").addEventListener("click", () => { shown += pageSize; renderCards(); });
-  $("about-button").addEventListener("click", () => { populateAbout(); $("about-dialog").showModal(); });
+  //$("about-button").addEventListener("click", () => { populateAbout(); $("about-dialog").showModal(); });
   $("copy-recipe-link").addEventListener("click", copyRecipeLink);
   $("close-recipe").addEventListener("click", () => $("recipe-dialog").close());
   $("close-about").addEventListener("click", () => $("about-dialog").close());

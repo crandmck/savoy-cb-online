@@ -23,7 +23,7 @@
         throw new Error(`Recipe ${index + 1} needs preparation as a text string; use an empty string when unavailable.`);
       }
       for (const ingredient of recipe.ingredients) {
-        if (!ingredient || !["raw", "original_text", "ingredient"].some(key =>
+        if (!ingredient || !["original_text", "ingredient"].some(key =>
           typeof ingredient[key] === "string" && ingredient[key].trim())
           || (ingredient.annotations !== undefined && (!Array.isArray(ingredient.annotations)
             || ingredient.annotations.some(value => typeof value !== "string")))) {
@@ -40,7 +40,7 @@
       initial: normalize(recipe.name).charAt(0),
       name: normalize(recipe.name),
       ingredients: normalize(recipe.ingredients.map(item =>
-        [item.ingredient, item.original_text, item.raw, ...(item.annotations || [])].filter(Boolean).join(" ")).join(" ")),
+        [item.ingredient, item.original_text, ...(item.annotations || [])].filter(Boolean).join(" ")).join(" ")),
     }));
   }
   function search(index, filters = {}) {

@@ -1,55 +1,59 @@
 {
   "base_spirits": [
-    { "value": "gin", "label": "Gin" },
-    { "value": "whisky", "label": "Whisky" },
-    { "value": "bourbon", "label": "Bourbon" },
-    { "value": "vodka", "label": "Vodka" },
-    { "value": "brandy", "label": "Brandy" },
-    { "value": "cognac", "label": "Cognac" },
+    { "value": "apple_brandy", "label": "Apple Brandy" },    
     { "value": "armagnac", "label": "Armagnac" },
-    { "value": "calvados", "label": "Calvados (Apple Brandy)" },
+    { "value": "bourbon", "label": "Bourbon" },
+    { "value": "brandy", "label": "Brandy" },
+    { "value": "gin", "label": "Gin" },
     { "value": "rum", "label": "Rum" },
-    { "value": "rye_whisky", "label": "Rye Whisky" }
+    { "value": "rye_whisky", "label": "Rye Whisky" },
+    { "value": "vodka", "label": "Vodka" },
+    { "value": "whisky", "label": "Whisky" }
   ],
-  "citrus": [
-    { "value": "lemon", "label": "Lemon" },
-    { "value": "orange juice", "label": "Orange juice" },
-    { "value": "lime", "label": "Lime" },
-    { "value": "grapefruit", "label": "Grapefruit" }
-  ],
+
   "liqueurs": [
-    { "value": "triple_sec", "label": "Triple Sec" },
-    { "value": "campari", "label": "Campari" },
-    { "value": "aperol", "label": "Aperol" },
+    { "value": "absinthe", "label": "Absinthe" },
     { "value": "amaro", "label": "Amaro" },
+    { "value": "aperol", "label": "Aperol" },
+    { "value": "campari", "label": "Campari" },
     { "value": "chartreuse", "label": "Chartreuse" },
+    { "value": "cherry_brandy", "label": "Cherry Brandy" },
     { "value": "cointreau", "label": "Cointreau" },
+    { "value": "creme_de_cacao", "label": "Crème de Cacao" },
+    { "value": "creme_de_menthe", "label": "Crème de Menthe" },
+    { "value": "creme_de_violette", "label": "Crème de Violette" },
+    { "value": "curacao", "label": "Curaçao" },
     { "value": "grand_marnier", "label": "Grand Marnier" },
     { "value": "limoncello", "label": "Limoncello" },
-    { "value": "creme_de_cacao", "label": "Crème de Cacao" },
-    { "value": "creme_de_violette", "label": "Creme de Violette" },
-    { "value": "creme_de_menthe", "label": "Creme de Menthe" },
-    { "value": "absinthe", "label": "Absinthe" },
+    { "value": "maraschino", "label": "Maraschino" },
     { "value": "swedish_punch", "label": "Swedish Punch" },
-    { "value": "cherry_brandy", "label": "Cherry Brandy" }
+    { "value": "triple_sec", "label": "Triple Sec" }
   ],
+
+  "citrus": [
+    { "value": "grapefruit", "label": "Grapefruit" },
+    { "value": "lemon", "label": "Lemon" },
+    { "value": "lime", "label": "Lime" },
+    { "value": "orange juice", "label": "Orange juice" }
+  ],
+
   "mixers": [
-    { "value": "soda", "label": "Soda" },
-    { "value": "tonic", "label": "Tonic Water" },
+    { "value": "cola", "label": "Cola" },
     { "value": "ginger_beer", "label": "Ginger Beer" },
-    { "value": "cola", "label": "Cola" }
+    { "value": "soda", "label": "Soda" },
+    { "value": "tonic", "label": "Tonic Water" }
 
   ],
   "other": [
-    { "value": "vermouth_italian", "label": "Italian Vermouth" },
-    { "value": "vermouth_french", "label": "French Vermouth" },
-    { "value": "lillet", "label": "Kina Lillet" },
-    { "value": "sherry", "label": "Sherry" },
-    { "value": "port", "label": "Port" },
-    { "value": "dubonnet", "label": "Dubonnet" },
-    { "value": "grenadine", "label": "Grenadine" },
     { "value": "bitters", "label": "Angostura bitters" },
+    { "value": "dubonnet", "label": "Dubonnet" },
+    { "value": "vermouth_french", "label": "French Vermouth" },
+    { "value": "grenadine", "label": "Grenadine" },
+    { "value": "vermouth_italian", "label": "Italian Vermouth" },
+    { "value": "lillet", "label": "Kina Lillet" },
+    { "value": "kirsch", "label": "Kirsch" },
     { "value": "orange_bitters", "label": "Orange bitters" },
-    { "value": "kirsch", "label": "Kirsch" }
+    { "value": "port", "label": "Port" },
+    { "value": "sherry", "label": "Sherry" }
   ]
 }

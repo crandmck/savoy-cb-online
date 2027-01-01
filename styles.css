@@ -1,4 +1,5 @@
 @charset "UTF-8";
+.unusual-ingredient-link{text-decoration-style:dotted;text-decoration-color:#8c9a83}.unusual-ingredient-link:hover{color:var(--green);text-decoration-style:solid}
 .preparation-text{white-space:pre-line;overflow-wrap:anywhere}
 .recipe-link-status{font-size:12px;color:var(--orange);margin:0 0 16px}
 #result-layout-label{font-size:10px;color:var(--muted);display:flex;gap:10px;align-items:center;white-space:nowrap;letter-spacing:normal;font-weight:400;margin:0}

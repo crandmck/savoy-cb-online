@@ -1,6 +1,6 @@
 # Unusual Ingredients
 
-Some of the recipes have ingredients that are no longer available (or known), have changed over time, or are difficult to find. While cocktail enthusiasts have resurrected some of these (such as Swedish Punch), others (such as _Hercules_) are not commercially available. However, you can make the ingredient yourself following the ### Ingredient Preparations###  recipes.  
+Some of the recipes have ingredients that are no longer available (or known), have changed over time, or are difficult to find. While cocktail enthusiasts have resurrected some of these (such as Swedish Punch), others (such as _Hercules_) are not commercially available. However, you can make the ingredient yourself following the **Ingredient Preparations** recipes.  
 
 <hr center width="50%">
 
@@ -10,11 +10,11 @@ An apricot-based brandy or liqueur traditionally produced in Switzerland and Fra
 
 ### Absinthe Bitters
 
-Many old cocktail books include recipes for “Gin and Wormwood," which may be close to this: Put three to four sprigs of wormwood into a pitcher, and pour over them a bottle of gin, let it stand for three weeks, then remove the wormwood.
+While the exact nature of "absinthe bitters" is not known, many old cocktail books include recipes for “Gin and Wormwood," which may be similar. See the recipe in [Ingredient Preparations](index.html?recipe=absinthe-bitters-3f8e5c7d9b).
 
 ### Amer Picon
 
-A French bitter aperitif. For some reason Diageo refuses to import it into the US. Substitutes include Torani Amer and Amer CioCiaro, or see the recipe in ### Ingredient Preparations### .
+A French bitter aperitif. For some reason Diageo refuses to import it into the US. Substitutes include Torani Amer and Amer CioCiaro, or see the recipe in [Ingredient Preparations](index.html?recipe=amer-picon-7ad50f08f2).
 
 ### Anís del Oso
 
@@ -78,7 +78,7 @@ A sweet, non-alcoholic syrup made from red currants ("groseilles" in French). It
 
 ### Hercules
 
-A now-defunct brand of red wine-based aperitif infused with yerba maté and other herbs.  Its exact original flavor remains elusive due to a lack of available samples. No commercial reproductions exist, but see ### Ingredient Preparations###  for several recipes to reconstruct it.
+A now-defunct brand of red wine-based aperitif infused with yerba maté and other herbs.  Its exact original flavor remains elusive due to a lack of available samples. No commercial reproductions exist, but the  **Ingredient Preparations** has [several recipes](index.html?recipe=hercules-1-bbbf728909) to reconstruct it.
 
 ### Kina Lillet
 

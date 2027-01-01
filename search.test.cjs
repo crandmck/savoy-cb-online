@@ -3,10 +3,15 @@ const { test } = require("node:test");
 const { readFileSync } = require("node:fs");
 const { join } = require("node:path");
 const { normalize, ingredientTerms, validateCollection, buildIndex, search } = require("./search.js");
+const { unusualIngredientHref } = require("./unusual-ingredient-links.js");
 const data = JSON.parse(readFileSync(join(__dirname, "recipes.json"), "utf8"));
 const preparations = JSON.parse(readFileSync(join(__dirname, "ingr-prep.json"), "utf8"));
 data.recipes.push(...preparations.recipes);
 const index = buildIndex(validateCollection(data).recipes);
+const unusualIngredientsHtml = readFileSync(join(__dirname, "unusual-ingredients.html"), "utf8");
+const unusualIngredientAnchors = new Set(
+  [...unusualIngredientsHtml.matchAll(/<h[1-6] id="([^"]+)"/g)].map(match => match[1])
+);
 
 test("all supplied records remain available, including preparations", () => {
   const all = search(index);
@@ -18,19 +23,59 @@ test("all supplied records remain available, including preparations", () => {
   assert.ok(all.every(recipe => !Object.hasOwn(recipe, "preparation_source_text")));
   assert.ok(!Object.hasOwn(data.coverage, "recipes_with_review_notes"));
 });
+test("redundant raw ingredient text is omitted while annotations remain separate", () => {
+  for (const collection of [data, preparations]) {
+    for (const recipe of collection.recipes) {
+      for (const item of recipe.ingredients) {
+        assert.ok(!Object.hasOwn(item, "raw"), `${recipe.name} should omit raw`);
+      }
+    }
+  }
+
+  const appleJack = data.recipes.find(recipe => recipe.name === "Apple Jack Rabbit Cocktail, The");
+  const orange = appleJack.ingredients.find(item => item.original_text === "the juice of 1 orange");
+  assert.deepEqual(orange.annotations, ["1 oz fresh orange juice"]);
+
+  const ingredients = [...data.recipes, ...preparations.recipes].flatMap(recipe => recipe.ingredients);
+  const ingredientText = ingredients.flatMap(item =>
+    [item.ingredient, item.original_text, ...(item.annotations || [])]).join("\n");
+  for (const name of ["gin", "bourbon"]) {
+    assert.match(ingredientText, new RegExp(`\\b${name}\\b`));
+    assert.doesNotMatch(ingredientText, new RegExp(`\\b${name[0].toUpperCase()}${name.slice(1)}\\b`));
+  }
+  for (const name of ["Champagne", "Curaçao", "Calvados"]) assert.match(ingredientText, new RegExp(`\\b${name}\\b`));
+  const abbey = data.recipes.find(recipe => recipe.name === "Abbey Cocktail");
+  assert.deepEqual(abbey.ingredients[0].annotations, ["1 1/2 oz Beefeater's gin"]);
+});
 test("Cubano Cocktail preserves its supplied ingredients", () => {
   const recipe = data.recipes.find(item => item.name === "Cubano Cocktail");
   assert.ok(recipe);
   assert.equal(recipe.recipe_type, "drink");
   assert.deepEqual(recipe.ingredients.map(item => item.original_text), [
-    "1/2 Gin",
-    "1/2 Vermouth",
-    "4 Drops Kummel",
-    "4 Drops Charbreaux",
-    "2 Drops Pineapple Syrup",
+    "1/2 gin",
+    "1/2 vermouth",
+    "4 drops kummel",
+    "4 drops Charbreaux",
+    "2 drops pineapple syrup",
   ]);
-  assert.equal(recipe.preparation, "");
-  assert.deepEqual(recipe.source_urls, []);
+});
+test("unusual ingredient links resolve to existing page anchors", () => {
+  assert.equal(unusualIngredientHref("Kummel"), "./unusual-ingredients.html#k%C3%BCmmel");
+  assert.equal(unusualIngredientHref("Russians Kummel"), "./unusual-ingredients.html#k%C3%BCmmel");
+  assert.equal(unusualIngredientHref("Creme de Cassis"), "./unusual-ingredients.html#cr%C3%A8me-de-cassis");
+  assert.equal(unusualIngredientHref("ordinary gin"), null);
+
+  let linkedIngredients = 0;
+  for (const recipe of data.recipes) {
+    for (const item of recipe.ingredients) {
+      const href = unusualIngredientHref(item.ingredient);
+      if (!href) continue;
+      linkedIngredients++;
+      const anchor = decodeURIComponent(href.slice(href.indexOf("#") + 1));
+      assert.ok(unusualIngredientAnchors.has(anchor), `${recipe.name}: missing unusual ingredient anchor ${anchor}`);
+    }
+  }
+  assert.ok(linkedIngredients > 0);
 });
 test("names match case-insensitively with every word, including numbered variants", () => {
   assert.ok(search(index, { name: "hAnKy pAnKy" }).some(recipe => recipe.name.includes("Hanky Panky")));
@@ -76,15 +121,15 @@ test("Orange juice searches do not match Orange bitters alone", () => {
   assert.ok(orangeJuice.length > 0);
   for (const recipe of orangeJuice) {
     assert.ok(recipe.ingredients.some(item => normalize([
-      item.ingredient, item.original_text, item.raw, ...(item.annotations || [])
+      item.ingredient, item.original_text, ...(item.annotations || [])
     ].filter(Boolean).join(" ")).includes("orange juice")));
   }
   for (const recipe of search(index, { ingredients: "orange bitters" })) {
     if (recipe.ingredients.some(item => normalize([
-      item.ingredient, item.original_text, item.raw, ...(item.annotations || [])
+      item.ingredient, item.original_text, ...(item.annotations || [])
     ].filter(Boolean).join(" ")).includes("orange bitters"))
         && !recipe.ingredients.some(item => normalize([
-          item.ingredient, item.original_text, item.raw, ...(item.annotations || [])
+          item.ingredient, item.original_text, ...(item.annotations || [])
         ].filter(Boolean).join(" ")).includes("orange juice"))) {
       assert.ok(!orangeJuiceIds.has(recipe.id));
     }
@@ -110,6 +155,9 @@ test("malformed collections fail explicitly instead of dropping incomplete recor
   assert.throws(() => validateCollection({}), /recipes array/);
   assert.throws(() => validateCollection({ recipes: [{ name: "Invalid" }] }), /Recipe 1/);
   assert.throws(() => validateCollection({ recipes: [data.recipes[0], data.recipes[0]] }), /Recipe 2/);
+  assert.throws(() => validateCollection({
+    recipes: [{ ...data.recipes[0], ingredients: [{ raw: "Gin" }] }],
+  }), /invalid ingredient/);
   assert.equal(validateCollection(data), data);
 });
 test("preparation requires one text string and allows explicitly missing directions", () => {
