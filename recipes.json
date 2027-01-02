@@ -1,12 +1,4 @@
 {
-  "notes": [
-    "Recipes originally from the Savoy Cocktail Book."
-  ],
-  "coverage": {
-    "index_linked_posts": 909,
-    "unresolved_posts": 41,
-    "complete_recipe_extraction_claimed": false
-  },
   "recipes": [
     {
       "id": "abbey-cocktail-3ce126e4ea",
@@ -38,8 +30,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Angostura bitters",
-          "ingredient": "dash Angostura bitters",
+          "original_text": "Dash Angostura bitters",
+          "ingredient": "Dash Angostura bitters",
           "annotations": [],
           "origin": "source_formula"
         }
@@ -148,13 +140,7 @@
         {
           "original_text": "1 liqueur glass absinthe",
           "ingredient": "absinthe",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "original_text": "A couple questions come up right away. first off, how much is a liqueur glass?",
-          "ingredient": "A couple questions come up right away. first off, how much is a liqueur glass?",
-          "annotations": [],
+          "annotations": ["2 oz absinthe"],
           "origin": "source_formula"
         }
       ],
@@ -386,8 +372,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Regan’s orange bitters",
-          "ingredient": "dash Regan’s orange bitters",
+          "original_text": "Dash Regan’s orange bitters",
+          "ingredient": "Dash Regan’s orange bitters",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -670,7 +656,7 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "lemon peel",
+          "original_text": "Lemon peel",
           "ingredient": "lemon peel",
           "annotations": [],
           "origin": "source_formula"
@@ -724,8 +710,8 @@
       "source_url": "http://savoystomp.flannestad.com/2007/11/26/allen-special-cocktail/index.html",
       "ingredients": [
         {
-          "original_text": "dash lemon juice",
-          "ingredient": "dash lemon juice",
+          "original_text": "Dash lemon juice",
+          "ingredient": "Dash lemon juice",
           "annotations": [
             "juice 1/6 lemon"
           ],
@@ -1531,7 +1517,7 @@
       "ingredients": [
         {
           "original_text": "3/4 wineglass rye or Canadian Club whisky",
-          "ingredient": "rye or Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "1 1/2 oz Sazerac straight rye"
           ],
@@ -2465,7 +2451,7 @@
           "original_text": "1 tablespoon of vanilla flavouring",
           "ingredient": "vanilla flavouring",
           "annotations": [
-            "dash vanilla extract"
+            "Dash vanilla extract"
           ],
           "origin": "source_formula"
         }
@@ -2504,8 +2490,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash rich simple syrup",
-          "ingredient": "dash rich simple syrup",
+          "original_text": "Dash rich simple syrup",
+          "ingredient": "Dash rich simple syrup",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -2758,8 +2744,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash lemon juice",
-          "ingredient": "dash lemon juice",
+          "original_text": "Dash lemon juice",
+          "ingredient": "Dash lemon juice",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -2787,7 +2773,7 @@
           "original_text": "1 dash orange bitters",
           "ingredient": "orange bitters",
           "annotations": [
-            "dash Fee’s orange bitters, dash Regan’s orange bitters"
+            "Dash Fee’s orange bitters, dash Regan’s orange bitters"
           ],
           "origin": "source_formula"
         },
@@ -2801,7 +2787,7 @@
         },
         {
           "original_text": "1/3 Gancia Italian vermouth",
-          "ingredient": "Gancia Italian vermouth",
+          "ingredient": "Italian vermouth",
           "annotations": [
             "3/4 oz Carpano Antica vermouth"
           ],
@@ -2975,7 +2961,7 @@
         },
         {
           "original_text": "1/3 white Curaçao",
-          "ingredient": "white Curaçao",
+          "ingredient": "Curaçao",
           "annotations": [
             "1/2 oz Brizard orange Curaçao"
           ],
@@ -2990,8 +2976,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Regan’s orange bitters",
-          "ingredient": "dash Regan’s orange bitters",
+          "original_text": "Dash Regan’s orange bitters",
+          "ingredient": "Dash Regan’s orange bitters",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -3024,8 +3010,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Angostura bitters",
-          "ingredient": "dash Angostura bitters",
+          "original_text": "Dash Angostura bitters",
+          "ingredient": "Dash Angostura bitters",
           "annotations": [],
           "origin": "source_formula"
         }
@@ -3042,8 +3028,8 @@
       "source_url": "http://savoystomp.flannestad.com/2008/04/22/block-and-fall-cocktail/index.html",
       "ingredients": [
         {
-          "original_text": "1/6 anis del Oso or absinthe",
-          "ingredient": "anis del Oso or absinthe",
+          "original_text": "1/6 Anís del Oso or absinthe",
+          "ingredient": "Anís del Oso or absinthe",
           "annotations": [
             "1/2 oz verte de Fougerolles absinthe"
           ],
@@ -3605,7 +3591,7 @@
         },
         {
           "original_text": "1/3 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "1 oz Forty Creek Barrel Select"
           ],
@@ -3694,8 +3680,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Regan’s orange bitters",
-          "ingredient": "dash Regan’s orange bitters",
+          "original_text": "Dash Regan’s orange bitters",
+          "ingredient": "Dash Regan’s orange bitters",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -3720,7 +3706,7 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "whites of 2 eggs",
+          "original_text": "Whites of 2 eggs",
           "ingredient": "whites of 2 eggs",
           "annotations": [],
           "origin": "source_formula"
@@ -4648,8 +4634,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "ginger ale, to fill",
-          "ingredient": "ginger ale, to fill",
+          "original_text": "ginger ale or ginger beer to fill",
+          "ingredient": "ginger ale or ginger beer",
           "annotations": [
             "Reed's ginger Brew"
           ],
@@ -4819,9 +4805,9 @@
         },
         {
           "original_text": "1/3 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
-            "1 oz 40 Creek barrel select"
+            "1 oz Forty Creek barrel select"
           ],
           "origin": "source_formula"
         },
@@ -4983,14 +4969,14 @@
         },
         {
           "original_text": "1 glass Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "2 oz Sazerac straight rye whiskey"
           ],
           "origin": "source_formula"
         }
       ],
-      "preparation": "Shake well, strain into long tumbler (1/3 filled with ice) and fill with Ginger Ale (Reed’s Ginger Brew).",
+      "preparation": "Shake well, strain into long tumbler (1/3 filled with ice) and fill with ginger ale (Reed’s Ginger Brew).",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2008/06/09/cablegram-cocktail/index.html"
@@ -5299,9 +5285,9 @@
         },
         {
           "original_text": "1 glass Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
-            "2 oz 40 Creek barrel select"
+            "2 oz Forty Creek barrel select"
           ],
           "origin": "source_formula"
         }
@@ -5377,9 +5363,9 @@
         },
         {
           "original_text": "1/2 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
-            "1 1/2 oz 40 Creek barrel select"
+            "1 1/2 oz Forty Creek barrel select"
           ],
           "origin": "source_formula"
         }
@@ -5523,7 +5509,7 @@
           "original_text": "1 dessertspoonful kirsch",
           "ingredient": "kirsch",
           "annotations": [
-            "dash Trimbach kirsch"
+            "Dash Trimbach kirsch"
           ],
           "origin": "source_formula"
         },
@@ -5837,7 +5823,7 @@
           "original_text": "1 tablespoon dry Curaçao",
           "ingredient": "dry Curaçao",
           "annotations": [
-            "dash Curaçao"
+            "Dash Curaçao"
           ],
           "origin": "source_formula"
         },
@@ -6050,7 +6036,7 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Pierre Ferrand Cognac",
+          "original_text": "Dash Pierre Ferrand Cognac",
           "ingredient": "brandy",
           "annotations": [],
           "origin": "author_parenthetical_addition"
@@ -6897,9 +6883,9 @@
         },
         {
           "original_text": "1 glass Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
-            "1 3/4 oz 40 Creek barrel select whisky, 1/4 oz Buffalo Trace bourbon"
+            "1 3/4 oz Forty Creek barrel select whisky, 1/4 oz Buffalo Trace bourbon"
           ],
           "origin": "source_formula"
         }
@@ -7399,7 +7385,7 @@
       "ingredients": [
         {
           "original_text": "1/2 rye or Canadian Club whisky",
-          "ingredient": "rye or Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "1 oz Sazerac straight rye whiskey"
           ],
@@ -7845,8 +7831,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Regan’s orange bitters",
-          "ingredient": "dash Regan’s orange bitters",
+          "original_text": "Dash Regan’s orange bitters",
+          "ingredient": "Dash Regan’s orange bitters",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -7864,7 +7850,7 @@
       "ingredients": [
         {
           "original_text": "1/2 rye or Canadian Club whisky",
-          "ingredient": "rye or Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "1 oz Rittenhouse bonded rye whiskey"
           ],
@@ -8438,7 +8424,7 @@
           "original_text": "1/3 Kina Lillet",
           "ingredient": "Kina Lillet",
           "annotations": [
-            "3/4 oz Kina Lillet Approximation"
+            "3/4 oz Cocchi Americano"
           ],
           "origin": "source_formula"
         },
@@ -9113,7 +9099,7 @@
           "origin": "source_formula"
         }
       ],
-      "preparation": "Shake well and strain into long tumbler and fill with Ginger Beer (Bundaberg).",
+      "preparation": "Shake well and strain into long tumbler and fill with ginger beer (Bundaberg).",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2008/08/24/desert-healer-cocktail/index.html"
@@ -9452,7 +9438,7 @@
           "original_text": "2 lumps sugar",
           "ingredient": "sugar",
           "annotations": [
-            "dash Depaz cane syrup"
+            "Dash Depaz cane syrup"
           ],
           "origin": "source_formula"
         },
@@ -9460,7 +9446,7 @@
           "original_text": "1 Small teaspoon Angostura bitters",
           "ingredient": "Small teaspoon Angostura bitters",
           "annotations": [
-            "dash Angostura"
+            "Dash Angostura"
           ],
           "origin": "source_formula"
         },
@@ -9468,7 +9454,7 @@
           "original_text": "1 Small teaspoon lemon juice",
           "ingredient": "Small teaspoon lemon juice",
           "annotations": [
-            "dash lemon juice"
+            "Dash lemon juice"
           ],
           "origin": "source_formula"
         },
@@ -9484,7 +9470,7 @@
           "original_text": "1 Small teaspoonful Curaçao",
           "ingredient": "Small teaspoonful Curaçao",
           "annotations": [
-            "dash Brizard orange Curaçao"
+            "Dash Brizard orange Curaçao"
           ],
           "origin": "source_formula"
         },
@@ -9492,7 +9478,7 @@
           "original_text": "2 teaspoonsful creme de menthe",
           "ingredient": "creme de menthe",
           "annotations": [
-            "dash Brizard creme de menthe"
+            "Dash Brizard creme de menthe"
           ],
           "origin": "source_formula"
         },
@@ -9534,7 +9520,7 @@
           "original_text": "1 dash grape juice",
           "ingredient": "grape juice",
           "annotations": [
-            "dash Twin Hill Ranch grape juice"
+            "Dash Twin Hill Ranch grape juice"
           ],
           "origin": "source_formula"
         }
@@ -9598,7 +9584,7 @@
           "original_text": "1 dash absinthe",
           "ingredient": "absinthe",
           "annotations": [
-            "dash verte de Fougerolles absinthe"
+            "Dash verte de Fougerolles absinthe"
           ],
           "origin": "source_formula"
         }
@@ -9753,8 +9739,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Miracle Mile sour cherry bitters",
-          "ingredient": "dash Miracle Mile sour cherry bitters",
+          "original_text": "Dash Miracle Mile sour cherry bitters",
+          "ingredient": "Dash Miracle Mile sour cherry bitters",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -9826,7 +9812,7 @@
           "original_text": "3 dashes orange bitters",
           "ingredient": "orange bitters",
           "annotations": [
-            "dash or two of Fee’s, dash or two of Regan’s"
+            "Dash or two of Fee’s, dash or two of Regan’s"
           ],
           "origin": "source_formula"
         }
@@ -9846,7 +9832,7 @@
           "original_text": "1 spoonful Curaçao",
           "ingredient": "Curaçao",
           "annotations": [
-            "dash Brizard orange Curaçao"
+            "Dash Brizard orange Curaçao"
           ],
           "origin": "source_formula"
         },
@@ -10442,7 +10428,7 @@
           "original_text": "2 dashes orange bitters",
           "ingredient": "orange bitters",
           "annotations": [
-            "dash Fee’s, dash Regan’s orange"
+            "Dash Fee’s, dash Regan’s orange"
           ],
           "origin": "source_formula"
         },
@@ -11106,9 +11092,9 @@
         },
         {
           "original_text": "3/4 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
-            "1 1/2 oz 40 Creek barrel select"
+            "1 1/2 oz Forty Creek barrel select"
           ],
           "origin": "source_formula"
         }
@@ -11725,8 +11711,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash maraschino liqueur",
-          "ingredient": "dash maraschino liqueur",
+          "original_text": "Dash maraschino liqueur",
+          "ingredient": "Dash maraschino liqueur",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -11810,7 +11796,7 @@
           "original_text": "1 glass dry gin",
           "ingredient": "dry gin",
           "annotations": [
-            "1 1/2 oz Mystery gin, 1/2 oz Beefeater’s gin"
+            "2 oz Beefeater’s gin"
           ],
           "origin": "source_formula"
         }
@@ -12045,8 +12031,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Fee’s mint bitters",
-          "ingredient": "dash Fee’s mint bitters",
+          "original_text": "Dash Fee’s mint bitters",
+          "ingredient": "Dash Fee’s mint bitters",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -12339,8 +12325,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash orange flower water",
-          "ingredient": "dash orange flower water",
+          "original_text": "Dash orange flower water",
+          "ingredient": "Dash orange flower water",
           "annotations": [],
           "origin": "source_formula"
         },
@@ -12849,8 +12835,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Regan’s orange bitters",
-          "ingredient": "dash Regan’s orange bitters",
+          "original_text": "Dash Regan’s orange bitters",
+          "ingredient": "Dash Regan’s orange bitters",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -12947,8 +12933,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Mesquite gum syrup",
-          "ingredient": "dash Mesquite gum syrup",
+          "original_text": "Dash Mesquite gum syrup",
+          "ingredient": "Dash Mesquite gum syrup",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -13272,7 +13258,7 @@
         },
         {
           "original_text": "2 dashes Miracle Mile gingerbread bitters",
-          "ingredient": "Miracle Mile gingerbread bitters",
+          "ingredient": "gingerbread bitters",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -13483,9 +13469,9 @@
         },
         {
           "original_text": "1/4 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
-            "1/2 oz 40 Creek barrel select"
+            "1/2 oz Forty Creek barrel select"
           ],
           "origin": "source_formula"
         },
@@ -13548,7 +13534,7 @@
           "origin": "source_formula"
         }
       ],
-      "preparation": "Use long tumbler and fill with Ginger Ale (Bruce Cost’s Ginger Beer).",
+      "preparation": "Use long tumbler and fill with ginger ale/beer.",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2011/09/06/highland-cooler/index.html"
@@ -13656,8 +13642,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Miracle Mile Forbidden bitters",
-          "ingredient": "dash Miracle Mile Forbidden bitters",
+          "original_text": "Dash Miracle Mile Forbidden bitters",
+          "ingredient": "bitters",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         },
@@ -13948,9 +13934,9 @@
         },
         {
           "original_text": "3/4 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
-            "1 1/2 oz 40 Creek barrel select whiskey"
+            "1 1/2 oz Forty Creek barrel select whiskey"
           ],
           "origin": "source_formula"
         }
@@ -14412,9 +14398,9 @@
       "ingredients": [
         {
           "original_text": "1/3 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
-            "3/4 oz 40 Creek barrel select, 1/4 oz Buffalo Trace bourbon"
+            "3/4 oz Forty Creek barrel select, 1/4 oz Buffalo Trace bourbon"
           ],
           "origin": "source_formula"
         },
@@ -14744,7 +14730,7 @@
         },
         {
           "original_text": "1 glass Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "2 oz Canadian Mist 1885 whisky"
           ],
@@ -15156,7 +15142,7 @@
       "ingredients": [
         {
           "original_text": "1 glass rye or Canadian Club whisky",
-          "ingredient": "rye or Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "2 oz bonded Rittenhouse rye whiskey"
           ],
@@ -15392,7 +15378,7 @@
           "original_text": "2 dashes orange bitters",
           "ingredient": "orange bitters",
           "annotations": [
-            "dash Fee’s, dash Regan’s orange bitters"
+            "Dash Fee’s, dash Regan’s orange bitters"
           ],
           "origin": "source_formula"
         }
@@ -15504,9 +15490,9 @@
         },
         {
           "original_text": "1 glass of Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
-            "1 3/4 oz 40 Creek barrel select, 1/4 oz Buffalo Trace bourbon"
+            "1 3/4 oz Forty Creek barrel select, 1/4 oz Buffalo Trace bourbon"
           ],
           "origin": "source_formula"
         }
@@ -15590,9 +15576,9 @@
         },
         {
           "original_text": "2/3 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
-            "1 1/4 oz 40 Creek barrel select, 1/4 oz Buffalo Trace bourbon"
+            "1 1/4 oz Forty Creek barrel select, 1/4 oz Buffalo Trace bourbon"
           ],
           "origin": "source_formula"
         }
@@ -15632,7 +15618,7 @@
         },
         {
           "original_text": "1 split of ginger ale",
-          "ingredient": "split of ginger ale",
+          "ingredient": "ginger ale or ginger beer",
           "annotations": [
             "Reed’s extra ginger Brew"
           ],
@@ -16018,7 +16004,7 @@
         },
         {
           "original_text": "1 split of ginger ale",
-          "ingredient": "split of ginger ale",
+          "ingredient": "ginger ale or ginger beer",
           "annotations": [
             "Fever Tree"
           ],
@@ -16199,8 +16185,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Angostura orange bitters",
-          "ingredient": "dash Angostura orange bitters",
+          "original_text": "Dash Angostura orange bitters",
+          "ingredient": "Dash Angostura orange bitters",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -16745,7 +16731,7 @@
           "origin": "source_formula"
         }
       ],
-      "preparation": "Fill tall glass with Ginger Ale (Fever Tree Ginger Ale).",
+      "preparation": "Fill tall glass with ginger ale (Fever Tree ginger ale).",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2009/03/04/mamie-taylor-cocktail/index.html"
@@ -16774,15 +16760,15 @@
         },
         {
           "original_text": "1/2 rye or Canadian Club whisky",
-          "ingredient": "rye or Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "1 1/2 oz Sazerac straight rye whiskey"
           ],
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Angostura bitters",
-          "ingredient": "dash Angostura bitters",
+          "original_text": "Dash Angostura bitters",
+          "ingredient": "Dash Angostura bitters",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -16897,8 +16883,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Angostura bitters",
-          "ingredient": "dash Angostura bitters",
+          "original_text": "Dash Angostura bitters",
+          "ingredient": "Dash Angostura bitters",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -16926,7 +16912,7 @@
           "original_text": "1/2 tablespoon powdered sugar",
           "ingredient": "powdered sugar",
           "annotations": [
-            "dash rich simple syrup"
+            "Dash rich simple syrup"
           ],
           "origin": "source_formula"
         },
@@ -17125,8 +17111,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash simple",
-          "ingredient": "dash simple",
+          "original_text": "Dash simple syrup",
+          "ingredient": "simple syrup",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -17432,7 +17418,7 @@
         },
         {
           "original_text": "1/2 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [],
           "origin": "source_formula"
         },
@@ -17635,14 +17621,14 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Angostura orange bitters",
-          "ingredient": "dash Angostura orange bitters",
+          "original_text": "Dash Angostura orange bitters",
+          "ingredient": "Dash Angostura orange bitters",
           "annotations": [],
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Angostura bitters",
-          "ingredient": "dash Angostura bitters",
+          "original_text": "Dash Angostura bitters",
+          "ingredient": "Dash Angostura bitters",
           "annotations": [],
           "origin": "source_formula"
         }
@@ -17711,8 +17697,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Angostura orange bitters",
-          "ingredient": "dash Angostura orange bitters",
+          "original_text": "Dash Angostura orange bitters",
+          "ingredient": "Dash Angostura orange bitters",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -17811,8 +17797,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Angostura orange bitters",
-          "ingredient": "dash Angostura orange bitters",
+          "original_text": "Dash Angostura orange bitters",
+          "ingredient": "Dash Angostura orange bitters",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -18192,7 +18178,7 @@
           "original_text": "1 glass Scotch whisky",
           "ingredient": "Scotch whisky",
           "annotations": [
-            "2 oz 40 Creek 3 grain Canadian whisky"
+            "2 oz Forty Creek 3 grain Canadian whisky"
           ],
           "origin": "source_formula"
         },
@@ -18265,8 +18251,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Angostura orange bitters",
-          "ingredient": "dash Angostura orange bitters",
+          "original_text": "Dash Angostura orange bitters",
+          "ingredient": "Dash Angostura orange bitters",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -18844,7 +18830,7 @@
         },
         {
           "original_text": "1/2 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "generous 1 oz Sazerac straight rye whiskey"
           ],
@@ -19144,7 +19130,7 @@
         },
         {
           "original_text": "1/2 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "1 oz Alberta Premium Canadian rye whisky"
           ],
@@ -19290,7 +19276,7 @@
         },
         {
           "original_text": "1 glass Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "2 oz Rittenhouse bonded"
           ],
@@ -19578,7 +19564,7 @@
           "original_text": "1 dash anisette",
           "ingredient": "anisette",
           "annotations": [
-            "dash or two Sambuca"
+            "Dash or two Sambuca"
           ],
           "origin": "source_formula"
         },
@@ -19857,8 +19843,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash simple syrup",
-          "ingredient": "dash simple syrup",
+          "original_text": "Dash simple syrup",
+          "ingredient": "Dash simple syrup",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -20308,7 +20294,7 @@
     },
     {
       "id": "nose-dive-cocktail-5df8428cd2",
-      "name": "Nose-Dive Cocktail",
+      "name": "Nose-Dive Cocktail, The",
       "source_url": "http://savoystomp.flannestad.com/2009/05/07/nose-dive-cocktail/index.html",
       "ingredients": [
         {
@@ -20328,19 +20314,18 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "water or ginger ale or other mixer, to fill",
-          "ingredient": "water or ginger ale or other mixer, to fill",
+          "original_text": "water, ginger ale or other mixer, to fill",
+          "ingredient": "water, ginger ale, ginger beer, or other mixer, to fill",
           "annotations": [
             "Fever Tree bitter lemon"
           ],
           "origin": "source_formula"
         }
       ],
-      "preparation": "The historical presentation places a small glass of gin and an olive inside a tumbler of mixer.",
+      "preparation": "Take the hooker of gin, place in it an olive, then deposit the glass carefully in the bottom of an ordinary tumbler. Fill the said tumbler with water, ginger ale, or what-have-you, until almost to the top of the small glass, the down the whole thing quickly.  That is, everything but the small glass.\n\nThis cocktail is very well known among pilots on American flying fields. ",
       "yield_text": null,
       "source_urls": [
-        "http://savoystomp.flannestad.com/2009/05/07/nose-dive-cocktail/index.html",
-        "http://savoystomp.flannestad.com/2008/12/12/savoy-cocktail-night-at-alembic/index.html"
+        "http://savoystomp.flannestad.com/2009/05/07/nose-dive-cocktail/index.html"
       ]
     },
     {
@@ -20438,7 +20423,7 @@
         },
         {
           "original_text": "1/3 ginger ale",
-          "ingredient": "ginger ale",
+          "ingredient": "ginger ale or ginger beer",
           "annotations": [
             "1 oz Bundaberg ginger beer"
           ],
@@ -20514,7 +20499,7 @@
         },
         {
           "original_text": "1 glass rye or Canadian Club whisky",
-          "ingredient": "rye or Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [],
           "origin": "source_formula"
         }
@@ -20532,7 +20517,7 @@
       "ingredients": [
         {
           "original_text": "1/3 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "1 oz Sazerac straight rye whiskey"
           ],
@@ -20792,7 +20777,7 @@
         },
         {
           "original_text": "1/2 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "1 oz Alberta Premium Canadian whisky"
           ],
@@ -20938,7 +20923,7 @@
           "original_text": "1 dessertspoonful sugar syrup or 1 heaped spoonful powdered sugar",
           "ingredient": "sugar syrup or 1 heaped spoonful powdered sugar",
           "annotations": [
-            "dash rich simple syrup"
+            "Dash rich simple syrup"
           ],
           "origin": "source_formula"
         },
@@ -21140,8 +21125,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Meyer lemon juice",
-          "ingredient": "dash Meyer lemon juice",
+          "original_text": "Dash Meyer lemon juice",
+          "ingredient": "Dash Meyer lemon juice",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -21257,7 +21242,7 @@
         },
         {
           "original_text": "1 glass Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "2 oz Canadian Mist 1885 Special reserve"
           ],
@@ -21362,8 +21347,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "1 glass anis del Oso",
-          "ingredient": "anis del Oso",
+          "original_text": "1 glass Anís del Oso",
+          "ingredient": "Anís del Oso",
           "annotations": [
             "1 1/2 oz Kubler absinthe"
           ],
@@ -21629,7 +21614,7 @@
           "original_text": "2 dashes creme de cassis",
           "ingredient": "creme de cassis",
           "annotations": [
-            "dash Brizard creme de cassis"
+            "Dash Brizard creme de cassis"
           ],
           "origin": "source_formula"
         },
@@ -21637,7 +21622,7 @@
           "original_text": "2 dashes Abricotine",
           "ingredient": "Abricotine",
           "annotations": [
-            "dash Rothman & Winter Orchard apricot"
+            "Dash Rothman & Winter Orchard apricot"
           ],
           "origin": "source_formula"
         },
@@ -22054,7 +22039,7 @@
           "origin": "source_formula"
         }
       ],
-      "preparation": "Place in tumbler (with ice, stir,) and fill up with ginger ale (Fentiman’s Ginger Beer).",
+      "preparation": "Place in tumbler (with ice, stir,) and fill up with ginger ale (Fentiman’s ginger beer).",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2009/07/19/philadelphia-scotsman-cocktail/index.html"
@@ -22533,7 +22518,7 @@
           "original_text": "1/2 dessertspoonful Angostura bitters",
           "ingredient": "Angostura bitters",
           "annotations": [
-            "dash Angostura bitters"
+            "Dash Angostura bitters"
           ],
           "origin": "source_formula"
         },
@@ -22541,7 +22526,7 @@
           "original_text": "1 dessertspoonful sugar syrup or Curaçao",
           "ingredient": "sugar syrup or Curaçao",
           "annotations": [
-            "dash Bols dry orange Curaçao"
+            "Dash Bols dry orange Curaçao"
           ],
           "origin": "source_formula"
         },
@@ -22685,7 +22670,7 @@
           "original_text": "1 dessertspoonful lemon juice",
           "ingredient": "lemon juice",
           "annotations": [
-            "dash lemon juice"
+            "Dash lemon juice"
           ],
           "origin": "source_formula"
         },
@@ -22693,7 +22678,7 @@
           "original_text": "1/2 dessertspoonful grenadine syrup",
           "ingredient": "grenadine syrup",
           "annotations": [
-            "dash grenadine"
+            "Dash grenadine"
           ],
           "origin": "source_formula"
         },
@@ -24243,7 +24228,7 @@
           "original_text": "A few dashes absinthe",
           "ingredient": "A few dashes absinthe",
           "annotations": [
-            "dash verte de Fougerolles absinthe"
+            "Dash verte de Fougerolles absinthe"
           ],
           "origin": "source_formula"
         }
@@ -25019,13 +25004,13 @@
           "original_text": "2 dashes grenadine",
           "ingredient": "grenadine",
           "annotations": [
-            "dash homemade grenadine"
+            "Dash homemade grenadine"
           ],
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Angostura",
-          "ingredient": "dash Angostura",
+          "original_text": "Dash Angostura",
+          "ingredient": "Dash Angostura",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -25367,7 +25352,7 @@
         },
         {
           "original_text": "1 glass Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "2 oz Wiser’s very old"
           ],
@@ -25437,7 +25422,7 @@
         },
         {
           "original_text": "1 glass rye or Canadian Club whisky",
-          "ingredient": "rye or Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "2 oz Thomas Handy rye"
           ],
@@ -25465,9 +25450,9 @@
         },
         {
           "original_text": "1/3 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
-            "3/4 oz 40 Creek three grain"
+            "3/4 oz Forty Creek three grain"
           ],
           "origin": "source_formula"
         },
@@ -26157,7 +26142,7 @@
         },
         {
           "original_text": "1 glass rye or Canadian Club whisky",
-          "ingredient": "rye or Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [],
           "origin": "source_formula"
         }
@@ -26191,7 +26176,7 @@
         },
         {
           "original_text": "2/3 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "1 1/2 oz rye whiskey"
           ],
@@ -26287,9 +26272,9 @@
         },
         {
           "original_text": "1/3 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
-            "3/4 oz 40 Creek three Grains"
+            "3/4 oz Forty Creek three Grains"
           ],
           "origin": "source_formula"
         },
@@ -26801,9 +26786,9 @@
         },
         {
           "original_text": "1/4 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
-            "1 1/2 oz 40 Creek 3 grain whisky"
+            "1 1/2 oz Forty Creek three-grain whisky"
           ],
           "origin": "source_formula"
         },
@@ -27630,7 +27615,7 @@
           "origin": "source_formula"
         }
       ],
-      "preparation": "Fill long (iced) tumbler with Ginger Ale (Sprecher Ginger Ale).",
+      "preparation": "Fill long (iced) tumbler with ginger ale (Sprecher ginger ale).",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2010/04/28/sleepy-head-cocktail/index.html"
@@ -28293,7 +28278,7 @@
         },
         {
           "original_text": "1/3 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "1 oz Thomas Handy rye whiskey"
           ],
@@ -29503,9 +29488,9 @@
         },
         {
           "original_text": "1/3 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
-            "3/4 oz 40 Creek 3 grain"
+            "3/4 oz Forty Creek 3 grain"
           ],
           "origin": "source_formula"
         },
@@ -29573,7 +29558,7 @@
       "ingredients": [
         {
           "original_text": "1/2 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "1 oz Forty Creek three grain"
           ],
@@ -29769,7 +29754,7 @@
         },
         {
           "original_text": "1 glass Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "2 oz Forty Creek 3 Grains Canadian whisky"
           ],
@@ -30076,8 +30061,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash house “aromatic Elixir”",
-          "ingredient": "dash house “aromatic Elixir”",
+          "original_text": "Dash house “aromatic Elixir”",
+          "ingredient": "Dash house “aromatic Elixir”",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -30530,8 +30515,8 @@
           "origin": "source_formula"
         },
         {
-          "original_text": "dash Angostura orange bitters",
-          "ingredient": "dash Angostura orange bitters",
+          "original_text": "Dash Angostura orange bitters",
+          "ingredient": "Dash Angostura orange bitters",
           "annotations": [],
           "origin": "author_parenthetical_addition"
         }
@@ -31457,9 +31442,9 @@
         },
         {
           "original_text": "1/2 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
-            "1 oz 40 Creek 3 grain Canadian whisky"
+            "1 oz Forty Creek 3 grain Canadian whisky"
           ],
           "origin": "source_formula"
         }
@@ -32113,7 +32098,7 @@
           "original_text": "1 dash of Hercules",
           "ingredient": "Hercules",
           "annotations": [
-            "dash Campari"
+            "Dash Campari"
           ],
           "origin": "source_formula"
         }
@@ -33345,7 +33330,7 @@
           "original_text": "1 dash absinthe",
           "ingredient": "absinthe",
           "annotations": [
-            "dash absinthe Duplais verte"
+            "Dash absinthe Duplais verte"
           ],
           "origin": "source_formula"
         }
@@ -34443,7 +34428,7 @@
         },
         {
           "original_text": "1/3 Canadian Club whisky",
-          "ingredient": "Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [
             "1/3 oz Rittenhouse bonded"
           ],
@@ -34632,7 +34617,7 @@
       "source_url": "https://savoycocktaildatabase.com/cocktails/blackthorn-cocktail-no-2/",
       "ingredients": [
         {
-          "original_text": "dash orange bitters",
+          "original_text": "Dash orange bitters",
           "ingredient": "orange bitters",
           "annotations": [],
           "origin": "source_formula"
@@ -35222,7 +35207,7 @@
           "origin": "source_formula"
         }
       ],
-      "preparation": "Fill glass with syphon soda water or split of soda. Ginger Ale can be used if preferred. Add twist of Lemon Peel if desired.",
+      "preparation": "Fill glass with syphon soda water or split of soda. Ginger ale can be used if preferred. Add twist of Lemon Peel if desired.",
       "yield_text": null,
       "source_urls": [
         "https://savoycocktaildatabase.com/highballs/common-highball/"
@@ -35897,7 +35882,7 @@
         },
         {
           "original_text": "1 glass rye or Canadian Club whisky",
-          "ingredient": "rye or Canadian Club whisky",
+          "ingredient": "rye whisky",
           "annotations": [],
           "origin": "source_formula"
         }
@@ -36148,30 +36133,6 @@
       "yield_text": "(6 people)",
       "source_urls": [
         "https://savoycocktaildatabase.com/cocktails/the-blue-train-special-cocktail/"
-      ]
-    },
-    {
-      "id": "the-nose-dive-cocktail-a71cf2b209",
-      "name": "The Nose-Dive Cocktail",
-      "source_url": "https://savoycocktaildatabase.com/cocktails/the-nose-dive-cocktail/",
-      "ingredients": [
-        {
-          "original_text": "hooker gin",
-          "ingredient": "1 hooker gin",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "original_text": "ginger ale",
-          "ingredient": "ginger ale",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Take the hooker of Gin, place in it an olive, then deposit the glass carefully in the bottom of an ordinary tumbler. Fill the said tumbler with Water, Ginger Ale, or What Have You*, until almost to the top of the small glass, the down the whole thing quickly.  That is, everything but the small glass.\n\nThis Cocktail is very well known among pilots on American Flying Fields. ",
-      "yield_text": null,
-      "source_urls": [
-        "https://savoycocktaildatabase.com/cocktails/the-nose-dive-cocktail/"
       ]
     }
   ]

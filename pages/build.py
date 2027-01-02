@@ -60,7 +60,7 @@ def render_page(slug: str, title: str, markdown: Path, pandoc: str) -> str:
 {result.stdout.rstrip()}
     </article>
   </main>
-  <footer><p>Recipes from The Savoy Cocktail Book.</p></footer>
+  <footer></footer>
 </body>
 </html>
 """

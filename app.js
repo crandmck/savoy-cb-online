@@ -284,7 +284,6 @@
     fact.prepend(element("strong", "", collection.recipes.length.toLocaleString()));
     facts.append(fact);
     content.append(facts);
-    //if (coverage.complete_recipe_extraction_claimed === false) content.append(element("p", "historical-note", "The collection does not claim exhaustive recipe extraction. Unavailable or unresolved source pages are accounted for in the JSON's sources array."));
     //list(content, strings(collection.notes));
     //content.append(element("p", "measure-note", "Searches and local file loading happen entirely in this browser. No accounts, tracking, remote scripts or build system are used."));
   }
