@@ -4568,7 +4568,7 @@
           "origin": "source_formula"
         }
       ],
-      "preparation": "Stir well and strain into cocktail glass. Squeeze lemon (er, orange) peel on top.",
+      "preparation": "Stir well and strain into cocktail glass. Squeeze lemon (or orange) peel on top.",
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2011/06/28/bucks-fizz/index.html"
@@ -14475,42 +14475,6 @@
       "yield_text": null,
       "source_urls": [
         "http://savoystomp.flannestad.com/2009/01/09/irish-cocktail/index.html"
-      ]
-    },
-    {
-      "id": "jabberwock-cocktail-9e230b0e43",
-      "name": "Jabberwock Cocktail",
-      "source_url": "http://savoystomp.flannestad.com/2009/01/10/jabberwock-cocktail/index.html",
-      "ingredients": [
-        {
-          "original_text": "2 dashes orange bitters",
-          "ingredient": "orange bitters",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "original_text": "1/3 dry gin",
-          "ingredient": "dry gin",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "original_text": "1/3 dry sherry",
-          "ingredient": "dry sherry",
-          "annotations": [],
-          "origin": "source_formula"
-        },
-        {
-          "original_text": "1/3 Caperitif",
-          "ingredient": "Caperitif",
-          "annotations": [],
-          "origin": "source_formula"
-        }
-      ],
-      "preparation": "Stir well and strain into cocktail glass. Squeeze lemon peel on top.",
-      "yield_text": null,
-      "source_urls": [
-        "http://savoystomp.flannestad.com/2009/01/10/jabberwock-cocktail/index.html"
       ]
     },
     {

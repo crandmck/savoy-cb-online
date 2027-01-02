@@ -4,7 +4,7 @@
   const { ingredientGroups } = window.SavoyIngredients;
   const { unusualIngredientHref } = window.SavoyUnusualIngredientLinks;
   const $ = id => document.getElementById(id);
-  const pageSize = 105;
+  const pageSize = 1000;
   let collection = null;
   let drinkCollection = null;
   let preparationCollection = null;
